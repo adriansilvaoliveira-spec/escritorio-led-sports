@@ -68,6 +68,9 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   debaixo da manga, igual na frente e nas costas.
 - Modelo Milan: gola careca (redonda), pala em arco na frente e nas costas, manga normal (costura
   reta, que sobe da axila até o alto do ombro sem inclinar para a gola, nunca em V nem raglan), lateral lisa sem redinha, listra no punho.
+- No mockup do modelo Milan o dono pediu para tirar o logo LED das costas (o da frente fica) e deixar
+  a gola das costas limpa.
+- Mockup de modelo novo: marcas de costura bem discretas, nunca linhas fortes.
 - Bases de modelos novos ficam em pasta própria em `DESENHO\BASE MOCKUPS\` (ex.: `MODELO ROMA`); a
   pasta 2027 não é alterada.
 
