@@ -64,6 +64,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Modelo novo de camisa (gola, punho, recorte): fazer numa cópia da base, DENTRO dos objetos
   inteligentes branco e preto (para pegar a mesma luz), e abrir as máscaras da gola antiga. A gola tem
   de ficar IGUAL à foto e ao molde de costura, não parecida; curvas discretas como no molde.
+- Modelo Roma: a redinha lateral NÃO é a curva grande da slim. É uma faixa estreita e reta que sai
+  debaixo da manga, igual na frente e nas costas.
 - Bases de modelos novos ficam em pasta própria em `DESENHO\BASE MOCKUPS\` (ex.: `MODELO ROMA`); a
   pasta 2027 não é alterada.
 
