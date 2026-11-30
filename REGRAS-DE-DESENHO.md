@@ -66,6 +66,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   de ficar IGUAL à foto e ao molde de costura, não parecida; curvas discretas como no molde.
 - Modelo Roma: a redinha lateral NÃO é a curva grande da slim. É uma faixa estreita e reta que sai
   debaixo da manga, igual na frente e nas costas.
+- Modelo Milan: gola careca (redonda), pala em arco na frente e nas costas, manga normal (costura
+  quase reta do ombro à axila, NÃO raglan), lateral lisa sem redinha, listra no punho.
 - Bases de modelos novos ficam em pasta própria em `DESENHO\BASE MOCKUPS\` (ex.: `MODELO ROMA`); a
   pasta 2027 não é alterada.
 
