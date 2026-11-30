@@ -71,6 +71,10 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - No mockup do modelo Milan o dono pediu para tirar o logo LED das costas (o da frente fica) e deixar
   a gola das costas limpa.
 - Mockup de modelo novo: marcas de costura bem discretas, nunca linhas fortes.
+- Gola vista de trás: ribana redonda acompanhando o pescoço, emendando nas costuras do ombro; nunca
+  uma faixa alta lisa com linha reta atravessando.
+- Pedido de melhorar um detalhe: mexer só nele; não redesenhar o que o dono já aprovou (ex.: a gola da
+  frente). O Firefly redesenha a gola e as costuras, não serve para ajuste fino de modelo.
 - Bases de modelos novos ficam em pasta própria em `DESENHO\BASE MOCKUPS\` (ex.: `MODELO ROMA`); a
   pasta 2027 não é alterada.
 
