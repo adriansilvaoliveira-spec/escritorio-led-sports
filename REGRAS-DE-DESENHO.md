@@ -61,6 +61,12 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   pixels e a mesma resolução (300 dpi) do conteúdo original, senão o quadro sai ampliado.
 - Conferir cada JPG antes de mandar ao dono: sem sobra de cor da base, nada cortado.
 
+- Modelo novo de camisa (gola, punho, recorte): fazer numa cópia da base, DENTRO dos objetos
+  inteligentes branco e preto (para pegar a mesma luz), e abrir as máscaras da gola antiga. A gola tem
+  de ficar IGUAL à foto e ao molde de costura, não parecida; curvas discretas como no molde.
+- Bases de modelos novos ficam em pasta própria em `DESENHO\BASE MOCKUPS\` (ex.: `MODELO ROMA`); a
+  pasta 2027 não é alterada.
+
 ## Banco de dados (guardar todo logo)
 - Todo logo que fizermos, recebermos, recuperarmos ou criarmos do zero é salvo em
   `DESENHO\BANCO DE DADOS`, na pasta certa: `ESCUDOS` (times e instituições), `MASCOTES`,
