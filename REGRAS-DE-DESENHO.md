@@ -158,7 +158,7 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 
 ## Contorno preto grosso em escritas, números e logo LED (padrão do dono, 01/12/2026, Pé de Rato)
 
-O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas") e não quer repetir o pedido: **sempre** pôr contorno preto grosso, atrás do preenchimento (Outline.BehindFill, junta redonda), em nomes, número, slogan e logo da LED, nas camisas e no calção. Valores aprovados no Pé de Rato (traço centrado, metade aparece para fora): nome grande 16 mm, logo LED 50 mm 16 mm, número 12 mm, slogan 8 mm, texto pequeno (altura 15 mm) 4,8 mm. Vale para o padrão de contorno da LED em outras cores: escurecer na cor da camisa quando o fundo não for preto.
+O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas") e não quer repetir o pedido: **sempre** pôr contorno preto grosso, atrás do preenchimento (Outline.BehindFill, junta redonda), em nomes, número, slogan e logo da LED, nas camisas e no calção. Valores aprovados no Pé de Rato (traço centrado, metade aparece para fora): nome grande 16 mm, logo LED 50 mm 8 mm (16 ficou grande demais), número 12 mm, slogan 8 mm, texto pequeno (altura 15 mm) 4,8 mm. Vale para o padrão de contorno da LED em outras cores: escurecer na cor da camisa quando o fundo não for preto.
 
 ## Outras regras aprendidas no Pé de Rato (clientes com arte de IA como referência)
 
