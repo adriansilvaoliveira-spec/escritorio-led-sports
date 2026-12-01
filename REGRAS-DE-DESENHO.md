@@ -2,6 +2,14 @@
 
 Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQUI.
 
+## Antes de montar qualquer arte (conferir item por item, sem o dono cobrar)
+- Imagem ou elemento em BAIXA QUALIDADE (foto, taça, mascote, selo recortado de referência): passar
+  OBRIGATORIAMENTE pelo Firefly na web (modelo Gemini 3.1 / Nano Banana 2, resolução 4K, com a
+  imagem de referência e o pedido de aumentar a qualidade mantendo a mesma arte). O aprimorador do
+  Photoshop sozinho NÃO substitui. Baixar o resultado com o ok do dono.
+- Escudo, logo, patch: procurar em vetor primeiro.
+- Logo da LED: vetor inteiro, no lugar padrão do molde/mockup, conferido ampliado.
+
 ## Ordem do trabalho
 1. Ler o PEDIDO e o STATUS.md da pasta do cliente.
    - Cliente mandou foto de camisa pronta feita pela LED: NÃO redesenhar. Primeiro localizar na pasta
