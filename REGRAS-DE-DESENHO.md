@@ -8,6 +8,11 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
      PRODUÇÃO do Nextcloud (procurar em todas as lojas: Atibaia, Cajamar, Mirassol, Jaraguá etc.).
      Achou, reaproveitar. É SÓ CONSULTA: nunca gravar, mover ou apagar lá; trabalhar em cópia no
      Drive. Quem não tem acesso ao Nextcloud pede essa pesquisa ao dono antes de desenhar.
+   - Dono mandou a imagem e quer a camisa dela: é IDÊNTICA, não parecida. Não trocar taça, selo,
+     letreiro ou enfeite por outro gerado ou desenhado do zero. Aumentar a qualidade da própria
+     imagem (Photoshop > Imagem > Aprimoramento generativo, modelo Firefly Upscaler) e recortar
+     cada elemento solto dela; textos em fonte viva, a mais parecida; escudos com o original em alta
+     quando existir.
 2. Molde de costura primeiro. Mockup só depois, montado a partir do molde. Todo ajuste entra no
    molde antes de ir ao mockup, sem precisar o dono pedir.
 3. Nada vai ao cliente sem o dono mandar.
