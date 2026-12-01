@@ -56,6 +56,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   contorno é aplicado no texto sem converter. Conferir no .cdr antes de entregar.
 
 ## Cores
+- Arte de torcida ou time do PALMEIRAS: preto é proibido em tudo (fundo, contorno, sombra, filete,
+  título do mockup). Para escurecer usar só verde escuro.
 - Só as cores da paleta Corel da empresa (`Desktop\CORES COREL.xml`, paleta "CORES COREL").
   É obrigatório e não se pergunta a paleta ao dono: ela já está no computador.
 - Cor pedida que não existe na paleta: usar a mais próxima e dizer qual foi (RGB). Ex.: azul bebê =
