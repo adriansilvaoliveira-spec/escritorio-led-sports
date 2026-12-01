@@ -39,6 +39,10 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
 ## Escudo, nome e número
+- Sempre procurar o escudo, logo ou patch EM VETOR antes de usar imagem: pasta
+  `DESENHO\BANCO DE DADOS\AIMARI`, o banco de dados da loja e o site Brands of the World. Vetor fica
+  mais definido na camisa. Só vetorizar ou redesenhar se não achar. Baixar arquivo só com o ok do
+  dono; termo de site quem aceita é o dono.
 - Escudo do cliente tem de ficar 100% igual ao original, em vetor e com qualidade. Conferir lado a
   lado antes de usar. Se a foto cortar uma ponta, completar o desenho.
 - Escudo escuro em camisa escura: contorno branco (peito e calções).
