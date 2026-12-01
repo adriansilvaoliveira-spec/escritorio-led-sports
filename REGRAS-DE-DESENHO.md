@@ -56,6 +56,20 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   Illustrator colocado no conteúdo da peça), no tamanho exato dela: o duplo clique tem de abrir
   direto no Illustrator. Arte limpa e leve. Não usar PSD achatado nem camadas do Photoshop ali.
 
+## Jeito padrão de montar uma arte (o dono mandou virar regra em 01/12)
+1. Cada peça (frente, costas, mangas, gola, punho) é montada no ILLUSTRATOR: vetor, textos vivos,
+   elementos soltos e com nome, arte limpa e leve.
+2. Salvar em VETORES na pasta do cliente (.ai e .eps por peça).
+3. No mockup, cada peça entra como objeto inteligente de vetor (o .ai), no tamanho exato: duplo
+   clique abre no Illustrator.
+4. Se o dono limpar ou ajustar a arte, o dele é o que vale: tirar a arte de dentro do mockup dele
+   e partir dela, nunca da versão antiga.
+5. Outra cor da mesma camisa: mesma montagem, mesmas posições e elementos (patch, escudos, logos),
+   mudando só o fundo, em cópia; a versão aprovada fica intacta.
+6. Camisa branca: fundo todo branco, textura em marca d'água bem clarinha (cinza quase
+   imperceptível, inclusive nas mangas), contorno branco esfumaçado em volta dos elementos e
+   textos em dourado.
+
 ## Escudo, nome e número
 - Sempre procurar o escudo, logo ou patch EM VETOR antes de usar imagem: pasta
   `DESENHO\BANCO DE DADOS\AIMARI`, o banco de dados da loja e o site Brands of the World. Vetor fica
