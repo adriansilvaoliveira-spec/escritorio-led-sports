@@ -46,6 +46,13 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
+## Entrega em vetor (EPS)
+- Quem monta para produção trabalha no Illustrator: entregar, além do mockup, uma pasta VETORES na
+  pasta do cliente com um EPS por peça (frente, costas, mangas, gola, punho), já montado e unificado
+  dentro do Illustrator, com textos vivos, e os escudos e logos soltos também em EPS.
+- Conferir reabrindo no Illustrator e dizer ao dono o que ficou como imagem (ex.: foto de taça).
+- Cores da paleta Corel também nos EPS.
+
 ## Escudo, nome e número
 - Sempre procurar o escudo, logo ou patch EM VETOR antes de usar imagem: pasta
   `DESENHO\BANCO DE DADOS\AIMARI`, o banco de dados da loja e o site Brands of the World. Vetor fica
