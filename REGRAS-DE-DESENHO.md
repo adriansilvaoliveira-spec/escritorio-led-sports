@@ -46,14 +46,14 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
-## Corel é o padrão; Illustrator + Photoshop é um segundo jeito
-- O PADRÃO continua sendo o CorelDRAW, como sempre foi: molde de costura no Corel primeiro, depois o
-  mockup (regras acima e abaixo valem normalmente).
-- O dono ensinou em 01/12 um jeito NOVO, com Illustrator e Photoshop (usado no Porco's Atibaia).
-  Ele não substitui o Corel: usar quando o dono pedir (ou o pedido já vier em Illustrator/Photoshop).
-  Na dúvida, Corel.
+## SEMPRE Corel. Exceção: "estilo do Fábio"
+- O padrão é SEMPRE o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
+- Quando o dono pedir um desenho "estilo do Fábio" (ou "para o Fábio"): fazer em Illustrator +
+  Photoshop, porque o Fábio não sabe mexer em Corel e não conseguiria editar. Não precisa o dono
+  explicar de novo.
+- Sem o dono dizer isso, é Corel.
 
-## Jeito Illustrator + Photoshop (só quando o dono pedir)
+## Estilo do Fábio (Illustrator + Photoshop)
 1. Cada peça (frente, costas, mangas, gola, punho) é montada no Illustrator: vetor, textos vivos,
    elementos soltos e com nome, arte limpa e leve, nas cores da paleta.
 2. Salvar em VETORES na pasta do cliente (.ai e .eps por peça), com escudos e logos soltos em EPS.
