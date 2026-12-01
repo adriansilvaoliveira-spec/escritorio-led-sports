@@ -4,6 +4,10 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 
 ## Ordem do trabalho
 1. Ler o PEDIDO e o STATUS.md da pasta do cliente.
+   - Cliente mandou foto de camisa pronta feita pela LED: NÃO redesenhar. Primeiro localizar na pasta
+     PRODUÇÃO do Nextcloud (procurar em todas as lojas: Atibaia, Cajamar, Mirassol, Jaraguá etc.).
+     Achou, reaproveitar. É SÓ CONSULTA: nunca gravar, mover ou apagar lá; trabalhar em cópia no
+     Drive. Quem não tem acesso ao Nextcloud pede essa pesquisa ao dono antes de desenhar.
 2. Molde de costura primeiro. Mockup só depois, montado a partir do molde. Todo ajuste entra no
    molde antes de ir ao mockup, sem precisar o dono pedir.
 3. Nada vai ao cliente sem o dono mandar.
