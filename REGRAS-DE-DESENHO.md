@@ -155,3 +155,14 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Uma conversa por cliente. Poucas prévias, pequenas. Não reabrir imagem já vista.
 - Se o Google Drive (G:) estiver fora, salvar em Área de Trabalho\escritório\DESENHO\<CLIENTE> e
   copiar para o Drive quando voltar.
+
+## Contorno preto grosso em escritas, números e logo LED (padrão do dono, 01/12/2026, Pé de Rato)
+
+O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas") e não quer repetir o pedido: **sempre** pôr contorno preto grosso, atrás do preenchimento (Outline.BehindFill, junta redonda), em nomes, número, slogan e logo da LED, nas camisas e no calção. Valores aprovados no Pé de Rato (traço centrado, metade aparece para fora): nome grande 16 mm, logo LED 50 mm 16 mm, número 12 mm, slogan 8 mm, texto pequeno (altura 15 mm) 4,8 mm. Vale para o padrão de contorno da LED em outras cores: escurecer na cor da camisa quando o fundo não for preto.
+
+## Outras regras aprendidas no Pé de Rato (clientes com arte de IA como referência)
+
+- Copiar a fonte da referência com a mais próxima instalada; o dono manda o que usar ("Marker Felt" para textos, número "Adidas 2018" com contorno interno). Texto do cliente em caixa mista: seguir a referência.
+- Textura de camisa vinda do Firefly: reduzir a 3 cores da paleta e vetorizar com UM objeto por cor (preto/fundo, cinza, ouro). Calção: faixa central de 10 cm com a mesma textura; sem faixas laterais.
+- Download do Firefly não precisa pedir: o dono liberou ("pode fazer").
+- Slim: gola e punhos na cor do cliente; peça "Y" (40x41 no molde) e V do pescoço seguem a cor que o dono mandar; etiqueta do pescoço nas costas (id 2053 no calção normal, 1985 no novo) escondida.
