@@ -52,6 +52,9 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   dentro do Illustrator, com textos vivos, e os escudos e logos soltos também em EPS.
 - Conferir reabrindo no Illustrator e dizer ao dono o que ficou como imagem (ex.: foto de taça).
 - Cores da paleta Corel também nos EPS.
+- Dentro do mockup PSD, a arte de cada peça entra como OBJETO INTELIGENTE DE VETOR (arquivo .ai do
+  Illustrator colocado no conteúdo da peça), no tamanho exato dela: o duplo clique tem de abrir
+  direto no Illustrator. Arte limpa e leve. Não usar PSD achatado nem camadas do Photoshop ali.
 
 ## Escudo, nome e número
 - Sempre procurar o escudo, logo ou patch EM VETOR antes de usar imagem: pasta
