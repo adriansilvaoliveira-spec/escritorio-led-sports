@@ -46,32 +46,31 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
-## Entrega em vetor (EPS)
-- Quem monta para produção trabalha no Illustrator: entregar, além do mockup, uma pasta VETORES na
-  pasta do cliente com um EPS por peça (frente, costas, mangas, gola, punho), já montado e unificado
-  dentro do Illustrator, com textos vivos, e os escudos e logos soltos também em EPS.
-- Conferir reabrindo no Illustrator e dizer ao dono o que ficou como imagem (ex.: foto de taça).
-- Cores da paleta Corel também nos EPS.
-- Dentro do mockup PSD, a arte de cada peça entra como OBJETO INTELIGENTE DE VETOR (arquivo .ai do
-  Illustrator colocado no conteúdo da peça), no tamanho exato dela: o duplo clique tem de abrir
-  direto no Illustrator. Arte limpa e leve. Não usar PSD achatado nem camadas do Photoshop ali.
+## Corel é o padrão; Illustrator + Photoshop é um segundo jeito
+- O PADRÃO continua sendo o CorelDRAW, como sempre foi: molde de costura no Corel primeiro, depois o
+  mockup (regras acima e abaixo valem normalmente).
+- O dono ensinou em 01/12 um jeito NOVO, com Illustrator e Photoshop (usado no Porco's Atibaia).
+  Ele não substitui o Corel: usar quando o dono pedir (ou o pedido já vier em Illustrator/Photoshop).
+  Na dúvida, Corel.
 
-## Jeito padrão de montar uma arte (o dono mandou virar regra em 01/12)
-1. Cada peça (frente, costas, mangas, gola, punho) é montada no ILLUSTRATOR: vetor, textos vivos,
-   elementos soltos e com nome, arte limpa e leve.
-2. Salvar em VETORES na pasta do cliente (.ai e .eps por peça).
+## Jeito Illustrator + Photoshop (só quando o dono pedir)
+1. Cada peça (frente, costas, mangas, gola, punho) é montada no Illustrator: vetor, textos vivos,
+   elementos soltos e com nome, arte limpa e leve, nas cores da paleta.
+2. Salvar em VETORES na pasta do cliente (.ai e .eps por peça), com escudos e logos soltos em EPS.
+   Reabrir para conferir e dizer ao dono o que ficou como imagem (ex.: foto de taça).
 3. No mockup, cada peça entra como objeto inteligente de vetor (o .ai), no tamanho exato: duplo
-   clique abre no Illustrator.
+   clique abre no Illustrator. Sem PSD achatado nessas peças.
 4. Se o dono limpar ou ajustar a arte, o dele é o que vale: tirar a arte de dentro do mockup dele
    e partir dela, nunca da versão antiga.
-5. Outra cor da mesma camisa: mesma montagem, mesmas posições e elementos (patch, escudos, logos),
-   mudando só o fundo, em cópia; a versão aprovada fica intacta.
-6. Camisa branca: fundo todo branco, textura em marca d'água bem clarinha (cinza quase
-   imperceptível, inclusive nas mangas), contorno branco esfumaçado em volta dos elementos e
-   textos em dourado. A textura é a mesma da frente em todas as peças, com a linha do mesmo
-   tamanho. Contorno verde escondido na arte original aparece no branco: trocar por branco.
-7. Mudança pedida só para aquele cliente (ex.: manga sem listra nem estrela) vai no STATUS.md
-   dele, não vira regra geral.
+
+## Outra cor da mesma camisa
+- Mesma montagem, posições e elementos (patch, escudos, logos), mudando só o fundo, em cópia; a
+  versão aprovada fica intacta.
+- Camisa branca: fundo todo branco, textura em marca d'água bem clarinha (a mesma em todas as peças,
+  linha do mesmo tamanho), contorno branco esfumaçado em volta dos elementos e textos em dourado.
+  Contorno verde escondido na arte original aparece no branco: trocar por branco.
+- Mudança pedida só para aquele cliente (ex.: manga sem listra nem estrela) vai no STATUS.md dele,
+  não vira regra geral.
 
 ## Escudo, nome e número
 - Sempre procurar o escudo, logo ou patch EM VETOR antes de usar imagem: pasta
