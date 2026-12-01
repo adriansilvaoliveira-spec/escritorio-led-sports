@@ -68,7 +68,10 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
    mudando só o fundo, em cópia; a versão aprovada fica intacta.
 6. Camisa branca: fundo todo branco, textura em marca d'água bem clarinha (cinza quase
    imperceptível, inclusive nas mangas), contorno branco esfumaçado em volta dos elementos e
-   textos em dourado.
+   textos em dourado. A textura é a mesma da frente em todas as peças, com a linha do mesmo
+   tamanho. Contorno verde escondido na arte original aparece no branco: trocar por branco.
+7. Mudança pedida só para aquele cliente (ex.: manga sem listra nem estrela) vai no STATUS.md
+   dele, não vira regra geral.
 
 ## Escudo, nome e número
 - Sempre procurar o escudo, logo ou patch EM VETOR antes de usar imagem: pasta
