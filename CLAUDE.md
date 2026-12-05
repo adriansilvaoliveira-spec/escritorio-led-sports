@@ -106,6 +106,11 @@ mensagem em português dizendo o que mudou, e `git push`. Não deixe mudança s�
   ordem, usar `arte-para-aprovar`). Backup antes: `servidor.bak-20261125-arte-cliente.js`.
 - Tecidos (regra do dono, 25/11): camisa e CALÇÃO são dry fit; TACTEL é só bermuda. Nunca dizer a
   cliente que calção é tactel (`dados\catalogo.json` e `src\regras.js` do atendente já corrigidos).
+- Promoção "ÚLTIMA CHAMADA" (05/12, até 18/12/2026, retirada em janeiro): `catalogo.json` → `regras.promocao`
+  (preços por id); `aplicarPromocao` (`orcamento.js`) troca o preço e o agente refaz catálogo e regras quando o
+  dia muda, então em 19/12 tudo volta ao normal sozinho. Imagens em `atendente\publico\promo\<modelo>.jpg`
+  (`capa` vai na 1ª mensagem; `enviar_fotos` usa a imagem da promo do modelo; id `promocao` manda todas).
+  Madrid, femininos e manga longa ficam fora. Backups `*.bak-20261205-promo.*`.
 - O atendente usa `MODELO_IA=claude-sonnet-5-5`, que NÃO aceita `tool_choice` forçado (erro 400):
   em `conversa-dono.js` é `auto` desde 25/11 (backup `conversa-dono.bak-20261125-tool-choice.js`).
   Ao trocar o modelo do atendente, testar a IA do dono antes.
