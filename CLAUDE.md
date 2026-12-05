@@ -111,6 +111,10 @@ mensagem em português dizendo o que mudou, e `git push`. Não deixe mudança s�
   dia muda, então em 19/12 tudo volta ao normal sozinho. Imagens em `atendente\publico\promo\<modelo>.jpg`
   (`capa` vai na 1ª mensagem; `enviar_fotos` usa a imagem da promo do modelo; id `promocao` manda todas).
   Madrid, femininos e manga longa ficam fora. Backups `*.bak-20261205-promo.*`.
+- Fluxo automático de desenho (dono, 05/12: "resolve tudo, me manda só o molde para aprovar"): atendente colhe →
+  Desenho monta o molde e manda a prévia ao dono (`aprovar N`). Correções de 05/12: `avisar_dono` "pronto" de
+  desenho com o card em Novo/Orçamento passa o card para "Aguardando desenho" (a Agrosol ficou parada assim), e
+  mover o card para desenho no Kanban (`/painel/api/mover`) já entrega ao Desenho na hora.
 - O atendente usa `MODELO_IA=claude-sonnet-5-5`, que NÃO aceita `tool_choice` forçado (erro 400):
   em `conversa-dono.js` é `auto` desde 25/11 (backup `conversa-dono.bak-20261125-tool-choice.js`).
   Ao trocar o modelo do atendente, testar a IA do dono antes.
