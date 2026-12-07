@@ -63,6 +63,22 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   com os vetores em vetor. Nunca a peça achatada numa imagem só.
 - Logo ou patrocínio vetorizado automático com borda tremida: redesenhar em curvas limpas antes de entregar.
 
+## Forma de trabalhar com referência: extrair tudo, peça por peça (dono, 07/12/2026)
+Padrão em TODO pedido com foto ou arte de referência, sem o dono pedir e sem perguntar se é para fazer.
+O dono mostrou o extrator do subliai.com: é esse resultado que ele quer, em alta qualidade, com as nossas
+ferramentas (Photoshop, Firefly, Illustrator, Corel).
+1. Separar cada elemento da referência num arquivo próprio: logos, escudo, textos, mascote ou personagem,
+   objetos (ex.: ônibus), fundo (céu, prédios, chão) e grafismos (pinceladas, listras). Nada junto.
+2. O que fica escondido atrás de outro elemento é completado (Firefly / preenchimento generativo), para o
+   fundo existir inteiro sem o que estava na frente.
+3. Logo, escudo, texto e grafismo: VETOR BOM, curvas limpas e poucos pontos. Traçado automático tremido não
+   vale: redesenhar. Antes, procurar o vetor pronto (Aimari, Brands of the World).
+4. Foto e imagem realista (ônibus, céu, retrato): não viram vetor com qualidade. Ficam recortadas, em camada
+   própria, ampliadas em 4K, borda do recorte conferida ampliada. Dizer isso ao dono, sem prometer vetor.
+5. Entrega: pasta `ELEMENTOS` do cliente (vetor em `.ai`/`.eps`, imagem em PNG transparente) e a peça `.ai`
+   montada com uma camada por elemento.
+6. Conferir cada elemento ampliado antes de mostrar, e mandar ao dono a folha com os elementos separados.
+
 ## SEMPRE Corel. Exceção: "estilo do Fábio"
 - O padrão é SEMPRE o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
 - Quando o dono pedir um desenho "estilo do Fábio" (ou "para o Fábio"): fazer em Illustrator +
