@@ -54,6 +54,15 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   LED no lugar de sempre e nada ao cliente sem o ok do dono.
 - O molde de costura só entra se o dono pedir.
 
+## Objeto inteligente do mockup abre no Illustrator (dono, 07/12/2026, COHAB)
+- Vale para arte feita no Illustrator, direto no Photoshop ou vinda do molde do Corel: ao clicar no objeto
+  inteligente da peça (frente, costas, manga...), tem de abrir no ILLUSTRATOR, nunca no navegador.
+- Então o conteúdo do objeto inteligente é sempre um arquivo `.ai` (salvo com compatibilidade PDF), com a
+  prancheta no tamanho da peça. Nunca `.pdf` (abre no navegador).
+- Dentro do `.ai` cada elemento fica solto, em camada própria (FOTO, ESCRITA, FRASE, patrocínio, LOGO LED),
+  com os vetores em vetor. Nunca a peça achatada numa imagem só.
+- Logo ou patrocínio vetorizado automático com borda tremida: redesenhar em curvas limpas antes de entregar.
+
 ## SEMPRE Corel. Exceção: "estilo do Fábio"
 - O padrão é SEMPRE o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
 - Quando o dono pedir um desenho "estilo do Fábio" (ou "para o Fábio"): fazer em Illustrator +
