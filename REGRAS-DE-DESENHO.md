@@ -78,6 +78,11 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 5. Entrega: pasta `ELEMENTOS` do cliente (vetor em `.ai`/`.eps`, imagem em PNG transparente) e a peça `.ai`
    montada com uma camada por elemento.
 6. Conferir cada elemento ampliado antes de mostrar, e mandar ao dono a folha com os elementos separados.
+7. Objeto principal (ônibus etc.) aparece INTEIRO: se a referência corta, completar o que falta. Vários iguais
+   ficam um atrás do outro, nenhum decepado pela borda da peça (dono, 07/12/2026, COHAB).
+8. Escritas grandes têm de aparecer inteiras NO MOCKUP: reduzir até sobrar folga nas laterais do corpo.
+9. Conferir letra por letra, ampliado: letra com defeito não passa.
+10. Contorno preto também no logo do patrocinador sobre arte (ex.: G1), junto do logo da LED.
 
 ## SEMPRE Corel. Exceção: "estilo do Fábio"
 - O padrão é SEMPRE o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
