@@ -11,6 +11,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Logo da LED: vetor inteiro, no lugar padrão do molde/mockup, conferido ampliado.
 
 ## Ordem do trabalho
+- Fila por ordem de chegada (dono, 07/12/2026): quem pediu primeiro é atendido primeiro, até atender todos.
+  Pedido de hoje não passa na frente de quem espera há dias.
 1. Ler o PEDIDO e o STATUS.md da pasta do cliente.
    - Cliente mandou foto de camisa pronta feita pela LED: NÃO redesenhar. Primeiro localizar na pasta
      PRODUÇÃO do Nextcloud (procurar em todas as lojas: Atibaia, Cajamar, Mirassol, Jaraguá etc.).
