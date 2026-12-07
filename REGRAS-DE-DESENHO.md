@@ -46,6 +46,14 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
+## Gola Dupla (dono, 07/12/2026): direto no Photoshop, sem molde de costura
+- Gola Dupla não é um dos modelos novos de mockup 2027 (Madrid, Apollo Nova, Isin, Liverpool...). Quando o
+  pedido for Dupla, faça a arte DIRETO no Photoshop, na base de mockup da Dupla, sem o molde de costura no Corel.
+- Mantenha tudo vetorizado: camadas de forma e objetos inteligentes vetoriais, escudo e logos em vetor,
+  textos vivos. Nada de imagem raster achatada. Continuam valendo: paleta, contorno grosso, tudo desmembrado,
+  LED no lugar de sempre e nada ao cliente sem o ok do dono.
+- O molde de costura só entra se o dono pedir.
+
 ## SEMPRE Corel. Exceção: "estilo do Fábio"
 - O padrão é SEMPRE o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
 - Quando o dono pedir um desenho "estilo do Fábio" (ou "para o Fábio"): fazer em Illustrator +
