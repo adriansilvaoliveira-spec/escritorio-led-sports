@@ -21,8 +21,9 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
      imagem (Photoshop > Imagem > Aprimoramento generativo, modelo Firefly Upscaler) e recortar
      cada elemento solto dela; textos em fonte viva, a mais parecida; escudos com o original em alta
      quando existir.
-2. Molde de costura primeiro. Mockup só depois, montado a partir do molde. Todo ajuste entra no
-   molde antes de ir ao mockup, sem precisar o dono pedir.
+2. Mockup novo (Madrid, Isin, Liverpool, Apollo Nova): molde de costura primeiro, mockup montado a
+   partir dele; todo ajuste entra no molde antes, sem o dono pedir. Mockup antigo: direto no Photoshop
+   (ver "Corel primeiro ou direto no Photoshop").
 3. Nada vai ao cliente sem o dono mandar.
 4. No fim, atualizar o STATUS.md (pronto / falta).
 
@@ -46,9 +47,11 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
-## Gola Dupla (dono, 07/12/2026): direto no Photoshop, sem molde de costura
-- Gola Dupla não é um dos modelos novos de mockup 2027 (Madrid, Apollo Nova, Isin, Liverpool...). Quando o
-  pedido for Dupla, faça a arte DIRETO no Photoshop, na base de mockup da Dupla, sem o molde de costura no Corel.
+## Corel primeiro ou direto no Photoshop: depende do mockup (dono, 07/12/2026)
+- Mockups NOVOS (Madrid, Isin, Liverpool, Apollo Nova = gola Red Bull): montar no CorelDRAW primeiro (molde de
+  costura) e depois no Photoshop.
+- Mockups ANTIGOS (todos os outros: Polo, Gola Dupla etc.): montar tudo DIRETO no Photoshop, na base de mockup
+  do modelo, sem molde de costura no Corel.
 - Mantenha tudo vetorizado: camadas de forma e objetos inteligentes vetoriais, escudo e logos em vetor,
   textos vivos. Nada de imagem raster achatada. Continuam valendo: paleta, contorno grosso, tudo desmembrado,
   LED no lugar de sempre e nada ao cliente sem o ok do dono.
@@ -64,7 +67,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Logo ou patrocínio vetorizado automático com borda tremida: redesenhar em curvas limpas antes de entregar.
 
 ## Forma de trabalhar com referência: extrair tudo, peça por peça (dono, 07/12/2026)
-Padrão em TODO pedido com foto ou arte de referência, sem o dono pedir e sem perguntar se é para fazer.
+Padrão do desenho DIRETO NO PHOTOSHOP (mockups antigos) com foto ou arte de referência, sem o dono pedir e
+sem perguntar se é para fazer.
 O dono mostrou o extrator do subliai.com: é esse resultado que ele quer, em alta qualidade, com as nossas
 ferramentas (Photoshop, Firefly, Illustrator, Corel).
 1. Separar cada elemento da referência num arquivo próprio: logos, escudo, textos, mascote ou personagem,
@@ -84,8 +88,8 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 9. Conferir letra por letra, ampliado: letra com defeito não passa.
 10. Contorno preto também no logo do patrocinador sobre arte (ex.: G1), junto do logo da LED.
 
-## SEMPRE Corel. Exceção: "estilo do Fábio"
-- O padrão é SEMPRE o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
+## Corel nos mockups novos. Exceção: "estilo do Fábio"
+- Nos mockups novos o padrão é o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
 - Quando o dono pedir um desenho "estilo do Fábio" (ou "para o Fábio"): fazer em Illustrator +
   Photoshop, porque o Fábio não sabe mexer em Corel e não conseguiria editar. Não precisa o dono
   explicar de novo.

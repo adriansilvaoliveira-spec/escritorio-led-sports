@@ -21,8 +21,9 @@ reinicie os dois.
   altura 80. Calção novo: relativo à peça, escudo centro (+540,-473), número centro X +222 e topo
   -438, logo LED acima do número (topo -421). Em dúvida, abra um molde fechado do mesmo modelo
   (Brasinha, Meninos da Tia, Automa FC) e copie. Detalhes na memória `posicoes-padrao-molde-madrid`.
-- **Molde primeiro, depois mockup:** qualquer ajuste de arte entra no molde de costura e o mockup
-  é montado ou atualizado a partir dele, sem o dono precisar pedir.
+- **Corel ou Photoshop conforme o mockup:** nos mockups novos (Madrid, Isin, Liverpool, Apollo Nova =
+  gola Red Bull) monte o molde no Corel primeiro; qualquer ajuste entra no molde e o mockup é atualizado
+  a partir dele, sem o dono pedir. Nos mockups antigos (Polo, Dupla etc.) monte direto no Photoshop.
 - **Nunca mexer nos quadros do mockup** (LOGO, DETALHE GOLA, M. DIREITA, M. ESQUERDA): são padrão
   e mostram ao cliente o que vai na manga e na gola. Não esconder camadas nem colar recortes. Eles se
   atualizam sozinhos; o PNG que substitui GOLA DE DENTRO e MANGA precisa ter o mesmo tamanho em
