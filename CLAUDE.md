@@ -37,6 +37,9 @@ reinicie os dois.
   ficha trouxer; no calção o dono quer o número (e o logo da LED) mesmo assim.
 - O círculo "LED" dos modelos do catálogo é reserva do escudo do cliente: troque pelo escudo.
 - Nada vai ao cliente sem o dono mandar.
+- **Horário de arte (dono, 08/12/2026):** arte só vai ao cliente de segunda a sexta, das 8h às 17h. Aprovada
+  fora disso, fica em `ARTES\CLIENTES\FILA DE ENVIO.md` e sai no dia útil seguinte às 8h. O atendente já
+  segura sozinho (`src\horario-arte.js`; `arte-cliente` fora do horário só com `agora:true` se o dono mandar).
 - **Economia de tokens:** uma conversa por cliente/tarefa. Ao começar um cliente, leia o
   `PEDIDO*.txt` e o `STATUS.md` da pasta dele (`ARTES\CLIENTES\<CLIENTE>\`) antes de mexer. Ao
   terminar uma rodada ou quando o dono pedir para fechar, atualize o `STATUS.md` (pronto / em
