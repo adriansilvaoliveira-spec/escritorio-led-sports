@@ -47,7 +47,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
   o dela e manter o da LED. Só muda se o dono mandar para aquele cliente.
 - Calção não leva bolso (nem desenhado no mockup), mesmo que a referência mostre (dono, 08/12/2026).
   Bermuda (kit passeio) tem bolso: o mockup leva só a camisa polo, sem calção, e a bermuda vai em
-  imagem separada, de base de bermuda.
+  imagem separada, de base de bermuda. Na bermuda: escudo com cerca de 80 mm e logo LED com cerca
+  de 55 mm, na mesma altura, a LED no lugar da base (dono aprovou, 08/12/2026, Stadium Soccer).
 - Modelo slim: gola lisa, sem as linhas/listras da arte de referência.
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
