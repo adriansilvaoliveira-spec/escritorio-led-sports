@@ -238,3 +238,8 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 
 ## Malta: sem punho (dono, 08/12/2026, Atlântico V.D.A)
 - O Malta não tem punho: não pintar a barra da manga em outra cor, senão o cliente acha que tem punho.
+
+## Perspectiva do mockup: NUNCA mexer (dono, 08/12/2026)
+- Não alterar perspectiva, deformação, tamanho, posição nem máscara das peças da base. Trocar só o CONTEÚDO do
+  objeto inteligente (mesmo tamanho e 300 dpi), desenhando reto na peça aberta: quem dá a curva é o objeto.
+- Só mexer quando o dono pedir, e só naquele pedido (ex.: faixa na frente da bermuda do Ferroviário).
