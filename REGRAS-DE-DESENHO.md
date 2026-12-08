@@ -247,3 +247,10 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 ## Duplo clique vai DIRETO ao Illustrator (dono, 08/12/2026)
 - Sem arquivo intermediário do Photoshop (.psb) entre o objeto inteligente e o .ai. Troque o conteúdo do objeto
   da base pelo .ai com o mesmo tamanho em pixels e resolução, mantendo a perspectiva intocada.
+
+## Logo em vetor: o jeito aprovado (dono, 08/12/2026, F&R Salgados) - fazer TODOS assim
+- Procure o vetor pronto antes. Sem ele, no Illustrator: letras de destaque e manuscritos traçados em cima do
+  original, textos comuns redigitados em fonte parecida, desenhos e ícones redesenhados em curvas limpas.
+  Nunca entregar só imagem ampliada ou traçado automático tremido. Salvar .ai e .eps no BANCO DE DADOSSCUDOS.
+- LED na camisa: 50 mm de largura, na posição do molde de costura; escudo do peito com 85 mm de altura.
+  Rascunho plano também é feito em tamanho real, com essas medidas.
