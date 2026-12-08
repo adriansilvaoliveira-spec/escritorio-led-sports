@@ -37,6 +37,9 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Número, escudo e logo da LED têm lugar fixo. Em dúvida, abrir um molde fechado do mesmo modelo e
   copiar as posições. No Madrid (mm): número das costas centro X=811, topo 632, altura 240; escudo
   do peito topo 645, centro X 222, altura 85; LED SPORTS no lugar do molde base, branca por cima.
+- REGRA (dono, 08/12/2026, Ferroviário): o lugar e o tamanho do número NÃO mudam de forma nenhuma,
+  em nenhum modelo, nem para caber a arte. Quem se ajusta é a arte (mascote vai para o lado, diminui).
+  Costas: centralizado, topo uns 24 a 26 cm abaixo da borda de cima da peça, 20 a 24 cm de altura.
 - Calção normal (Madrid): escudo centro (332,-662) numa perna; na outra, logo LED e número (centro
   X=808, topo -629, altura 80). Calção novo: escudo centro (+540,-473) da peça; número centro X +222,
   topo -438, logo LED acima (topo -421).
