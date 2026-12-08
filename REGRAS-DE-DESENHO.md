@@ -235,3 +235,6 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 - Salvou, fecha o arquivo. Trabalhe com um documento aberto por vez.
 - Ao terminar a rodada, feche o Photoshop, o Illustrator e o CorelDRAW. Arquivo que não é do seu trabalho
   e está sem salvar não se fecha sem o ok do dono.
+
+## Malta: sem punho (dono, 08/12/2026, Atlântico V.D.A)
+- O Malta não tem punho: não pintar a barra da manga em outra cor, senão o cliente acha que tem punho.
