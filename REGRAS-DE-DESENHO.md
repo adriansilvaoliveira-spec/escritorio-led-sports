@@ -133,6 +133,10 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 - Escudo escuro em camisa escura: contorno branco (peito e calções).
 - Nome e número só entram se a arte do cliente ou a ficha trouxerem. No calção o dono quer o número e
   a logo da LED.
+- FILTRAR O PEDIDO antes de desenhar (dono, 08/12/2026, Ferroviário: não quer repetir o que vai e o
+  que não vai): conferir a conversa do cliente (`C:\LED-atendente\atendente\dados\conversas.json`) e
+  pôr só o que ele pediu. A ficha de desenho pode estar errada; vale o que o cliente disse e mandou.
+  Camisa de torcida não leva número, nome nem calção, a não ser que ele peça.
 - Sem fonte escolhida pelo cliente: Liverpool, Flamengo ou Adidas (Liverpool primeiro). Avisar qual
   usou. Conferir se a fonte desenha os acentos e o Ç.
 - Nome do time, quando for nas costas, vai em cima do número.
