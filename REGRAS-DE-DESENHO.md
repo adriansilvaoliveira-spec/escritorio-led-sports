@@ -59,14 +59,16 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 ## Corel primeiro ou direto no Photoshop: depende do mockup (dono, 07/12/2026)
 - Mockups NOVOS (Madrid, Isin, Liverpool, Apollo Nova = gola Red Bull): montar no CorelDRAW primeiro (molde de
   costura) e depois no Photoshop.
-- Mockups ANTIGOS (todos os outros: Polo, Gola Dupla etc.): montar tudo DIRETO no Photoshop, na base de mockup
-  do modelo, sem molde de costura no Corel.
+- Mockups ANTIGOS (todos os outros: Polo, Gola Dupla, Malta etc.): montar tudo DIRETO no Photoshop, na base de
+  mockup do modelo, sem molde de costura no Corel.
 - Mantenha tudo vetorizado: camadas de forma e objetos inteligentes vetoriais, escudo e logos em vetor,
   textos vivos. Nada de imagem raster achatada. Continuam valendo: paleta, contorno grosso, tudo desmembrado,
   LED no lugar de sempre e nada ao cliente sem o ok do dono.
 - O molde de costura só entra se o dono pedir.
 
 ## Objeto inteligente do mockup abre no Illustrator (dono, 07/12/2026, COHAB)
+- REGRA FIXA, reforçada pelo dono em 08/12/2026: vale em TODO mockup, sem ele pedir. Antes de entregar,
+  conferir peça por peça que o duplo clique abre no Illustrator.
 - Vale para arte feita no Illustrator, direto no Photoshop ou vinda do molde do Corel: ao clicar no objeto
   inteligente da peça (frente, costas, manga...), tem de abrir no ILLUSTRATOR, nunca no navegador.
 - Então o conteúdo do objeto inteligente é sempre um arquivo `.ai` (salvo com compatibilidade PDF), com a
