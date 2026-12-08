@@ -243,3 +243,7 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 - Não alterar perspectiva, deformação, tamanho, posição nem máscara das peças da base. Trocar só o CONTEÚDO do
   objeto inteligente (mesmo tamanho e 300 dpi), desenhando reto na peça aberta: quem dá a curva é o objeto.
 - Só mexer quando o dono pedir, e só naquele pedido (ex.: faixa na frente da bermuda do Ferroviário).
+
+## Duplo clique vai DIRETO ao Illustrator (dono, 08/12/2026)
+- Sem arquivo intermediário do Photoshop (.psb) entre o objeto inteligente e o .ai. Troque o conteúdo do objeto
+  da base pelo .ai com o mesmo tamanho em pixels e resolução, mantendo a perspectiva intocada.
