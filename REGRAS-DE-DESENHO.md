@@ -168,8 +168,8 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 - O PNG que substitui o conteúdo de um objeto inteligente de controle precisa ter o mesmo tamanho em
   pixels e a mesma resolução (300 dpi) do conteúdo original, senão o quadro sai ampliado.
 - Conferir cada JPG antes de mandar ao dono: sem sobra de cor da base, nada cortado.
-- Faixa lateral e recorte ficam no mockup com a largura e o lugar reais, e a LED no lugar da base: não
-  alargar nem puxar faixa para dentro para um nome aparecer; se não couber, diminuir o nome (dono,
+- Nome escrito na lateral da bermuda: na vista de FRENTE do mockup pode alargar a faixa para o nome ser
+  lido (costas e molde ficam na largura real). A LED e o escudo nunca saem do lugar da base (dono,
   08/12/2026, bermuda do Ferroviário).
 
 - Modelo novo de camisa (gola, punho, recorte): fazer numa cópia da base, DENTRO dos objetos
