@@ -230,3 +230,8 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 - Textura de camisa vinda do Firefly: reduzir a 3 cores da paleta e vetorizar com UM objeto por cor (preto/fundo, cinza, ouro). Calção: faixa central de 10 cm com a mesma textura; sem faixas laterais.
 - Download do Firefly não precisa pedir: o dono liberou ("pode fazer").
 - Slim: gola e punhos na cor do cliente; peça "Y" (40x41 no molde) e V do pescoço seguem a cor que o dono mandar; etiqueta do pescoço nas costas (id 2053 no calção normal, 1985 no novo) escondida.
+
+## Computador leve (dono, 08/12/2026)
+- Salvou, fecha o arquivo. Trabalhe com um documento aberto por vez.
+- Ao terminar a rodada, feche o Photoshop, o Illustrator e o CorelDRAW. Arquivo que não é do seu trabalho
+  e está sem salvar não se fecha sem o ok do dono.
