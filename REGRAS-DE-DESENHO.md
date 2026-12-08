@@ -140,6 +140,10 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 - Sem fonte escolhida pelo cliente: Liverpool, Flamengo ou Adidas (Liverpool primeiro). Avisar qual
   usou. Conferir se a fonte desenha os acentos e o Ç.
 - Nome do time, quando for nas costas, vai em cima do número.
+- Padrão do nome do time nas costas (dono, 08/12/2026, Ferroviário; modelo: Brasinha): logo abaixo do
+  logo LED (topo uns 13 cm abaixo da borda de cima), GRANDE (uns 28 cm), centralizado. "Futebol Clube"
+  ou "Esporte Clube" vai pequeno embaixo, no canto direito do nome. Se o braço do manequim tapar uma
+  letra, ajustar só no mockup, nunca encolher no molde.
 - Nome e número NUNCA em curvas: ficam em texto vivo, na própria fonte, em todos os moldes (costas e
   calção), para quem for produzir ver qual é a fonte e poder redigitar. Efeito em arco, degradê ou
   contorno é aplicado no texto sem converter. Conferir no .cdr antes de entregar.
