@@ -32,7 +32,8 @@ ids = camadas(doc, []);
 for (var i = 0; i < ids.length; i++) {
   var d = dados(ids[i]); if (!d.hasKey(s('smartObject'))) continue;
   var so = d.getObjectValue(s('smartObject')); var nome = so.getString(s('fileReference'));
-  if (!/\.ai$/i.test(nome) || !orig[ids[i]]) continue;
+  if (!/\.(ai|psb)$/i.test(nome) || !orig[ids[i]]) continue;
+  nome = nome.replace(/\.psb$/i, '.ai');  // peca ja embrulhada: refaz a partir do .ai atualizado
   var chave = d.getObjectValue(s('smartObjectMore')).getString(s('ID'));
   if (vistos[chave]) continue; vistos[chave] = 1;
   r.push([ids[i], nome, orig[ids[i]][0], orig[ids[i]][1], orig[ids[i]][2]].join('|'));
@@ -47,9 +48,9 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
 var d = app.open(new File(arguments[0]));
 var ab = d.artboards[0].artboardRect, x0 = ab[0], y0 = ab[1];
 var fx = Number(arguments[2]) / (ab[2] - x0), fy = Number(arguments[3]) / (y0 - ab[3]);
-var itens = [];
+var itens = [], escondidas = [];
 for (var l = 0; l < d.layers.length; l++) {
-  var ly = d.layers[l]; ly.locked = false; var vis = ly.visible; ly.visible = true;
+  var ly = d.layers[l]; ly.locked = false; if (!ly.visible) { escondidas.push(ly); ly.visible = true; }
   for (var k = 0; k < ly.pageItems.length; k++) if (ly.pageItems[k].parent == ly) itens.push(ly.pageItems[k]);
 }
 for (var j = 0; j < itens.length; j++) {
@@ -59,6 +60,7 @@ for (var j = 0; j < itens.length; j++) {
   it.position = [x0 + (p[0] - x0) * fx, y0 + (p[1] - y0) * fy];
   it.hidden = hd; it.locked = lk;
 }
+for (var h = 0; h < escondidas.length; h++) escondidas[h].visible = false;
 d.artboards[0].artboardRect = [x0, y0, x0 + Number(arguments[2]), y0 - Number(arguments[3])];
 var o = new IllustratorSaveOptions(); o.pdfCompatible = true;
 d.saveAs(new File(arguments[1]), o);
