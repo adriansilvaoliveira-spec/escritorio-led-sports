@@ -64,7 +64,8 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Mantenha tudo vetorizado: camadas de forma e objetos inteligentes vetoriais, escudo e logos em vetor,
   textos vivos. Nada de imagem raster achatada. Continuam valendo: paleta, contorno grosso, tudo desmembrado,
   LED no lugar de sempre e nada ao cliente sem o ok do dono.
-- O molde de costura só entra se o dono pedir.
+- O molde de costura só entra se o dono pedir. Nos mockups antigos o molde de produção é feito pela produção:
+  entregue só as peças planas (os "quadrados") em vetor (dono, 08/12/2026).
 
 ## Objeto inteligente do mockup abre no Illustrator (dono, 07/12/2026, COHAB)
 - REGRA FIXA, reforçada pelo dono em 08/12/2026: vale em TODO mockup, sem ele pedir. Antes de entregar,
