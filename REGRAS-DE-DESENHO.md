@@ -285,3 +285,5 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 ## Fonte: nunca converter em curva (dono, 09/12/2026)
 - A produção precisa saber quais fontes foram usadas. NUNCA converter texto em curva nos arquivos de arte (.ai, .eps, .cdr): deixar o texto vivo com a fonte à mostra. Se o mockup exigir a cópia em curva (degradê em texto vivo sai preto no Photoshop), a cópia em curva fica só para o mockup e o texto vivo continua no arquivo, com a fonte anotada no STATUS.md. Portuguesa de Quinta foi aprovada assim (curvas para o mockup, texto vivo escondido no COSTAS.ai); daqui para frente, texto vivo visível.
 
+- Toda pasta de cliente leva um arquivo FONTES USADAS.txt (fonte, tamanho e onde está o texto vivo), criado ou atualizado em toda arte que usar texto (dono, 09/12/2026). O Desenho e o Mockup mantêm esse arquivo junto com o STATUS.md.
+
