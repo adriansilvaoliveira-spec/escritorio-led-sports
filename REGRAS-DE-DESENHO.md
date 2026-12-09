@@ -240,6 +240,9 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 ## Malta: sem punho (dono, 08/12/2026, Atlântico V.D.A)
 - O Malta não tem punho: não pintar a barra da manga em outra cor, senão o cliente acha que tem punho.
 
+## Paris também não tem punho (dono, 08/12/2026, Portuguesa de Quinta)
+- Antes de pintar a barra da manga, confira o molde de costura do modelo: sem peça de punho, sem faixa na barra.
+
 ## Perspectiva do mockup: NUNCA mexer (dono, 08/12/2026)
 - Não alterar perspectiva, deformação, tamanho, posição nem máscara das peças da base. Trocar só o CONTEÚDO do
   objeto inteligente (mesmo tamanho e 300 dpi), desenhando reto na peça aberta: quem dá a curva é o objeto.
