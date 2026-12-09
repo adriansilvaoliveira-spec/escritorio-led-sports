@@ -279,3 +279,5 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
   (B57E10 / F9DF7B / FFF3A6), nunca amarelo chapado.
 
 - Degradê dourado em texto ou número: UM degradê só sobre o conjunto (nome na horizontal, número na vertical), nunca um degradê por letra (dono, 09/12/2026, Portuguesa de Quinta).
+
+- Script do Illustrator: espessura de traço é strokeWidth (strokeWeight é ignorado sem erro). Degradê vertical em objeto: girar 90, aplicar o degradê horizontal e girar -90 com changeFillGradients=true (GradientColor.angle não pega).
