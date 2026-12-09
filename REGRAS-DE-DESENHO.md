@@ -267,3 +267,13 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
   Nunca entregar só imagem ampliada ou traçado automático tremido. Salvar .ai e .eps no BANCO DE DADOSSCUDOS.
 - LED na camisa: 50 mm de largura, na posição do molde de costura; escudo do peito com 85 mm de altura.
   Rascunho plano também é feito em tamanho real, com essas medidas.
+
+## Referência: levar TODOS os detalhes (dono, 08/12/2026, Portuguesa de Quinta)
+- Quando o cliente ou o dono escolhe um modelo (Aimari etc.), a camisa tem de ficar igual a ele: textura, faixas,
+  laterais e barra. Textura "parecida" é recusada. Se não der para vetorizar sem perder detalhe, usar o painel
+  original em imagem (alta resolução) e avisar.
+- Faixas e filetes do desenho não encostam no escudo, no logo da LED nem no nome: subir ou afastar o filete.
+
+## Dourado (dono, 08/12/2026)
+- "O dourado que a gente usa" é o degradê de `DESENHO\BANCO DE DADOS\DOURADO.pdf`
+  (B57E10 / F9DF7B / FFF3A6), nunca amarelo chapado.
