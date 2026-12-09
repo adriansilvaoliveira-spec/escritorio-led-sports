@@ -245,9 +245,18 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
   objeto inteligente (mesmo tamanho e 300 dpi), desenhando reto na peça aberta: quem dá a curva é o objeto.
 - Só mexer quando o dono pedir, e só naquele pedido (ex.: faixa na frente da bermuda do Ferroviário).
 
-## Duplo clique vai DIRETO ao Illustrator (dono, 08/12/2026)
-- Sem arquivo intermediário do Photoshop (.psb) entre o objeto inteligente e o .ai. Troque o conteúdo do objeto
-  da base pelo .ai com o mesmo tamanho em pixels e resolução, mantendo a perspectiva intocada.
+## Como ligar o .ai sem perder a curva da peça (descoberto em 08/12/2026, Paris e F&R)
+- NUNCA colocar o `.ai` direto num objeto inteligente deformado da base: o Photoshop mantém os números da
+  transformação mas desenha a peça RETA (manga sem curva). Foi isso que o dono viu várias vezes.
+- Use `ferramentas\ligar-ai-sem-perder-perspectiva.ps1`: embrulha cada `.ai` num `.psb` no mesmo tamanho e
+  resolução do conteúdo da base (duplo clique abre o .psb e nele o .ai). O dono aceitou esse caminho no Atlântico
+  ("se tiver assim, tá bom"); direto ao Illustrator ele prefere, mas só onde não deforma.
+- Antes de mostrar QUALQUER mockup, rode `ferramentas\conferir-perspectiva.ps1 -Base ... -Mockup ...`: tem de dar
+  0 problemas (diferença só de tamanho do LOGO LED, quando ajustado a 50 mm, é aceitável) e compare a olho com a base.
+
+## Símbolo na gola (dono, 08/12/2026, F&R Gola Dupla)
+- Onde a base mostra o escudo do cliente na gola (ex.: Gola Dupla, nos dois lados), o do cliente tem de ir ali,
+  na mesma posição e inclinação. Nunca trocar por botão liso nem deixar sem.
 
 ## Logo em vetor: o jeito aprovado (dono, 08/12/2026, F&R Salgados) - fazer TODOS assim
 - Procure o vetor pronto antes. Sem ele, no Illustrator: letras de destaque e manuscritos traçados em cima do
