@@ -281,6 +281,10 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 
 ## Computador leve (dono, 08/12/2026)
 - Salvou, fecha o arquivo. Trabalhe com um documento aberto por vez.
+- **Terminou um serviço, feche tudo dele antes de começar o outro** (dono repetiu em 10/12/2026: PC pesado
+  trava o Illustrator). Só fica aberto o que o dono pediu para ver.
+- Elemento da arte **nunca cortado nem picotado** (dono, 10/12/2026, Colégio Novo Mundo): mundo, número, faixa
+  e onda inteiros, passando da borda. **Melhor sobrar do que faltar**; a produção corta depois.
 - Ao terminar a rodada, feche o Photoshop, o Illustrator e o CorelDRAW. Arquivo que não é do seu trabalho
   e está sem salvar não se fecha sem o ok do dono.
 
