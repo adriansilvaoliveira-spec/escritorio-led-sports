@@ -2,6 +2,19 @@
 
 Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQUI.
 
+## GOLA V: ACABAMENTOS (ler SEMPRE, dono, 10/12/2026)
+A Gola V tem QUATRO acabamentos. Todos aparecem no mockup e todos são pintados de PRETO liso (outra cor
+só se o dono pedir):
+1. `gola`
+2. `viés gola` (o detalhe da gola; na frente vem desligado na base: LIGAR)
+3. `viés manga`
+4. `viés barra`
+- Frente e costas. Nenhum fica escondido e nenhum fica na cor da base (é do cliente anterior).
+- NUNCA trocar o conteúdo dessas camadas (retângulo cheio deforma o desenho) e NUNCA inventar listra:
+  rodar `ferramentas\acabamentos-gola-v.jsx` no mockup, que só pinta o desenho original.
+- Gola V não tem punho (quem tem é o City).
+- Antes de mostrar: ampliar a gola, a manga e a barra e contar os quatro, frente e costas.
+
 ## Antes de montar qualquer arte (conferir item por item, sem o dono cobrar)
 - Imagem ou elemento em BAIXA QUALIDADE (foto, taça, mascote, selo recortado de referência): passar
   OBRIGATORIAMENTE pelo Firefly na web (modelo Gemini 3.1 / Nano Banana 2, resolução 4K, com a
@@ -63,13 +76,6 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 
 ## Símbolo grande e personagem (dono, 10/12/2026, Adega MS)
 - O símbolo das costas nunca cobre o rosto do personagem: descer o personagem (e o símbolo, se preciso).
-
-## Acabamentos da Gola V: lisos e pretos (dono, 10/12/2026, Adega MS)
-- Gola, viés da gola e viés da manga: pintar de PRETO liso (outra cor só se o dono pedir a cor).
-- NUNCA pôr listra, filete ou detalhe na gola ou em qualquer viés.
-- Barra NÃO tem viés: esconder a camada `viés barra` (frente e costas). Nenhuma linha na barra.
-- "Pintar o detalhe da gola" = pintar o próprio viés da gola, inteiro; não criar uma linha nova.
-- A cor que veio na base é do cliente anterior: não deixar.
 
 ## O que trocar no mockup (dono, 10/12/2026)
 - Pedido "só camisa": mostrar só `ARTE CAMISETA`.

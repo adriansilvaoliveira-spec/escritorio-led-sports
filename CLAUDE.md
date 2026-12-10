@@ -5,7 +5,7 @@ para a LED SPORTS ATIBAIA. Repositório no GitHub: `escritorio-led-sports` (púb
 
 ## Regras de desenho (molde de costura e mockup) — valem sempre, sem o dono repetir
 
-**Antes de qualquer desenho, leia [REGRAS-DE-DESENHO.md](REGRAS-DE-DESENHO.md)**, a lista completa.
+**Obrigatório: antes de abrir qualquer programa, use a skill `mockup-led` e releia as regras do modelo.** **Antes de qualquer desenho, leia [REGRAS-DE-DESENHO.md](REGRAS-DE-DESENHO.md)**, a lista completa.
 Correção do dono que valha para outros pedidos vai para lá. Os funcionários Desenho (4404) e Mockup
 (4405) recebem esse arquivo junto com o papel (`agente-fichas/server.js`); mudou o arquivo,
 reinicie os dois.

@@ -10,8 +10,8 @@ Leia `REGRAS-DE-DESENHO.md` e decida, sem perguntar ao dono:
 1. **Programa pelo modelo.** Madrid, Isin, Liverpool, Apollo Nova (gola Red Bull): molde no Corel primeiro.
    Todos os outros (Gola V, Polo, Gola Dupla, Malta...): direto no Photoshop, sem molde.
 2. **Peças do pedido.** "Só camisa": mostrar só `ARTE CAMISETA`; sem calção, meião, número ou nome.
-3. **Acabamentos:** Gola V = gola e viés (gola e manga) pretos lisos, sem listra; barra sem viés. City tem
-   punho. Detalhes em `REGRAS-DE-DESENHO.md`.
+3. **Acabamentos:** Gola V = os QUATRO (gola, viés da gola, da manga e da barra) visíveis e pretos, com
+   `ferramentas\acabamentos-gola-v.jsx`. Nunca trocar o conteúdo deles. City tem punho.
 4. **O que nunca mexer:** quadros de detalhe e perspectiva. Nunca inventar linha ou detalhe.
 5. **Fixos:** logo da LED na frente e nas costas, no lugar padrão. Escudo pequeno no peito. O lugar e o
    tamanho vêm da própria base: veja a tabela "Lugar e tamanho do escudo e do logo da LED" em
