@@ -17,7 +17,9 @@ só se o dono pedir):
 - Antes de mostrar: ampliar a gola, a manga e a barra e contar os quatro, frente e costas.
 - TRAVA: cada mockup só é mostrado com `ferramentas\conferir-vies.ps1 -Mockup <psd> -Cor R,G,B -Corrigir`
   saindo `OK vies`. Rodar em TODOS (cada modelo e cada cliente); acabamento não se herda do anterior.
-- A barra das costas é fina, igual à da frente: a base vem com uma tarja larga que não existe no molde.
+- O viés é um FRISO FINO e curvo, como na base `MODELO V.psd`. Faixa grossa e reta na manga ou na barra
+  é o desenho trocado (tarja), mesmo na cor certa: devolver as camadas da base (`-Corrigir`).
+- Mockup novo nasce da BASE, nunca da cópia do mockup de outro cliente ou modelo.
 
 ## Antes de montar qualquer arte (conferir item por item, sem o dono cobrar)
 - Imagem ou elemento em BAIXA QUALIDADE (foto, taça, mascote, selo recortado de referência): passar

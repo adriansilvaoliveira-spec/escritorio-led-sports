@@ -57,8 +57,10 @@ function Diferente($x, $y) {
 $erros = 0
 foreach ($id in $b.Keys) {
   $x = $b[$id]
-  if (-not $m.ContainsKey($id)) { "APAGADA/TROCADA: $($x[2])"; $erros++; continue }
   $y = $m[$id]
+  # camada devolvida da base (conferir-vies) ganha id novo: vale a de mesmo caminho
+  if (-not $y) { $y = $m.Values | Where-Object { $_[2] -eq $x[2] } | Select-Object -First 1 }
+  if (-not $y) { "APAGADA/TROCADA: $($x[2])"; $erros++; continue }
   if ($x[0] -eq 'SO') {
     if ($y[0] -ne 'SO') { "DEIXOU DE SER OBJETO INTELIGENTE: $($x[2])"; $erros++; continue }
     $motivos = @()

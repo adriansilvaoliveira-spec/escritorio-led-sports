@@ -29,8 +29,8 @@ anterior esteja certo: **nada do viés se herda de um arquivo para outro**.
 1. **Cor:** preto, ou a cor que o dono pediu para ESTE cliente (anotada no `STATUS.md` da pasta; leia antes).
 2. Depois de montar, rodar em CADA mockup (um por um, nunca só no primeiro):
    `ferramentas\conferir-vies.ps1 -Mockup "<psd>" -Cor R,G,B -Corrigir`
-   Ele pinta os oito (frente e costas), afina a barra das costas (a base vem com uma tarja larga),
-   salva e refaz o JPG.
+   Ele devolve os oito frisos ORIGINAIS da base (finos e curvos), pinta, salva e refaz o JPG. Compara o
+   desenho com a base, não só a cor: viés grosso, reto ou em faixa é erro (`DESENHO TROCADO`).
 3. Só mostre ou envie o mockup cujo resultado saiu **`OK vies`**. Qualquer outra linha = consertar antes.
    Mexeu no mockup depois? Rodar de novo.
 4. Mesmo com `OK vies`, ampliar gola, mangas e as duas barras e olhar.
