@@ -61,6 +61,10 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - City: TEM punho (`MODELO CITY.psd`).
 - Antes de montar, conferir qual dos dois é. Cliente sem punho com gola V = base `MODELO V`.
 
+## Símbolo grande e personagem (dono, 10/12/2026, Adega MS)
+- O símbolo das costas nunca cobre o rosto do personagem: descer o personagem (e o símbolo, se preciso).
+- Cor de viés ou de gola só muda quando o dono pedir a cor.
+
 ## Viés e punho são padrão (dono, 10/12/2026, Adega MS)
 - NUNCA trocar nem recolorir viés (manga, barra, gola) ou punho no mockup: ficam como estão na base.
 - No mockup, trocar só frente, costas, mangas e gola. Pedido "só camisa": mostrar só `ARTE CAMISETA`.
