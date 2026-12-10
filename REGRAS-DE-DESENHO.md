@@ -56,6 +56,11 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
+## Viés e punho são padrão (dono, 10/12/2026, Adega MS)
+- NUNCA trocar nem recolorir viés (manga, barra, gola) ou punho no mockup: ficam como estão na base.
+- No mockup, trocar só frente, costas, mangas e gola. Pedido "só camisa": mostrar só `ARTE CAMISETA`.
+- Decidir programa e peças por estas regras, sem perguntar ao dono (passo a passo em `.claude/skills/mockup-led`).
+
 ## Corel primeiro ou direto no Photoshop: depende do mockup (dono, 07/12/2026)
 - Mockups NOVOS (Madrid, Isin, Liverpool, Apollo Nova = gola Red Bull): montar no CorelDRAW primeiro (molde de
   costura) e depois no Photoshop.
