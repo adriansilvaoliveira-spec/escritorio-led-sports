@@ -86,6 +86,8 @@ só se o dono pedir):
 - Antes de montar, abrir o objeto inteligente da FRENTE da própria base do modelo e copiar centro e tamanho
   do logo da LED e do escudo que já estão lá. Nas costas, não mover a camada do LED da base.
 - LED ou escudo sumindo no fundo: contorno preto grosso (ou LED branco com contorno), sem mudar o lugar.
+- Contorno preto do LED: GROSSO. Na peça Illustrator em tamanho de tela (595 mm = 830,88 pt), traço de 10,5 pt
+  atrás do logo branco; nas costas, mesma espessura aparente (aprovado na Adega MS, 10/12/2026).
 - Medidas já conferidas (px da tela da frente, 1154x1456):
 
 | Base | LED centro / largura | Escudo centro / altura |
