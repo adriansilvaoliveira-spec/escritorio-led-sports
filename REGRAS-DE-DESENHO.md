@@ -15,6 +15,9 @@ só se o dono pedir):
   rodar `ferramentas\acabamentos-gola-v.jsx` no mockup, que só pinta o desenho original.
 - Gola V não tem punho (quem tem é o City).
 - Antes de mostrar: ampliar a gola, a manga e a barra e contar os quatro, frente e costas.
+- TRAVA: cada mockup só é mostrado com `ferramentas\conferir-vies.ps1 -Mockup <psd> -Cor R,G,B -Corrigir`
+  saindo `OK vies`. Rodar em TODOS (cada modelo e cada cliente); acabamento não se herda do anterior.
+- A barra das costas é fina, igual à da frente: a base vem com uma tarja larga que não existe no molde.
 
 ## Antes de montar qualquer arte (conferir item por item, sem o dono cobrar)
 - Imagem ou elemento em BAIXA QUALIDADE (foto, taça, mascote, selo recortado de referência): passar
