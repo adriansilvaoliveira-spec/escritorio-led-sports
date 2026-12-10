@@ -75,6 +75,12 @@ só se o dono pedir):
 - City: TEM punho (`MODELO CITY.psd`).
 - Antes de montar, conferir qual dos dois é. Cliente sem punho com gola V = base `MODELO V`.
 
+## Barra branca na arte do catálogo (dono, 10/12/2026, Adega MS)
+
+A parte de baixo da camisa **nunca fica branca** quando o fundo é escuro: a arte do Aimari pode trazer um
+fundo branco por baixo de tudo, que aparece na barra. Pintar de preto no `.ai`/EPS e **ampliar a barra da
+frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
+
 ## Símbolo grande e personagem (dono, 10/12/2026, Adega MS)
 - O símbolo das costas nunca cobre o rosto do personagem: descer o personagem (e o símbolo, se preciso).
 
