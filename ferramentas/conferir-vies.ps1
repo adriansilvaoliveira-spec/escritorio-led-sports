@@ -3,7 +3,7 @@
 #   conferir-vies.ps1 -Mockup "...psd" -Cor 255,192,14      confere a cor que o dono pediu
 #   ... -Corrigir   devolve as camadas originais da base, pinta os oito e refaz o JPG
 param([Parameter(Mandatory)][string]$Mockup, [int[]]$Cor = @(0, 0, 0), [switch]$Corrigir,
-  [string]$Base)
+  [string]$Base, [int[]]$Detalhe)  # -Detalhe R,G,B: cor so do vies da gola (frente e costas)
 $ErrorActionPreference = 'Stop'
 if (-not $Base) {
   $raiz = $Mockup.Substring(0, $Mockup.IndexOf('\ARTES\'))
@@ -15,7 +15,9 @@ function Test-Vies($modo) { $ps.DoJavaScript($conf, [object[]]@($Mockup, $Cor[0]
 if ($Corrigir) {
   [void](Test-Vies 'corrigir')
   $pinta = [IO.File]::ReadAllText("$PSScriptRoot\acabamentos-gola-v.jsx", [Text.Encoding]::UTF8)
-  [void]$ps.DoJavaScript($pinta, [object[]]@($Mockup, $Cor[0], $Cor[1], $Cor[2]), 1)
+  $cores = @($Mockup, $Cor[0], $Cor[1], $Cor[2])
+  if ($Detalhe) { $cores += $Detalhe[0], $Detalhe[1], $Detalhe[2] }
+  [void]$ps.DoJavaScript($pinta, [object[]]$cores, 1)
 }
 $r = Test-Vies 'conferir'
 if ($Corrigir) {
