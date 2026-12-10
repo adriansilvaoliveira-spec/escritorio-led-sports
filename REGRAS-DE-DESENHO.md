@@ -9,6 +9,7 @@ só se o dono pedir):
 2. `viés gola` (o detalhe da gola; na frente vem desligado na base: LIGAR)
 3. `viés manga`
 4. `viés barra`
+- "Gola preta com detalhe amarelo" = `gola` preta e `viés gola` amarelo; manga e barra seguem pretas.
 - Frente e costas. Nenhum fica escondido e nenhum fica na cor da base (é do cliente anterior).
 - NUNCA trocar o conteúdo dessas camadas (retângulo cheio deforma o desenho) e NUNCA inventar listra:
   rodar `ferramentas\acabamentos-gola-v.jsx` no mockup, que só pinta o desenho original.
