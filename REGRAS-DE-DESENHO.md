@@ -56,6 +56,11 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - Tamanho de escudo e logos é padrão, NÃO copiar o tamanho da imagem de referência: escudo do peito
   85 mm de altura, mangas 80 mm; calção e logos LED como no molde fechado do mesmo modelo.
 
+## Gola V não é City (dono, 10/12/2026, Adega MS)
+- Gola V: acabamento em VIÉS, SEM punho (`MODELO V.psd`).
+- City: TEM punho (`MODELO CITY.psd`).
+- Antes de montar, conferir qual dos dois é. Cliente sem punho com gola V = base `MODELO V`.
+
 ## Viés e punho são padrão (dono, 10/12/2026, Adega MS)
 - NUNCA trocar nem recolorir viés (manga, barra, gola) ou punho no mockup: ficam como estão na base.
 - No mockup, trocar só frente, costas, mangas e gola. Pedido "só camisa": mostrar só `ARTE CAMISETA`.
