@@ -63,11 +63,16 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 
 ## Símbolo grande e personagem (dono, 10/12/2026, Adega MS)
 - O símbolo das costas nunca cobre o rosto do personagem: descer o personagem (e o símbolo, se preciso).
-- Cor de viés ou de gola só muda quando o dono pedir a cor.
 
-## Viés e punho são padrão (dono, 10/12/2026, Adega MS)
-- NUNCA trocar nem recolorir viés (manga, barra, gola) ou punho no mockup: ficam como estão na base.
-- No mockup, trocar só frente, costas, mangas e gola. Pedido "só camisa": mostrar só `ARTE CAMISETA`.
+## Acabamentos da Gola V: lisos e pretos (dono, 10/12/2026, Adega MS)
+- Gola, viés da gola e viés da manga: pintar de PRETO liso (outra cor só se o dono pedir a cor).
+- NUNCA pôr listra, filete ou detalhe na gola ou em qualquer viés.
+- Barra NÃO tem viés: esconder a camada `viés barra` (frente e costas). Nenhuma linha na barra.
+- "Pintar o detalhe da gola" = pintar o próprio viés da gola, inteiro; não criar uma linha nova.
+- A cor que veio na base é do cliente anterior: não deixar.
+
+## O que trocar no mockup (dono, 10/12/2026)
+- Pedido "só camisa": mostrar só `ARTE CAMISETA`.
 - Decidir programa e peças por estas regras, sem perguntar ao dono (passo a passo em `.claude/skills/mockup-led`).
 
 ## Lugar e tamanho do escudo e do logo da LED (dono, 10/12/2026): copiar da base, NUNCA no olho
