@@ -61,6 +61,19 @@ Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQU
 - No mockup, trocar só frente, costas, mangas e gola. Pedido "só camisa": mostrar só `ARTE CAMISETA`.
 - Decidir programa e peças por estas regras, sem perguntar ao dono (passo a passo em `.claude/skills/mockup-led`).
 
+## Lugar e tamanho do escudo e do logo da LED (dono, 10/12/2026): copiar da base, NUNCA no olho
+- Antes de montar, abrir o objeto inteligente da FRENTE da própria base do modelo e copiar centro e tamanho
+  do logo da LED e do escudo que já estão lá. Nas costas, não mover a camada do LED da base.
+- LED ou escudo sumindo no fundo: contorno preto grosso (ou LED branco com contorno), sem mudar o lugar.
+- Medidas já conferidas (px da tela da frente, 1154x1456):
+
+| Base | LED centro / largura | Escudo centro / altura |
+|---|---|---|
+| `MODELO V.psd` | (359, 294) / 100 | (813, 296) / 173 |
+| `MODELO CITY.psd` | (364, 327) / 122 | (793, 318) / 170 |
+
+- Modelo novo na tabela: medir uma vez na base e acrescentar a linha.
+
 ## Corel primeiro ou direto no Photoshop: depende do mockup (dono, 07/12/2026)
 - Mockups NOVOS (Madrid, Isin, Liverpool, Apollo Nova = gola Red Bull): montar no CorelDRAW primeiro (molde de
   costura) e depois no Photoshop.
