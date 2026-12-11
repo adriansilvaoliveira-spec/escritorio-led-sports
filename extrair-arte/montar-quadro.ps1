@@ -177,7 +177,12 @@ try {
   # logo da LED branco por cima; guias e ponto saem do arquivo final
   $apagar = @()
   foreach ($sh in $d.ActivePage.Shapes) {
-    if ($sh.Name -like 'LED*') { $sh.Fill.UniformColor.RGBAssign(255, 255, 255); $sh.OrderToFront() }
+    if ($sh.Name -like 'LED*') {   # o logo mora na camada dos quadros (por baixo da arte): traz para a camada da arte, branco e por cima de tudo
+      $sh.MoveToLayer($d.ActiveLayer)
+      try { $sh.Fill.UniformColor.RGBAssign(255, 255, 255) } catch {}
+      try { foreach ($f in $sh.Shapes) { $f.Fill.UniformColor.RGBAssign(255, 255, 255) } } catch {}
+      $sh.OrderToFront()
+    }
     elseif ($sh.Name -like 'GUIA *' -or $sh.Name -like 'CENTRO DA MANGA*' -or $sh.Name -eq 'PONTO DO ESCUDO') { $apagar += $sh }
   }
   foreach ($sh in $apagar) { $sh.Delete() }

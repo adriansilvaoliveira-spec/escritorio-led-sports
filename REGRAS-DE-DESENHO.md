@@ -353,3 +353,5 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
   manga DIREITA = barra no lado ESQUERDO do quadro; manga ESQUERDA = barra no lado DIREITO (lados opostos, corrigido pelo dono no mesmo dia). Nunca embaixo.
 - Costas da Gola Dupla = Gola V = Careca (dono, 11/12/2026, aprovado só nestas guias): número 177x220 mm, topo 240 mm abaixo da borda
   de cima, centralizado; nome 260x35 mm, topo 160 mm, em cima do número. Guias rosa no arquivo dos quadros.
+
+- Logo da LED no modelo novo (Extrair arte, quadros) (dono, 11/12/2026): TODA montagem leva o logo da LED SPORTS BRANCO por cima da arte, no lugar fixo do quadro, na FRENTE (shape `LED`) e nas COSTAS (shape `LED COM NÚMERO`, com o telefone). O `montar-quadro.ps1` faz sozinho (traz o logo da camada dos quadros para cima da arte e pinta de branco); conferir na prévia que ele aparece e que nada da arte (estrela, texto) fica em cima dele: se encostar, a ARTE sai do lugar, nunca o logo. Prévia do molde completo sempre em escala real (mesmo px/mm nas quatro peças).
