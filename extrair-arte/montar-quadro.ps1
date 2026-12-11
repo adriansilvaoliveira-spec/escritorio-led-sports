@@ -1,0 +1,67 @@
+﻿param(
+  [Parameter(Mandatory)][string]$Quadros,   # .cdr com os quadros (QUADROS - GOLA DUPLA, GOLA V e CARECA.cdr)
+  [Parameter(Mandatory)][string]$Peca,      # FRENTE | COSTAS | MANGA DIREITA | MANGA ESQUERDA
+  [Parameter(Mandatory)][string]$Fundo,     # PNG do fundo limpo (preenche o quadro inteiro)
+  [Parameter(Mandatory)][string]$PecasJson, # pecas.json da extracao
+  [Parameter(Mandatory)][string]$PecasDir,  # pasta PECAS (NN NOME.png)
+  [Parameter(Mandatory)][string]$Saida,     # .cdr de saida (copia do arquivo de quadros)
+  [string]$Previa = ''                      # PDF de previa (opcional)
+)
+# Encaixa a arte extraida dentro do quadro de UMA peca do molde. Tudo solto, nada agrupado.
+# O escudo vai para o PONTO DO ESCUDO (lugar fixo) e o logo da LED fica branco por cima.
+$ErrorActionPreference = 'Stop'
+$c = New-Object -ComObject CorelDRAW.Application
+Copy-Item -LiteralPath $Quadros -Destination $Saida -Force
+$d = $c.OpenDocument($Saida); $d.Unit = 3
+try {
+  $q = $null
+  foreach ($sh in $d.ActivePage.Shapes) { if ($sh.Name -eq "QUADRO $Peca") { $q = $sh } }
+  if (-not $q) { throw "quadro $Peca nao achado" }
+  $L = [double]$q.LeftX; $T = [double]$q.TopY; $W = [double]$q.SizeWidth; $H = [double]$q.SizeHeight
+
+  function Poe($arq, $nome, $u1, $v1, $u2, $v2) {
+    $d.ActiveLayer.ImportEx($arq, 802, $c.CreateStructImportOptions()).Finish()
+    $s = $d.ActiveShape
+    $s.Name = $nome
+    $s.SetSize([double]($W * ($u2 - $u1) / 1000), [double]($H * ($v2 - $v1) / 1000))
+    $s.CenterX = [double]($L + $W * ($u1 + $u2) / 2000)
+    $s.CenterY = [double]($T - $H * ($v1 + $v2) / 2000)
+    return $s
+  }
+
+  $fd = Poe $Fundo 'FUNDO' 0 0 1000 1000
+  $fd.OrderToBack()
+
+  $pecas = Get-Content -Raw -Encoding UTF8 $PecasJson | ConvertFrom-Json
+  if ($pecas.pecas) { $pecas = $pecas.pecas }
+  $ponto = $null
+  foreach ($sh in $d.ActivePage.Shapes) { if ($sh.Name -eq 'PONTO DO ESCUDO') { $ponto = $sh } }
+  $n = 0
+  foreach ($p in $pecas) {
+    $n++
+    $png = Get-ChildItem -LiteralPath $PecasDir -Filter ('{0:00} *.png' -f $n) | Select-Object -First 1
+    if (-not $png) { "SEM PNG: $($p.nome)"; continue }
+    $x1 = [double]$p.caixa[0]; $y1 = [double]$p.caixa[1]; $x2 = [double]$p.caixa[2]; $y2 = [double]$p.caixa[3]
+    $mx = ($x2 - $x1) * 0.06; $my = ($y2 - $y1) * 0.06     # mesma margem do extrair.ps1
+    $u1 = [math]::Max(0, $x1 - $mx); $v1 = [math]::Max(0, $y1 - $my)
+    $u2 = [math]::Min(1000, $x2 + $mx); $v2 = [math]::Min(1000, $y2 + $my)
+    $s = Poe $png.FullName $p.nome $u1 $v1 $u2 $v2
+    if ($p.tipo -eq 'escudo' -and $ponto -and $Peca -eq 'FRENTE') {   # lugar fixo do escudo
+      $s.CenterX = [double]$ponto.CenterX; $s.CenterY = [double]$ponto.CenterY
+    }
+    "{0}: {1:N0} x {2:N0} mm" -f $p.nome, [double]$s.SizeWidth, [double]$s.SizeHeight
+  }
+
+  # logo da LED branco por cima; guias e ponto saem do arquivo final
+  $apagar = @()
+  foreach ($sh in $d.ActivePage.Shapes) {
+    if ($sh.Name -like 'LED*') { $sh.Fill.UniformColor.RGBAssign(255, 255, 255); $sh.OrderToFront() }
+    elseif ($sh.Name -like 'GUIA *' -or $sh.Name -like 'CENTRO DA MANGA*' -or $sh.Name -eq 'PONTO DO ESCUDO') { $apagar += $sh }
+  }
+  foreach ($sh in $apagar) { $sh.Delete() }
+  $d.Save()
+  if ($Previa) { $d.PDFSettings.PublishRange = 1; $d.PublishToPDF($Previa) }
+} finally {
+  $d.Dirty = $false; $d.Close()
+}
+'OK montagem'

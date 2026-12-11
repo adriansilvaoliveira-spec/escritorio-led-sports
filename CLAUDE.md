@@ -128,8 +128,7 @@ mensagem em português dizendo o que mudou, e `git push`. Não deixe mudança s�
 - Extrair arte (`extrair-arte/`, porta 4407): o dono sobe a arte do cliente, o Claude marca as peças (JSON), ele
   confere, o Photoshop recorta e tira o fundo (`extrair.ps1`), o Illustrator vetoriza e o Corel junta tudo no
   `PECAS.cdr` (`corel.ps1`; no PowerShell o Corel exige `[double]` nas medidas). Grava em
-  `ARTES\CLIENTES\<CLIENTE>\EXTRACAO <data>`. Falta: recriar em alta (Firefly) peça de imagem pequena, fundo limpo,
-  texto em fonte viva e montar no molde.
+  `ARTES\CLIENTES\<CLIENTE>\EXTRACAO <data>`. Falta: recriar em alta (Firefly) peça de imagem pequena, texto em fonte viva. `montar-quadro.ps1` encaixa as peças extraídas, tudo solto, no quadro de uma peça (`DESENHO\MOLDE DE COSTURA\QUADROS`, Gola Dupla = Gola V = Careca); escudo vai ao ponto fixo, LED branco por cima. Fluxo testado em 11/12 (arte do ChatGPT -> Firefly plana + fundo limpo -> extrair -> quadro).
 - Mockup (porta 4405, `AGENTE=mockup` no mesmo `agente-fichas`): pega o molde aprovado e monta o
   mockup numa cópia da base `DESENHO\BASE MOCKUPS\2027` na pasta do cliente; regras no `PAPEL_MOCKUP`.
   Não mexe no atendente nem nos agentes do Fábio e do Juninho.
