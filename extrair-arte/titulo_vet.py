@@ -53,10 +53,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('entrada'); ap.add_argument('saida')
     ap.add_argument('--sem-coracao', action='store_true')
+    ap.add_argument('--escala', type=float, default=6)
     a = ap.parse_args()
     os.makedirs(a.saida, exist_ok=True)
     img = cv2.imread(a.entrada, cv2.IMREAD_COLOR)
-    img = cv2.resize(img, None, fx=ESC, fy=ESC, interpolation=cv2.INTER_LANCZOS4)
+    img = cv2.resize(img, None, fx=a.escala, fy=a.escala, interpolation=cv2.INTER_LANCZOS4)
     img = cv2.bilateralFilter(img, 9, 40, 9)
     img = cv2.pyrMeanShiftFiltering(img, 12, 26)
     h, w = img.shape[:2]
