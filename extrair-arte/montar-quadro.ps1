@@ -56,12 +56,48 @@ try {
       $k = $bw / [double]$tx.SizeWidth
       $tx.SetSize([double]($tx.SizeWidth * $k), [double]($tx.SizeHeight * $k))
       if ($p.esticar) { $tx.SetSize([double]$tx.SizeWidth, [double]($H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000 * [double]$p.esticar)) }   # altura = fracao da caixa
+      if ($p.degrade) {
+        $g1 = $c.CreateColor(); $g1.RGBAssign([int]$p.degrade.c1[0], [int]$p.degrade.c1[1], [int]$p.degrade.c1[2])
+        $g2 = $c.CreateColor(); $g2.RGBAssign([int]$p.degrade.c2[0], [int]$p.degrade.c2[1], [int]$p.degrade.c2[2])
+        [void]$tx.Fill.ApplyFountainFill($g1, $g2, 1, [double]270, 0, 0, 50)
+      }
+      if ($p.contorno) {
+        $tx.Outline.Type = 1; $tx.Outline.Width = [double]$p.contorno.mm
+        $tx.Outline.Color.RGBAssign([int]$p.contorno.rgb[0], [int]$p.contorno.rgb[1], [int]$p.contorno.rgb[2])
+      }
       $tx.CenterX = [double]($L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000)
       $tx.CenterY = [double]($T - $H * ([double]$p.caixa[1] + [double]$p.caixa[3]) / 2000)
+      if ($p.rot) { $tx.Rotate([double]$p.rot) }
       "{0}: texto vivo '{1}' ({2}) {3:N0} x {4:N0} mm" -f $p.nome, $p.texto, $p.fonte, [double]$tx.SizeWidth, [double]$tx.SizeHeight
       continue
     }
     if ($p.pular) { continue }
+    if ($p.tipo -eq 'titulo') {   # titulo em vetor (.ai por camada) com degrade; caixa = area da imagem original recortada
+      $tw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
+      $th = $tw * [double]$p.proporcao      # altura/largura do recorte
+      $tl = $L + $W * [double]$p.caixa[0] / 1000
+      $tt = $T - $H * [double]$p.caixa[1] / 1000
+      foreach ($cam in $p.camadas) {
+        $d.ActiveLayer.ImportEx((Join-Path $p.dir $cam.arq), 0, $c.CreateStructImportOptions()).Finish()
+        $sh = $d.ActiveShape
+        $refw = 2610; if ($p.refw) { $refw = [double]$p.refw }
+        $ks = $tw / $refw   # px do recorte -> mm
+        $sh.SetSize([double]([double]$cam.w * $ks), [double]([double]$cam.h * $ks))
+        $sh.LeftX = [double]($tl + [double]$cam.x * $ks); $sh.TopY = [double]($tt - [double]$cam.y * $ks)
+        $sh.Name = $cam.nome
+        if ($cam.c1) {
+        $k1 = $c.CreateColor(); $k1.RGBAssign([int]$cam.c1[0], [int]$cam.c1[1], [int]$cam.c1[2])
+        $k2 = $c.CreateColor(); $k2.RGBAssign([int]$cam.c2[0], [int]$cam.c2[1], [int]$cam.c2[2])
+        [void]$sh.Fill.ApplyFountainFill($k1, $k2, 1, [double]270, 0, 0, 50) }
+        if ($cam.meio) {
+          $k3 = $c.CreateColor(); $k3.RGBAssign([int]$cam.meio[0], [int]$cam.meio[1], [int]$cam.meio[2])
+          try { [void]$sh.Fill.Fountain.Colors.Add($k3, [double]45) } catch {}
+        }
+        $sh.Outline.Type = 0
+        "{0}: vetor {1:N0} x {2:N0} mm" -f $cam.nome, [double]$sh.SizeWidth, [double]$sh.SizeHeight
+      }
+      continue
+    }
     if ($p.tipo -eq 'arco') {   # filete em vetor: meia-lua com degrade (caixa = largura e altura do arco)
       $aw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
       $ah = $H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000
