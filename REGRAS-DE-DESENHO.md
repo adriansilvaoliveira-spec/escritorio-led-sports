@@ -343,3 +343,9 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 
 - Toda pasta de cliente leva um arquivo FONTES USADAS.txt (fonte, tamanho e onde está o texto vivo), criado ou atualizado em toda arte que usar texto (dono, 09/12/2026). O Desenho e o Mockup mantêm esse arquivo junto com o STATUS.md.
 
+
+## Centro da manga e patrocínio (dono, 11/12/2026)
+- Centro da manga = centro da caixa da manga (esquerda e direita) **menos 15 mm para baixo**, porque a costura come esse trecho.
+  Qualquer patrocínio da manga é centralizado nesse ponto, não no centro da caixa.
+- Quadros prontos (Gola Dupla = Gola V = Careca, mesmo molde): `DESENHO\MOLDE DE COSTURA\QUADROS\QUADROS - GOLA DUPLA, GOLA V e CARECA.cdr`
+  (frente 595x750, costas 595x765, mangas 285x543,8 mm; ponto verde na manga = centro já descido).
