@@ -125,6 +125,11 @@ mensagem em português dizendo o que mudou, e `git push`. Não deixe mudança s�
 - `agente-fichas/`: conversa por cliente, com anexos, dos funcionários Fichas (porta 4403) e Desenho
   (`AGENTE=desenho`, porta 4404). O cadastro deles está em `data/sistemas.json`. Pelo WhatsApp só o
   Fichas recebe pedido ("Ficha TIME"); desenho é feito direto no Claude.
+- Extrair arte (`extrair-arte/`, porta 4407): o dono sobe a arte do cliente, o Claude marca as peças (JSON), ele
+  confere, o Photoshop recorta e tira o fundo (`extrair.ps1`), o Illustrator vetoriza e o Corel junta tudo no
+  `PECAS.cdr` (`corel.ps1`; no PowerShell o Corel exige `[double]` nas medidas). Grava em
+  `ARTES\CLIENTES\<CLIENTE>\EXTRACAO <data>`. Falta: recriar em alta (Firefly) peça de imagem pequena, fundo limpo,
+  texto em fonte viva e montar no molde.
 - Mockup (porta 4405, `AGENTE=mockup` no mesmo `agente-fichas`): pega o molde aprovado e monta o
   mockup numa cópia da base `DESENHO\BASE MOCKUPS\2027` na pasta do cliente; regras no `PAPEL_MOCKUP`.
   Não mexe no atendente nem nos agentes do Fábio e do Juninho.

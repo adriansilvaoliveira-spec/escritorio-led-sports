@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extrair arte - LED SPORTS</title>
+<style>
+  body { margin: 0; font: 15px/1.4 system-ui, sans-serif; background: #111; color: #eee; }
+  main { max-width: 900px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; }
+  input, select, button { font: inherit; border-radius: 8px; border: 1px solid #444; background: #1d1d1d; color: #eee; padding: 9px 12px; }
+  button { cursor: pointer; }
+  button.forte { background: #e00006; border-color: #e00006; font-weight: 700; }
+  button:disabled { opacity: .5; cursor: default; }
+  .linha { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; align-items: center; }
+  #quadro { position: relative; display: inline-block; max-width: 100%; touch-action: none; user-select: none; cursor: crosshair; }
+  #quadro img { max-width: 100%; display: block; }
+  .caixa { position: absolute; border: 2px solid #00e0ff; box-sizing: border-box; pointer-events: none; }
+  .caixa b { position: absolute; left: -2px; top: -2px; background: #00e0ff; color: #000; font-size: 12px; padding: 0 4px; }
+  .peca { display: flex; gap: 8px; margin: 6px 0; align-items: center; }
+  .peca input { flex: 1; min-width: 0; }
+  #resultado { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; }
+  figure { margin: 0; background: repeating-conic-gradient(#ccc 0 25%, #fff 0 50%) 0 0 / 20px 20px; border-radius: 8px; padding: 8px; color: #000; }
+  figure img { width: 100%; height: 160px; object-fit: contain; }
+  figcaption { background: #fff; border-radius: 6px; padding: 4px 6px; font-size: 13px; }
+  #aviso { color: #ffc94d; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Extrair arte</h1>
+  <div class="linha">
+    <input id="cliente" placeholder="Nome do cliente">
+    <input id="arquivo" type="file" accept="image/png,image/jpeg">
+    <button class="forte" id="marcar">Achar as peças</button>
+  </div>
+  <p id="aviso"></p>
+
+  <section id="conferir" hidden>
+    <p>Confira os quadros. Faltou alguma peça? Arraste em cima dela na imagem.</p>
+    <div id="quadro"><img id="foto" alt="arte enviada" draggable="false"></div>
+    <div id="lista"></div>
+    <div class="linha"><button class="forte" id="extrair">Extrair as peças</button></div>
+  </section>
+
+  <p id="pasta"></p>
+  <div id="resultado"></div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const TIPOS = ['escudo', 'mascote', 'patrocinio', 'texto', 'numero', 'foto', 'grafismo'];
+let id = null, pecas = [];
+
+const aviso = t => { $('aviso').textContent = t || ''; };
+async function pedir(url, opcoes) {
+  const r = await fetch(url, opcoes);
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.motivo);
+  return j;
+}
+
+function desenhar() {
+  document.querySelectorAll('.caixa').forEach(e => e.remove());
+  $('lista').textContent = '';
+  pecas.forEach((p, i) => {
+    $('quadro').appendChild(retangulo(p.caixa, i + 1));
+    const linha = document.createElement('div'); linha.className = 'peca';
+    const num = document.createElement('span'); num.textContent = i + 1;
+    const nome = document.createElement('input'); nome.value = p.nome; nome.oninput = () => { p.nome = nome.value; };
+    const tipo = document.createElement('select');
+    TIPOS.forEach(v => tipo.add(new Option(v, v))); tipo.value = p.tipo; tipo.onchange = () => { p.tipo = tipo.value; };
+    const tirar = document.createElement('button'); tirar.textContent = 'Tirar'; tirar.onclick = () => { pecas.splice(i, 1); desenhar(); };
+    linha.append(num, nome, tipo, tirar); $('lista').appendChild(linha);
+  });
+}
+function retangulo(c, rotulo) {
+  const d = document.createElement('div'); d.className = 'caixa';
+  Object.assign(d.style, { left: c[0] / 10 + '%', top: c[1] / 10 + '%', width: (c[2] - c[0]) / 10 + '%', height: (c[3] - c[1]) / 10 + '%' });
+  if (rotulo) { const b = document.createElement('b'); b.textContent = rotulo; d.appendChild(b); }
+  return d;
+}
+
+/* arrastar na imagem cria uma peça nova */
+let inicio = null, provisorio = null;
+const ponto = e => {
+  const r = $('foto').getBoundingClientRect();
+  const l = v => Math.min(1000, Math.max(0, Math.round(v * 1000)));
+  return [l((e.clientX - r.left) / r.width), l((e.clientY - r.top) / r.height)];
+};
+const entre = (a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math.max(a[0], b[0]), Math.max(a[1], b[1])];
+$('quadro').onpointerdown = e => { inicio = ponto(e); $('quadro').setPointerCapture(e.pointerId); };
+$('quadro').onpointermove = e => {
+  if (!inicio) return;
+  if (provisorio) provisorio.remove();
+  provisorio = retangulo(entre(inicio, ponto(e))); $('quadro').appendChild(provisorio);
+};
+$('quadro').onpointerup = e => {
+  if (!inicio) return;
+  const c = entre(inicio, ponto(e)); inicio = null;
+  if (provisorio) { provisorio.remove(); provisorio = null; }
+  if (c[2] - c[0] > 10 && c[3] - c[1] > 10) { pecas.push({ nome: 'PECA ' + (pecas.length + 1), tipo: 'grafismo', caixa: c }); desenhar(); }
+};
+
+$('marcar').onclick = async () => {
+  const arq = $('arquivo').files[0], cliente = $('cliente').value.trim();
+  if (!cliente || !arq) return aviso('Diga o cliente e escolha a imagem.');
+  $('marcar').disabled = true; $('resultado').textContent = ''; $('pasta').textContent = ''; $('conferir').hidden = true;
+  try {
+    aviso('Enviando a imagem...');
+    id = (await pedir('/api/imagem?cliente=' + encodeURIComponent(cliente), { method: 'PUT', body: arq })).id;
+    $('foto').src = `/api/t/${id}/original`;
+    aviso('A IA está marcando as peças (até um minuto)...');
+    $('conferir').hidden = false; pecas = []; desenhar();
+    pecas = (await pedir(`/api/t/${id}/marcar`, { method: 'POST' })).pecas; desenhar();
+    aviso('');
+  } catch (e) { aviso(e.message); }
+  $('marcar').disabled = false;
+};
+
+$('extrair').onclick = async () => {
+  $('extrair').disabled = true;
+  try {
+    await pedir(`/api/t/${id}/extrair`, { method: 'POST', body: JSON.stringify({ pecas }) });
+    acompanhar();
+  } catch (e) { aviso(e.message); $('extrair').disabled = false; }
+};
+
+async function acompanhar() {
+  try {
+    const t = await pedir('/api/t/' + id);
+    mostrar(t);
+    if (t.estado === 'extraindo') return setTimeout(acompanhar, 3000);
+    const erros = t.feitas.filter(f => !f.ok).length;
+    aviso(t.estado === 'erro' ? t.aviso : erros ? erros + ' peça(s) falharam.' : t.aviso || 'Pronto.');
+  } catch (e) { aviso(e.message); }
+  $('extrair').disabled = false;
+}
+
+function mostrar(t) {
+  if (t.estado === 'extraindo') aviso(`Separando as peças: ${t.feitas.length} de ${t.pecas.length}...`);
+  $('pasta').textContent = 'Salvo em: ' + t.pasta + '\\PECAS' + (t.arquivos.includes('PECAS.cdr') ? ' (tudo junto no PECAS.cdr)' : '');
+  $('resultado').textContent = '';
+  t.arquivos.filter(n => n.endsWith('.png')).forEach(n => {
+    const fig = document.createElement('figure');
+    const img = document.createElement('img'); img.src = `/api/t/${id}/peca?nome=${encodeURIComponent(n)}`; img.alt = n;
+    const cap = document.createElement('figcaption'); cap.textContent = n.replace(/\.png$/, '') + ' ';
+    const ai = n.replace(/\.png$/, '.ai');
+    if (t.arquivos.includes(ai)) {
+      const a = document.createElement('a'); a.href = `/api/t/${id}/peca?nome=${encodeURIComponent(ai)}`; a.download = ai; a.textContent = 'baixar .ai';
+      cap.appendChild(a);
+    }
+    fig.append(img, cap); $('resultado').appendChild(fig);
+  });
+}
+</script>
+</body>
+</html>
