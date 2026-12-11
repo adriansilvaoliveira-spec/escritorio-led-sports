@@ -100,11 +100,18 @@ try {
     if ($p.tipo -eq 'vetor') {   # .ai solto (arq), largura em mm, centro = ponto da manga (centro da caixa - 15 mm) ou centro da caixa; rgb = cor lisa
       $d.ActiveLayer.ImportEx([string]$p.arq, 0, $c.CreateStructImportOptions()).Finish()
       $sv = $d.ActiveShape; $sv.Name = $p.nome
-      $kv = [double]$p.larg_mm / [double]$sv.SizeWidth; $sv.SetSize([double]$p.larg_mm, [double]($sv.SizeHeight * $kv))
+      if ($p.larg_mm) { $kv = [double]$p.larg_mm / [double]$sv.SizeWidth }
+      else { $kv = [math]::Min($W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000 / [double]$sv.SizeWidth, $H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000 / [double]$sv.SizeHeight) }   # sem largura: cabe na caixa
+      $sv.SetSize([double]($sv.SizeWidth * $kv), [double]($sv.SizeHeight * $kv))
       $sv.CenterX = [double]($L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000)
       $sv.CenterY = [double]($T - $H * ([double]$p.caixa[1] + [double]$p.caixa[3]) / 2000)
       if ($p.centro_manga) { $sv.CenterY = [double]($sv.CenterY - 15) }
       if ($p.rgb) { $sv.Fill.UniformColor.RGBAssign([int]$p.rgb[0], [int]$p.rgb[1], [int]$p.rgb[2]); $sv.Outline.Type = 0 }
+      if ($p.degrade) {
+        $g1 = $c.CreateColor(); $g1.RGBAssign([int]$p.degrade.c1[0], [int]$p.degrade.c1[1], [int]$p.degrade.c1[2])
+        $g2 = $c.CreateColor(); $g2.RGBAssign([int]$p.degrade.c2[0], [int]$p.degrade.c2[1], [int]$p.degrade.c2[2])
+        [void]$sv.Fill.ApplyFountainFill($g1, $g2, 1, [double]270, 0, 0, 50); $sv.Outline.Type = 0
+      }
       "{0}: vetor {1:N0} x {2:N0} mm" -f $p.nome, [double]$sv.SizeWidth, [double]$sv.SizeHeight
       continue
     }
