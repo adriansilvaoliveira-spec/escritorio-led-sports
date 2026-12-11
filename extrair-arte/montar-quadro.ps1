@@ -32,8 +32,7 @@ try {
     return $s
   }
 
-  $fd = Poe $Fundo 'FUNDO' 0 0 1000 1000
-  $fd.OrderToBack()
+  if ($Fundo -ne 'nenhum') { $fd = Poe $Fundo 'FUNDO' 0 0 1000 1000; $fd.OrderToBack() }   # 'nenhum' = fundo em faixas de cor (vetor)
 
   $pecas = Get-Content -Raw -Encoding UTF8 $PecasJson | ConvertFrom-Json
   if ($pecas -isnot [array]) { $pecas = $pecas.pecas }   # aceita lista pura ou {pecas:[...]}
@@ -92,6 +91,23 @@ try {
       continue
     }
     if ($p.pular) { continue }
+    if ($p.tipo -eq 'faixa') {   # retangulo de cor lisa (vetor), caixa em milesimos do quadro; cor da paleta
+      $fx = $d.ActiveLayer.CreateRectangle2([double]($L + $W * [double]$p.caixa[0] / 1000), [double]($T - $H * [double]$p.caixa[3] / 1000), [double]($W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000), [double]($H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000))
+      $fx.Fill.UniformColor.RGBAssign([int]$p.rgb[0], [int]$p.rgb[1], [int]$p.rgb[2]); $fx.Outline.Type = 0; $fx.Name = $p.nome
+      "{0}: faixa {1:N0} x {2:N0} mm" -f $p.nome, [double]$fx.SizeWidth, [double]$fx.SizeHeight
+      continue
+    }
+    if ($p.tipo -eq 'vetor') {   # .ai solto (arq), largura em mm, centro = ponto da manga (centro da caixa - 15 mm) ou centro da caixa; rgb = cor lisa
+      $d.ActiveLayer.ImportEx([string]$p.arq, 0, $c.CreateStructImportOptions()).Finish()
+      $sv = $d.ActiveShape; $sv.Name = $p.nome
+      $kv = [double]$p.larg_mm / [double]$sv.SizeWidth; $sv.SetSize([double]$p.larg_mm, [double]($sv.SizeHeight * $kv))
+      $sv.CenterX = [double]($L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000)
+      $sv.CenterY = [double]($T - $H * ([double]$p.caixa[1] + [double]$p.caixa[3]) / 2000)
+      if ($p.centro_manga) { $sv.CenterY = [double]($sv.CenterY - 15) }
+      if ($p.rgb) { $sv.Fill.UniformColor.RGBAssign([int]$p.rgb[0], [int]$p.rgb[1], [int]$p.rgb[2]); $sv.Outline.Type = 0 }
+      "{0}: vetor {1:N0} x {2:N0} mm" -f $p.nome, [double]$sv.SizeWidth, [double]$sv.SizeHeight
+      continue
+    }
     if ($p.tipo -eq 'titulo') {   # titulo em vetor (.ai por camada) com degrade; caixa = area da imagem original recortada
       $tw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
       $th = $tw * [double]$p.proporcao      # altura/largura do recorte
