@@ -222,6 +222,24 @@ try {
     $e3 = $d.ActiveLayer.CreateRectangle2([double]($bl - 2), [double]($yq - $sg), [double]($br - $bl + 4), [double]($bb + 2 - ($yq - $sg))); $partes += $e3
     $k = 0
     foreach ($e in $partes) { $k++; $e.Fill.UniformColor.RGBAssign(255, 255, 255); $e.Outline.Type = 0; $e.Name = ('CHAO ' + $k) }
+    if ($g.contorno_rgb) {   # o contorno esfumado tambem vale para o chao (colinas e faixa), atras da paisagem
+      $cr = $g.contorno_rgb; $kc = $c.CreateColor(); $kc.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2])
+      $alvo = $null; foreach ($sh in $d.ActivePage.Shapes) { if ($sh.Name -eq ([string]$g.ref + ' CONTORNO')) { $alvo = $sh } }
+      foreach ($e in $partes) {
+        $cc = $e.Duplicate(0, 0); $cc.Name = $e.Name + ' CONTORNO'
+        $cc.Fill.UniformColor.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2])
+        $cc.Outline.Type = 1; $cc.Outline.Width = [double]$g.contorno_mm; $cc.Outline.Color.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $cc.Outline.LineJoin = 1
+        try { [void]$cc.CreateDropShadow(0, 100, [int]$g.esfumacar, [double]0, [double]0, $kc) } catch { "aviso: esfumacar chao: $($_.Exception.Message)" }
+        if ($alvo) { try { $cc.OrderBackOf($alvo) } catch { "aviso: ordem: $($_.Exception.Message)" } }
+      }
+    }
+    if ($g.mancha_mm) {   # mancha bordo: elipse com transparencia radial atras de tudo da paisagem, escurece o fundo vazado (sem borda dura)
+      $cr = $g.contorno_rgb; $mr = [double]$g.mancha_mm
+      $mb = $d.ActiveLayer.CreateEllipse2([double]($L + $W / 2), [double]($yq + 10), [double]($W * 0.62), $mr)
+      $mb.Name = 'MANCHA BORDO'; $mb.Fill.UniformColor.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $mb.Outline.Type = 0
+      try { [void]$mb.Transparency.ApplyFountainTransparency([int]$g.mancha_ini, [int]$g.mancha_fim, 2, [double]0, 0, 0, 50) } catch { "aviso: transparencia: $($_.Exception.Message)" }
+      if ($alvo) { try { $mb.OrderBackOf($alvo) } catch {} }
+    }
     "chao ao redor de $($g.ref): colinas $([int]$rxl) / $([int]$rxr) mm, altura $h1 -> $h2 mm"
   }
 
