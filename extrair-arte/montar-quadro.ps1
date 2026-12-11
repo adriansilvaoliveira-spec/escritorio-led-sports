@@ -1,4 +1,4 @@
-﻿param(
+param(
   [Parameter(Mandatory)][string]$Quadros,   # .cdr com os quadros (QUADROS - GOLA DUPLA, GOLA V e CARECA.cdr)
   [Parameter(Mandatory)][string]$Peca,      # FRENTE | COSTAS | MANGA DIREITA | MANGA ESQUERDA
   [Parameter(Mandatory)][string]$Fundo,     # PNG do fundo limpo (preenche o quadro inteiro)
@@ -198,13 +198,13 @@ try {
       $sh.MoveToLayer($d.ActiveLayer)
       try { $sh.Fill.UniformColor.RGBAssign(255, 255, 255) } catch {}
       try { foreach ($f in $sh.Shapes) { $f.Fill.UniformColor.RGBAssign(255, 255, 255) } } catch {}
-      # PADRAO DE CONTORNO (dono): copia de baixo com contorno grosso na cor (vermelho), copia de cima branca sem contorno; 7 mm para 50 mm de largura
+      # PADRAO DE CONTORNO (dono): copia de baixo com contorno grosso na cor (vinho, R108 G0 B31 da paleta), copia de cima branca sem contorno; 7 mm para 50 mm de largura
       $bx = $sh.Duplicate(0, 0)
       $ew = 7 * [double]$sh.SizeWidth / 50
       $bx.Name = 'CONTORNO ' + $sh.Name
-      try { $bx.Fill.UniformColor.RGBAssign(224, 0, 6) } catch {}
-      try { $bx.Outline.Type = 1; $bx.Outline.Width = [double]$ew; $bx.Outline.Color.RGBAssign(224, 0, 6); $bx.Outline.LineJoin = 1 } catch {}
-      try { foreach ($f in $bx.Shapes) { $f.Fill.UniformColor.RGBAssign(224, 0, 6); $f.Outline.Type = 1; $f.Outline.Width = [double]$ew; $f.Outline.Color.RGBAssign(224, 0, 6); $f.Outline.LineJoin = 1 } } catch {}
+      try { $bx.Fill.UniformColor.RGBAssign(108, 0, 31) } catch {}
+      try { $bx.Outline.Type = 1; $bx.Outline.Width = [double]$ew; $bx.Outline.Color.RGBAssign(108, 0, 31); $bx.Outline.LineJoin = 1 } catch {}
+      try { foreach ($f in $bx.Shapes) { $f.Fill.UniformColor.RGBAssign(108, 0, 31); $f.Outline.Type = 1; $f.Outline.Width = [double]$ew; $f.Outline.Color.RGBAssign(108, 0, 31); $f.Outline.LineJoin = 1 } } catch {}
       $bx.OrderToFront()
       $sh.OrderToFront()
     }
