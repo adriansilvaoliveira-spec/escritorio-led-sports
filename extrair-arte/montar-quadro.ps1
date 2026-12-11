@@ -113,6 +113,14 @@ try {
         $g2 = $c.CreateColor(); $g2.RGBAssign([int]$p.degrade.c2[0], [int]$p.degrade.c2[1], [int]$p.degrade.c2[2])
         [void]$sv.Fill.ApplyFountainFill($g1, $g2, 1, [double]270, 0, 0, 50); $sv.Outline.Type = 0
       }
+      if ($p.contorno_mm) {   # contorno: copia de baixo com traco grosso na cor 'contorno_rgb', a de cima fica como esta (padrao do contorno da loja)
+        $cb = $sv.Duplicate(0, 0); $cb.Name = $p.nome + ' CONTORNO'
+        $cr = $p.contorno_rgb; $cw = [double]$p.contorno_mm
+        try { $cb.Fill.UniformColor.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]) } catch {}
+        try { $cb.Outline.Type = 1; $cb.Outline.Width = $cw; $cb.Outline.Color.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $cb.Outline.LineJoin = 1 } catch {}
+        try { foreach ($f in $cb.Shapes) { $f.Fill.UniformColor.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $f.Outline.Type = 1; $f.Outline.Width = $cw; $f.Outline.Color.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $f.Outline.LineJoin = 1 } } catch {}
+        $cb.OrderToFront(); $sv.OrderToFront()
+      }
       "{0}: vetor {1:N0} x {2:N0} mm" -f $p.nome, [double]$sv.SizeWidth, [double]$sv.SizeHeight
       continue
     }
