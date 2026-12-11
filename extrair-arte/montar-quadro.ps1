@@ -119,6 +119,10 @@ try {
         try { $cb.Fill.UniformColor.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]) } catch {}
         try { $cb.Outline.Type = 1; $cb.Outline.Width = $cw; $cb.Outline.Color.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $cb.Outline.LineJoin = 1 } catch {}
         try { foreach ($f in $cb.Shapes) { $f.Fill.UniformColor.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $f.Outline.Type = 1; $f.Outline.Width = $cw; $f.Outline.Color.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2]); $f.Outline.LineJoin = 1 } } catch {}
+        if ($p.esfumacar) {   # esfumaçado: sombra lisa, sem deslocamento, com desfoque grande na mesma cor (brilho em volta do contorno)
+          $kc = $c.CreateColor(); $kc.RGBAssign([int]$cr[0], [int]$cr[1], [int]$cr[2])
+          try { [void]$cb.CreateDropShadow(0, 100, [int]$p.esfumacar, [double]0, [double]0, $kc) } catch { "aviso: esfumacar falhou: $($_.Exception.Message)" }
+        }
         $cb.OrderToFront(); $sv.OrderToFront()
       }
       "{0}: vetor {1:N0} x {2:N0} mm" -f $p.nome, [double]$sv.SizeWidth, [double]$sv.SizeHeight
