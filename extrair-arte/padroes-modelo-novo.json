@@ -1,0 +1,31 @@
+{
+  "_aviso": "Fonte única de tamanho e posição (mm). O montar-quadro.ps1 lê este arquivo. Dono corrigiu medida? Mude AQUI e em MEMORIA_REGRAS.md, nunca só na conversa.",
+  "quadros_gola_v": {
+    "frente": { "largura": 595, "altura": 750, "desce_mm_em_relacao_as_costas": 15 },
+    "costas": { "largura": 595, "altura": 765 },
+    "manga": { "largura": 285, "altura": 543.8, "centro_desloca_mm_para_baixo": 15 }
+  },
+  "escudo_time": { "altura_mm": 85, "mangas_altura_mm": 80, "lugar": "ponto fixo do peito no molde (shape PONTO DO ESCUDO)" },
+  "logo_led": {
+    "cor": [255, 255, 255],
+    "contorno_rgb": [108, 0, 31],
+    "contorno_mm_para_50mm_de_largura": 7,
+    "lugar": "fixo do molde; frente = shape LED, costas = shape LED COM NÚMERO; sempre por cima da arte"
+  },
+  "costas": {
+    "numero": { "largura_mm": 177, "altura_mm": 220, "topo_mm": 240 },
+    "nome": { "largura_mm": 260, "altura_mm": 35, "topo_mm": 160 },
+    "eixo": "tudo centralizado no eixo do logo da LED",
+    "sem_estrela": true
+  },
+  "manga_barra_vertical": {
+    "manga_direita": "barra no lado ESQUERDO do quadro",
+    "manga_esquerda": "barra no lado DIREITO do quadro",
+    "ponta_branco_mm": 22, "vermelho_mm": 15, "interna_branco_mm": 32,
+    "nunca_embaixo": true
+  },
+  "sangria_mm": 20,
+  "contorno_padrao": { "regra": "cópia de baixo grossa na cor do contorno, cópia de cima sem contorno", "mm_para_logo_de_50mm": 7 },
+  "previa": { "escala_real_px_por_mm": 2.4, "regra": "mesmo px/mm nas quatro peças; nunca esticar à mesma altura" },
+  "fonte_numero_nome_sem_escolha_do_cliente": ["Liverpool", "Flamengo", "Adidas"]
+}

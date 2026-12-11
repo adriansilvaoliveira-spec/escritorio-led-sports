@@ -13,7 +13,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Usar só cores da paleta Corel (`Desktop\CORES COREL.xml`); nunca pedir a paleta ao dono.
 - Tudo desmembrado: cada elemento da arte solto, nunca agrupado nem achatado. Texto vivo, fonte nunca em curva.
 - Molde completo (frente, costas, mangas) sempre mostrado em ESCALA REAL (mesmo px/mm).
-- Logo da LED branco por cima, na frente e nas costas, com contorno vinho (R108 G0 B31) esfumado; lugar fixo do molde.
+- Logo da LED branco por cima, na frente e nas costas, com contorno vinho (R108 G0 B31) grosso (7 mm para 50 mm de largura); lugar fixo do molde.
 - Escudo do time: padrão 85 mm de altura, no ponto fixo do peito.
 - Costas: tudo centralizado no eixo do logo da LED.
 - Mangas em pé: barra vertical na lateral, em lados OPOSTOS (manga direita = barra à esquerda do quadro; manga esquerda = à direita). Nunca embaixo.
@@ -40,6 +40,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - 2026-12-11: barra da manga é fina (~22/15/32 mm) e em lados opostos (direita à esquerda, esquerda à direita).
 - 2026-12-11: logo da LED esquecido na frente e nas costas → é regra do modelo novo; vem na camada dos quadros, tem de ir para cima da arte.
 - 2026-12-11: o programa roda sem conversa; toda correção vira regra em arquivo que o script lê, não só na conversa.
-- 2026-12-11: contorno do logo da LED é vinho (não vermelho), esfumado; paisagem das costas com contorno vinho grosso (7 mm) esfumado, também nas colinas.
+- 2026-12-11: contorno do logo da LED é vinho (não vermelho); paisagem das costas com contorno vinho grosso (7 mm) esfumado, também nas colinas.
 - 2026-12-11: arte das costas não pode parar no meio: chão/neve vai até as laterais e embaixo, com sangria.
 - 2026-12-11: sem estrela nas costas; DIRETORIA e o filete dourado ficam perto do logo da LED.
+- 2026-12-11: tamanhos e posições ficam em extrair-arte/padroes-modelo-novo.json (o script lê) + skill padroes-led; dono não repete medida.

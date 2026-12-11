@@ -13,6 +13,10 @@ param(
 # Encaixa a arte extraida dentro do quadro de UMA peca do molde. Tudo solto, nada agrupado.
 # O escudo vai para o PONTO DO ESCUDO (lugar fixo) e o logo da LED fica branco por cima.
 $ErrorActionPreference = 'Stop'
+# medidas padrao da loja (fonte unica): padroes-modelo-novo.json
+$pad = Get-Content -Raw -Encoding UTF8 (Join-Path $PSScriptRoot 'padroes-modelo-novo.json') | ConvertFrom-Json
+$escudoMm = [double]$pad.escudo_time.altura_mm
+$ledCor = $pad.logo_led.contorno_rgb; $ledMm50 = [double]$pad.logo_led.contorno_mm_para_50mm_de_largura
 $c = New-Object -ComObject CorelDRAW.Application
 Copy-Item -LiteralPath $Quadros -Destination $Saida -Force
 $d = $c.OpenDocument($Saida); $d.Unit = 3
@@ -181,7 +185,7 @@ try {
     $s = Poe $png.FullName $p.nome $u1 $v1 $u2 $v2
     if ($p.tipo -eq 'escudo') {
       if ($ponto -and $Peca -eq 'FRENTE') {   # PADRAO da loja: escudo do peito com 85 mm de altura, centrado no ponto fixo do molde
-        $ke = (85 * 1.12) / [double]$s.SizeHeight   # a imagem tem 6% de margem de cada lado (1.12)
+        $ke = ($escudoMm * 1.12) / [double]$s.SizeHeight   # a imagem tem 6% de margem de cada lado (1.12)
         $s.SetSize([double]($s.SizeWidth * $ke), [double]($s.SizeHeight * $ke))
         $s.CenterX = [double]$ponto.CenterX; $s.CenterY = [double]$ponto.CenterY
       }
@@ -253,11 +257,11 @@ try {
       try { foreach ($f in $sh.Shapes) { $f.Fill.UniformColor.RGBAssign(255, 255, 255) } } catch {}
       # PADRAO DE CONTORNO (dono): copia de baixo com contorno grosso na cor (vinho, R108 G0 B31 da paleta), copia de cima branca sem contorno; 7 mm para 50 mm de largura
       $bx = $sh.Duplicate(0, 0)
-      $ew = 7 * [double]$sh.SizeWidth / 50
+      $ew = $ledMm50 * [double]$sh.SizeWidth / 50
       $bx.Name = 'CONTORNO ' + $sh.Name
-      try { $bx.Fill.UniformColor.RGBAssign(108, 0, 31) } catch {}
-      try { $bx.Outline.Type = 1; $bx.Outline.Width = [double]$ew; $bx.Outline.Color.RGBAssign(108, 0, 31); $bx.Outline.LineJoin = 1 } catch {}
-      try { foreach ($f in $bx.Shapes) { $f.Fill.UniformColor.RGBAssign(108, 0, 31); $f.Outline.Type = 1; $f.Outline.Width = [double]$ew; $f.Outline.Color.RGBAssign(108, 0, 31); $f.Outline.LineJoin = 1 } } catch {}
+      try { $bx.Fill.UniformColor.RGBAssign([int]$ledCor[0], [int]$ledCor[1], [int]$ledCor[2]) } catch {}
+      try { $bx.Outline.Type = 1; $bx.Outline.Width = [double]$ew; $bx.Outline.Color.RGBAssign([int]$ledCor[0], [int]$ledCor[1], [int]$ledCor[2]); $bx.Outline.LineJoin = 1 } catch {}
+      try { foreach ($f in $bx.Shapes) { $f.Fill.UniformColor.RGBAssign([int]$ledCor[0], [int]$ledCor[1], [int]$ledCor[2]); $f.Outline.Type = 1; $f.Outline.Width = [double]$ew; $f.Outline.Color.RGBAssign([int]$ledCor[0], [int]$ledCor[1], [int]$ledCor[2]); $f.Outline.LineJoin = 1 } } catch {}
       $bx.OrderToFront()
       $sh.OrderToFront()
     }
