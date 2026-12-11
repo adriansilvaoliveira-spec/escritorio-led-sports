@@ -349,3 +349,5 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
   Qualquer patrocínio da manga é centralizado nesse ponto, não no centro da caixa.
 - Quadros prontos (Gola Dupla = Gola V = Careca, mesmo molde): `DESENHO\MOLDE DE COSTURA\QUADROS\QUADROS - GOLA DUPLA, GOLA V e CARECA.cdr`
   (frente 595x750, costas 595x765, mangas 285x543,8 mm; ponto verde na manga = centro já descido).
+- Costas da Gola Dupla = Gola V = Careca (dono, 11/12/2026, aprovado só nestas guias): número 177x220 mm, topo 240 mm abaixo da borda
+  de cima, centralizado; nome 260x35 mm, topo 160 mm, em cima do número. Guias rosa no arquivo dos quadros.
