@@ -1,3 +1,8 @@
+> **OBRIGATÓRIO, ANTES DE QUALQUER AÇÃO:** leia [MEMORIA_REGRAS.md](MEMORIA_REGRAS.md) (ferramenta Read, de verdade) antes de agir,
+> rodar comando, gerar código ou mexer em arquivo. Correção do dono = **registrar no mesmo turno** no `MEMORIA_REGRAS.md`
+> (SEMPRE / NUNCA / Correções recentes, com data), substituindo regra antiga que conflite, e mostrar o que ficou escrito.
+> Nunca dizer que leu ou salvou sem ter feito. Commit + push depois. Este é o método ANTIGO; o programa novo é outra pasta.
+
 # Escritório de Agentes — LED SPORTS ATIBAIA
 
 Instalação do [a2labsnutrition/Escritorio-de-agentes](https://github.com/a2labsnutrition/Escritorio-de-agentes)
