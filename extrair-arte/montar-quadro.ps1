@@ -90,7 +90,7 @@ try {
       "{0}: texto vivo '{1}' ({2}) {3:N0} x {4:N0} mm" -f $p.nome, $p.texto, $p.fonte, [double]$tx.SizeWidth, [double]$tx.SizeHeight
       continue
     }
-    if ($p.tipo -eq 'centralizar') { continue }   # tratado depois de montar tudo
+    if ($p.tipo -eq 'centralizar' -or $p.tipo -eq 'chao_ao_redor') { continue }   # tratados depois de montar tudo
     if ($p.pular) { continue }
     if ($p.tipo -eq 'faixa') {   # retangulo de cor lisa (vetor), caixa em milesimos do quadro; cor da paleta
       $fx = $d.ActiveLayer.CreateRectangle2([double]($L + $W * [double]$p.caixa[0] / 1000), [double]($T - $H * [double]$p.caixa[3] / 1000), [double]($W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000), [double]($H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000))
@@ -201,6 +201,28 @@ try {
     $dx = ($L + $W / 2) - ($ex0 + $ex1) / 2
     foreach ($sh in ($alvos + $seg)) { $sh.Move([double]$dx, [double]0) }
     "centralizado: {0} (deslocou {1:N1} mm)" -f ($g.nomes -join ' + '), $dx
+  }
+
+  # chao_ao_redor: a paisagem nao pode parar no meio da peca. Colinas brancas (elipses) ligam as pontas da paisagem as laterais e uma faixa
+  # fecha embaixo; passam da borda do quadro (sangria) porque o corte e feito no molde de costura. {tipo:'chao_ao_redor', ref:'NOME', altura_mm, subida_mm, sangria_mm}
+  foreach ($g in @($pecas | Where-Object { $_.tipo -eq 'chao_ao_redor' })) {
+    $rf = $null; foreach ($sh in $d.ActivePage.Shapes) { if ($sh.Name -eq [string]$g.ref) { $rf = $sh } }
+    if (-not $rf) { "chao_ao_redor: nao achei $($g.ref)"; continue }
+    $bl = [double]$rf.LeftX; $br = $bl + [double]$rf.SizeWidth; $bb = [double]$rf.TopY - [double]$rf.SizeHeight
+    $h1 = [double]$g.altura_mm; $h2 = [double]$g.subida_mm; $sg = [double]$g.sangria_mm
+    $yq = $T - $H
+    $partes = @()
+    # esquerda e direita: elipse centrada na borda do quadro; no encontro com a paisagem ela tem a altura h1 e sobe ate h2 na borda
+    $rat = [math]::Sqrt(1 - ($h1 / $h2) * ($h1 / $h2))
+    $dl = $bl - $L; $rxl = $dl / $rat
+    $dr = ($L + $W) - $br; $rxr = $dr / $rat
+    $e1 = $d.ActiveLayer.CreateEllipse2([double]$L, [double]$bb, [double]$rxl, [double]$h2); $partes += $e1
+    $e2 = $d.ActiveLayer.CreateEllipse2([double]($L + $W), [double]$bb, [double]$rxr, [double]$h2); $partes += $e2
+    # embaixo: faixa do pe da paisagem ate depois da borda de baixo
+    $e3 = $d.ActiveLayer.CreateRectangle2([double]($bl - 2), [double]($yq - $sg), [double]($br - $bl + 4), [double]($bb + 2 - ($yq - $sg))); $partes += $e3
+    $k = 0
+    foreach ($e in $partes) { $k++; $e.Fill.UniformColor.RGBAssign(255, 255, 255); $e.Outline.Type = 0; $e.Name = ('CHAO ' + $k) }
+    "chao ao redor de $($g.ref): colinas $([int]$rxl) / $([int]$rxr) mm, altura $h1 -> $h2 mm"
   }
 
   # logo da LED branco por cima; guias e ponto saem do arquivo final
