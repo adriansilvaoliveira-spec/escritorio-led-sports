@@ -5,8 +5,11 @@
   [Parameter(Mandatory)][string]$PecasJson, # pecas.json da extracao
   [Parameter(Mandatory)][string]$PecasDir,  # pasta PECAS (NN NOME.png)
   [Parameter(Mandatory)][string]$Saida,     # .cdr de saida (copia do arquivo de quadros)
-  [string]$Previa = ''                      # PDF de previa (opcional)
+  [string]$Previa = '',                     # PDF de previa (opcional)
+  [switch]$MoverEscudo                      # leva o escudo ao ponto fixo da loja (padrao: fica onde a arte do cliente pos)
 )
+# pecas.json: cada item {nome,tipo,caixa:[x1,y1,x2,y2 em 0..1000]}; opcional "pular":true (nao usa a imagem) ou
+# "texto","fonte","rgb":[r,g,b],"italico" (cria texto vivo no lugar).
 # Encaixa a arte extraida dentro do quadro de UMA peca do molde. Tudo solto, nada agrupado.
 # O escudo vai para o PONTO DO ESCUDO (lugar fixo) e o logo da LED fica branco por cima.
 $ErrorActionPreference = 'Stop'
@@ -33,12 +36,32 @@ try {
   $fd.OrderToBack()
 
   $pecas = Get-Content -Raw -Encoding UTF8 $PecasJson | ConvertFrom-Json
-  if ($pecas.pecas) { $pecas = $pecas.pecas }
+  if ($pecas -isnot [array]) { $pecas = $pecas.pecas }   # aceita lista pura ou {pecas:[...]}
   $ponto = $null
   foreach ($sh in $d.ActivePage.Shapes) { if ($sh.Name -eq 'PONTO DO ESCUDO') { $ponto = $sh } }
-  $n = 0
-  foreach ($p in $pecas) {
-    $n++
+  $i = 0
+  foreach ($x in $pecas) { $i++; $x | Add-Member -NotePropertyName idx -NotePropertyValue $i -Force }
+  # imagens primeiro, textos vivos por ultimo (ficam por cima de qualquer recorte)
+  $ordem = @($pecas | Where-Object { -not $_.texto }) + @($pecas | Where-Object { $_.texto })
+  foreach ($p in $ordem) {
+    $n = $p.idx
+    if ($p.texto) {   # texto vivo (editavel): fonte parecida, no tamanho da caixa marcada
+      $tx = $d.ActiveLayer.CreateArtisticText([double]10, [double]10, [string]$p.texto)
+      $tx.Text.Story.Font = [string]$p.fonte
+      $tx.Text.Story.Size = [double]72
+      if ($p.italico) { $tx.Text.Story.Italic = $true }
+      $tx.Fill.UniformColor.RGBAssign([int]$p.rgb[0], [int]$p.rgb[1], [int]$p.rgb[2])
+      $tx.Name = $p.nome
+      $bw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
+      $k = $bw / [double]$tx.SizeWidth
+      $tx.SetSize([double]($tx.SizeWidth * $k), [double]($tx.SizeHeight * $k))
+      if ($p.esticar) { $tx.SetSize([double]$tx.SizeWidth, [double]($H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000 * [double]$p.esticar)) }   # altura = fracao da caixa
+      $tx.CenterX = [double]($L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000)
+      $tx.CenterY = [double]($T - $H * ([double]$p.caixa[1] + [double]$p.caixa[3]) / 2000)
+      "{0}: texto vivo '{1}' ({2}) {3:N0} x {4:N0} mm" -f $p.nome, $p.texto, $p.fonte, [double]$tx.SizeWidth, [double]$tx.SizeHeight
+      continue
+    }
+    if ($p.pular) { continue }
     $png = Get-ChildItem -LiteralPath $PecasDir -Filter ('{0:00} *.png' -f $n) | Select-Object -First 1
     if (-not $png) { "SEM PNG: $($p.nome)"; continue }
     $x1 = [double]$p.caixa[0]; $y1 = [double]$p.caixa[1]; $x2 = [double]$p.caixa[2]; $y2 = [double]$p.caixa[3]
@@ -46,8 +69,11 @@ try {
     $u1 = [math]::Max(0, $x1 - $mx); $v1 = [math]::Max(0, $y1 - $my)
     $u2 = [math]::Min(1000, $x2 + $mx); $v2 = [math]::Min(1000, $y2 + $my)
     $s = Poe $png.FullName $p.nome $u1 $v1 $u2 $v2
-    if ($p.tipo -eq 'escudo' -and $ponto -and $Peca -eq 'FRENTE') {   # lugar fixo do escudo
-      $s.CenterX = [double]$ponto.CenterX; $s.CenterY = [double]$ponto.CenterY
+    if ($p.tipo -eq 'escudo') {
+      if ($MoverEscudo -and $ponto -and $Peca -eq 'FRENTE') {   # lugar fixo do escudo da loja
+        $s.CenterX = [double]$ponto.CenterX; $s.CenterY = [double]$ponto.CenterY
+      }
+      $s.OrderToFront()   # escudo sempre por cima do mascote
     }
     "{0}: {1:N0} x {2:N0} mm" -f $p.nome, [double]$s.SizeWidth, [double]$s.SizeHeight
   }
@@ -61,6 +87,8 @@ try {
   foreach ($sh in $apagar) { $sh.Delete() }
   $d.Save()
   if ($Previa) { $d.PDFSettings.PublishRange = 1; $d.PublishToPDF($Previa) }
+} catch {
+  "ERRO linha $($_.InvocationInfo.ScriptLineNumber): $($_.Exception.Message)"; throw
 } finally {
   $d.Dirty = $false; $d.Close()
 }
