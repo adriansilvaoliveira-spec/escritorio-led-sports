@@ -13,6 +13,7 @@ def vet(mask, saida):
     return len(re.findall('<path', svg))
 
 src, out = sys.argv[1], sys.argv[2]
+sem_coracao = len(sys.argv) > 3 and sys.argv[3] == '--sem-coracao'
 os.makedirs(out, exist_ok=True)
 g = cv2.GaussianBlur(cv2.imread(src, 0), (0, 0), 1.2)
 _, b = cv2.threshold(g, 128, 255, cv2.THRESH_BINARY_INV)
@@ -30,6 +31,8 @@ for i in range(1, n):
     else: ouro |= m
 cnt, _ = cv2.findContours((lab == corpo).astype(np.uint8) * 255, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
 cv2.drawContours(faixa, cnt, -1, 255, -1)                   # tampa os furos do texto
+if sem_coracao:
+    ouro[850:1380, 1890:] = 0      # coracao do lado direito (nas costas nao tem)
 faixa = cv2.dilate(faixa, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (21, 21)))
 for nome, m in (('v-ouro.svg', ouro), ('v-faixa.svg', faixa), ('v-acaode.svg', branco)):
     print(nome, vet(m, os.path.join(out, nome)), 'caminhos')
