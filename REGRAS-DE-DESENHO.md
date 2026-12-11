@@ -150,7 +150,7 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
    ficam um atrás do outro, nenhum decepado pela borda da peça (dono, 07/12/2026, COHAB).
 8. Escritas grandes têm de aparecer inteiras NO MOCKUP: reduzir até sobrar folga nas laterais do corpo.
 9. Conferir letra por letra, ampliado: letra com defeito não passa.
-10. Contorno preto também no logo do patrocinador sobre arte (ex.: G1), junto do logo da LED.
+10. Contorno também no logo do patrocinador sobre arte (ex.: G1), junto do logo da LED, na cor do fundo da camisa (preto só se o fundo for preto; dono, 11/12/2026).
 
 ## Corel nos mockups novos. Exceção: "estilo do Fábio"
 - Nos mockups novos o padrão é o CorelDRAW: molde de costura no Corel primeiro, depois o mockup.
