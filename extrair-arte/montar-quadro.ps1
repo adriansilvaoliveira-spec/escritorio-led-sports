@@ -90,6 +90,7 @@ try {
       "{0}: texto vivo '{1}' ({2}) {3:N0} x {4:N0} mm" -f $p.nome, $p.texto, $p.fonte, [double]$tx.SizeWidth, [double]$tx.SizeHeight
       continue
     }
+    if ($p.tipo -eq 'centralizar') { continue }   # tratado depois de montar tudo
     if ($p.pular) { continue }
     if ($p.tipo -eq 'faixa') {   # retangulo de cor lisa (vetor), caixa em milesimos do quadro; cor da paleta
       $fx = $d.ActiveLayer.CreateRectangle2([double]($L + $W * [double]$p.caixa[0] / 1000), [double]($T - $H * [double]$p.caixa[3] / 1000), [double]($W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000), [double]($H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000))
@@ -166,7 +167,9 @@ try {
     $u2 = [math]::Min(1000, $x2 + $mx); $v2 = [math]::Min(1000, $y2 + $my)
     $s = Poe $png.FullName $p.nome $u1 $v1 $u2 $v2
     if ($p.tipo -eq 'escudo') {
-      if ($MoverEscudo -and $ponto -and $Peca -eq 'FRENTE') {   # lugar fixo do escudo da loja
+      if ($ponto -and $Peca -eq 'FRENTE') {   # PADRAO da loja: escudo do peito com 85 mm de altura, centrado no ponto fixo do molde
+        $ke = (85 * 1.12) / [double]$s.SizeHeight   # a imagem tem 6% de margem de cada lado (1.12)
+        $s.SetSize([double]($s.SizeWidth * $ke), [double]($s.SizeHeight * $ke))
         $s.CenterX = [double]$ponto.CenterX; $s.CenterY = [double]$ponto.CenterY
       }
       $s.OrderToFront()   # escudo sempre por cima do mascote
@@ -174,13 +177,35 @@ try {
     "{0}: {1:N0} x {2:N0} mm" -f $p.nome, [double]$s.SizeWidth, [double]$s.SizeHeight
   }
 
+  # centralizar: {tipo:'centralizar', nomes:[...], seguir:[...]} -> o conjunto 'nomes' fica no centro do quadro (eixo do logo da LED);
+  # 'seguir' anda junto (mesmo deslocamento). Tudo que e centrado nas costas segue o eixo do logo da LED.
+  foreach ($g in @($pecas | Where-Object { $_.tipo -eq 'centralizar' })) {
+    $alvos = @(); $seg = @()
+    foreach ($sh in $d.ActivePage.Shapes) { if (@($g.nomes) -contains $sh.Name) { $alvos += $sh } elseif (@($g.seguir) -contains $sh.Name) { $seg += $sh } }
+    if ($alvos.Count -eq 0) { "centralizar: nada achado em $($g.nomes -join ', ')"; continue }
+    $ex0 = [double]::MaxValue; $ex1 = [double]::MinValue
+    foreach ($sh in $alvos) { if ([double]$sh.LeftX -lt $ex0) { $ex0 = [double]$sh.LeftX }; if ([double]$sh.LeftX + [double]$sh.SizeWidth -gt $ex1) { $ex1 = [double]$sh.LeftX + [double]$sh.SizeWidth } }
+    $dx = ($L + $W / 2) - ($ex0 + $ex1) / 2
+    foreach ($sh in ($alvos + $seg)) { $sh.Move([double]$dx, [double]0) }
+    "centralizado: {0} (deslocou {1:N1} mm)" -f ($g.nomes -join ' + '), $dx
+  }
+
   # logo da LED branco por cima; guias e ponto saem do arquivo final
   $apagar = @()
-  foreach ($sh in $d.ActivePage.Shapes) {
+  $todos = @(); foreach ($sh in $d.ActivePage.Shapes) { $todos += $sh }   # lista fixa: o loop cria copias do logo
+  foreach ($sh in $todos) {
     if ($sh.Name -like 'LED*') {   # o logo mora na camada dos quadros (por baixo da arte): traz para a camada da arte, branco e por cima de tudo
       $sh.MoveToLayer($d.ActiveLayer)
       try { $sh.Fill.UniformColor.RGBAssign(255, 255, 255) } catch {}
       try { foreach ($f in $sh.Shapes) { $f.Fill.UniformColor.RGBAssign(255, 255, 255) } } catch {}
+      # PADRAO DE CONTORNO (dono): copia de baixo com contorno grosso na cor (vermelho), copia de cima branca sem contorno; 7 mm para 50 mm de largura
+      $bx = $sh.Duplicate(0, 0)
+      $ew = 7 * [double]$sh.SizeWidth / 50
+      $bx.Name = 'CONTORNO ' + $sh.Name
+      try { $bx.Fill.UniformColor.RGBAssign(224, 0, 6) } catch {}
+      try { $bx.Outline.Type = 1; $bx.Outline.Width = [double]$ew; $bx.Outline.Color.RGBAssign(224, 0, 6); $bx.Outline.LineJoin = 1 } catch {}
+      try { foreach ($f in $bx.Shapes) { $f.Fill.UniformColor.RGBAssign(224, 0, 6); $f.Outline.Type = 1; $f.Outline.Width = [double]$ew; $f.Outline.Color.RGBAssign(224, 0, 6); $f.Outline.LineJoin = 1 } } catch {}
+      $bx.OrderToFront()
       $sh.OrderToFront()
     }
     elseif ($sh.Name -like 'GUIA *' -or $sh.Name -like 'CENTRO DA MANGA*' -or $sh.Name -eq 'PONTO DO ESCUDO') { $apagar += $sh }

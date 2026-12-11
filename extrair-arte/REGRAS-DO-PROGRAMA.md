@@ -1,4 +1,4 @@
-# Extrair arte — regras que o programa segue sozinho (sem conversa)
+﻿# Extrair arte — regras que o programa segue sozinho (sem conversa)
 
 O operador só escolhe o modelo e manda a arte do cliente. O resto sai daqui. Regra nova do dono vai para este arquivo
 e para o script que a executa, nunca só para a conversa.
@@ -14,6 +14,8 @@ Arquivo de quadros: `DESENHO\MOLDE DE COSTURA\QUADROS\QUADROS - GOLA DUPLA, GOLA
 - **Logo da LED branco por cima**, no lugar fixo, na FRENTE (`LED`) e nas COSTAS (`LED COM NÚMERO`). `montar-quadro.ps1` já faz
   (move da camada dos quadros). Se a arte encostar nele, a arte sai do lugar.
 - Costas: número 177x220 mm (topo 240 mm), nome 260x35 mm (topo 160 mm), só se a arte/ficha trouxer.
+- **Escudo do time: padrão 85 mm de altura**, centrado no ponto fixo do peito (o script redimensiona sozinho). Sem estrela em cima do escudo/logo.
+- **Costas: tudo centralizado no eixo do logo da LED** (passo centralizar no JSON). **Logo da LED com contorno vermelho** (padrão: cópia vermelha grossa atrás, 7 mm para 50 mm de largura; o script faz).
 - Escudo do cliente vai ao ponto fixo da frente; nada de retângulo solto, tudo desmembrado (um objeto por elemento).
 
 ## Como reproduzir a arte do cliente
