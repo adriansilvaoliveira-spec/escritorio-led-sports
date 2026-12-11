@@ -49,7 +49,7 @@ try {
       $tx = $d.ActiveLayer.CreateArtisticText([double]10, [double]10, [string]$p.texto)
       $tx.Text.Story.Font = [string]$p.fonte
       $tx.Text.Story.Size = [double]72
-      if ($p.italico) { $tx.Text.Story.Italic = $true }
+      if ($p.italico) { $tx.Text.Story.Italic = $true }; if ($p.negrito) { $tx.Text.Story.Bold = $true }
       $tx.Fill.UniformColor.RGBAssign([int]$p.rgb[0], [int]$p.rgb[1], [int]$p.rgb[2])
       $tx.Name = $p.nome
       $bw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
@@ -62,6 +62,23 @@ try {
       continue
     }
     if ($p.pular) { continue }
+    if ($p.tipo -eq 'arco') {   # filete em vetor: meia-lua com degrade (caixa = largura e altura do arco)
+      $aw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
+      $ah = $H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000
+      $cx = $L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000
+      $topo = $T - $H * [double]$p.caixa[1] / 1000
+      $esp = [double]$p.espessura
+      $ea = $d.ActiveLayer.CreateEllipse2([double]$cx, [double]($topo - $ah), [double]($aw / 2), [double]$ah)
+      $eb = $d.ActiveLayer.CreateEllipse2([double]$cx, [double]($topo - $ah - $esp), [double]($aw / 2), [double]$ah)
+      $rr = $eb.Trim($ea, $false, $false)   # meia-lua: grossa no meio, pontas finas
+      if ($rr) { $ea = $rr } else { $ea = $d.ActiveShape }      $c1 = $c.CreateColor(); $c1.RGBAssign([int]$p.rgb1[0], [int]$p.rgb1[1], [int]$p.rgb1[2])
+      $c2 = $c.CreateColor(); $c2.RGBAssign([int]$p.rgb2[0], [int]$p.rgb2[1], [int]$p.rgb2[2])
+      $ea.Fill.ApplyFountainFill($c1, $c2, 1, [double]90, 0, 0, 50)
+      $ea.Outline.Type = 0
+      $ea.Name = $p.nome
+      "{0}: arco vetor degrade {1:N0} x {2:N1} mm" -f $p.nome, [double]$ea.SizeWidth, [double]$ea.SizeHeight
+      continue
+    }
     $png = Get-ChildItem -LiteralPath $PecasDir -Filter ('{0:00} *.png' -f $n) | Select-Object -First 1
     if (-not $png) { "SEM PNG: $($p.nome)"; continue }
     $x1 = [double]$p.caixa[0]; $y1 = [double]$p.caixa[1]; $x2 = [double]$p.caixa[2]; $y2 = [double]$p.caixa[3]
