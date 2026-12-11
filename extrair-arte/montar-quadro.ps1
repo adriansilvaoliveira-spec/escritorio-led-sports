@@ -159,7 +159,8 @@ try {
       "{0}: arco vetor degrade {1:N0} x {2:N1} mm" -f $p.nome, [double]$ea.SizeWidth, [double]$ea.SizeHeight
       continue
     }
-    $png = Get-ChildItem -LiteralPath $PecasDir -Filter ('{0:00} *.png' -f $n) | Select-Object -First 1
+    if ($p.png) { $png = Get-Item -LiteralPath ([string]$p.png) }   # PNG com caminho explicito (peca de outra extracao, ex.: neve do rodape da frente)
+    else { $png = Get-ChildItem -LiteralPath $PecasDir -Filter ('{0:00} *.png' -f $n) | Select-Object -First 1 }
     if (-not $png) { "SEM PNG: $($p.nome)"; continue }
     $x1 = [double]$p.caixa[0]; $y1 = [double]$p.caixa[1]; $x2 = [double]$p.caixa[2]; $y2 = [double]$p.caixa[3]
     $mx = ($x2 - $x1) * 0.06; $my = ($y2 - $y1) * 0.06     # mesma margem do extrair.ps1
