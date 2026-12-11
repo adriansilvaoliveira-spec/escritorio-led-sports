@@ -52,9 +52,27 @@ try {
       if ($p.italico) { $tx.Text.Story.Italic = $true }; if ($p.negrito) { $tx.Text.Story.Bold = $true }
       $tx.Fill.UniformColor.RGBAssign([int]$p.rgb[0], [int]$p.rgb[1], [int]$p.rgb[2])
       $tx.Name = $p.nome
+      if ($p.curva) {   # texto em curva: arco por 3 pontos (milesimos do quadro), a linha de base do texto segue o arco
+        $pts = @(); foreach ($q3 in $p.curva) { $pts += ,@(($L + $W * [double]$q3[0] / 1000), ($T - $H * [double]$q3[1] / 1000)) }
+        $x1 = $pts[0][0]; $y1 = $pts[0][1]; $x2 = $pts[1][0]; $y2 = $pts[1][1]; $x3 = $pts[2][0]; $y3 = $pts[2][1]
+        $dd = 2 * ($x1 * ($y2 - $y3) + $x2 * ($y3 - $y1) + $x3 * ($y1 - $y2))
+        $ux = (($x1*$x1+$y1*$y1) * ($y2 - $y3) + ($x2*$x2+$y2*$y2) * ($y3 - $y1) + ($x3*$x3+$y3*$y3) * ($y1 - $y2)) / $dd
+        $uy = (($x1*$x1+$y1*$y1) * ($x3 - $x2) + ($x2*$x2+$y2*$y2) * ($x1 - $x3) + ($x3*$x3+$y3*$y3) * ($x2 - $x1)) / $dd
+        $rr = [math]::Sqrt(($x1 - $ux) * ($x1 - $ux) + ($y1 - $uy) * ($y1 - $uy))
+        $a1 = [math]::Atan2($y1 - $uy, $x1 - $ux) * 180 / [math]::PI; $a3 = [math]::Atan2($y3 - $uy, $x3 - $ux) * 180 / [math]::PI
+        if ($a1 -lt 0) { $a1 += 360 }; if ($a3 -lt 0) { $a3 += 360 }
+        $ang = [math]::Abs($a1 - $a3); if ($ang -gt 180) { $ang = 360 - $ang }
+        $arco = $d.ActiveLayer.CreateEllipse2([double]$ux, [double]$uy, [double]$rr, [double]$rr, [double](360 - $a1), [double](360 - $a3))
+        $arco.Outline.Type = 0; $arco.Name = 'CURVA ' + $p.nome
+        $k = ($rr * $ang * [math]::PI / 180) / [double]$tx.SizeWidth
+        $tx.Text.Story.Size = [double](72 * $k)
+        $ef = $tx.Text.FitToPath($arco)
+        if ($p.outro_lado) { $ef.TextOnPath.PlaceOnOtherSide = $true }
+      } else {
       $bw = $W * ([double]$p.caixa[2] - [double]$p.caixa[0]) / 1000
       $k = $bw / [double]$tx.SizeWidth
       $tx.SetSize([double]($tx.SizeWidth * $k), [double]($tx.SizeHeight * $k))
+      }
       if ($p.esticar) { $tx.SetSize([double]$tx.SizeWidth, [double]($H * ([double]$p.caixa[3] - [double]$p.caixa[1]) / 1000 * [double]$p.esticar)) }   # altura = fracao da caixa
       if ($p.degrade) {
         $g1 = $c.CreateColor(); $g1.RGBAssign([int]$p.degrade.c1[0], [int]$p.degrade.c1[1], [int]$p.degrade.c1[2])
@@ -65,9 +83,11 @@ try {
         $tx.Outline.Type = 1; $tx.Outline.Width = [double]$p.contorno.mm
         $tx.Outline.Color.RGBAssign([int]$p.contorno.rgb[0], [int]$p.contorno.rgb[1], [int]$p.contorno.rgb[2])
       }
-      $tx.CenterX = [double]($L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000)
-      $tx.CenterY = [double]($T - $H * ([double]$p.caixa[1] + [double]$p.caixa[3]) / 2000)
-      if ($p.rot) { $tx.Rotate([double]$p.rot) }
+      if (-not $p.curva) {
+        $tx.CenterX = [double]($L + $W * ([double]$p.caixa[0] + [double]$p.caixa[2]) / 2000)
+        $tx.CenterY = [double]($T - $H * ([double]$p.caixa[1] + [double]$p.caixa[3]) / 2000)
+        if ($p.rot) { $tx.Rotate([double]$p.rot) }
+      }
       "{0}: texto vivo '{1}' ({2}) {3:N0} x {4:N0} mm" -f $p.nome, $p.texto, $p.fonte, [double]$tx.SizeWidth, [double]$tx.SizeHeight
       continue
     }
