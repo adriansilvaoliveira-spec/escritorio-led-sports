@@ -96,9 +96,9 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 ## Lugar e tamanho do escudo e do logo da LED (dono, 10/12/2026): copiar da base, NUNCA no olho
 - Antes de montar, abrir o objeto inteligente da FRENTE da própria base do modelo e copiar centro e tamanho
   do logo da LED e do escudo que já estão lá. Nas costas, não mover a camada do LED da base.
-- LED ou escudo sumindo no fundo: contorno preto grosso (ou LED branco com contorno), sem mudar o lugar.
-- Contorno preto do LED: GROSSO. Na peça Illustrator em tamanho de tela (595 mm = 830,88 pt), traço de 10,5 pt
-  atrás do logo branco; nas costas, mesma espessura aparente (aprovado na Adega MS, 10/12/2026).
+- LED ou escudo sumindo no fundo: contorno grosso na COR DO FUNDO da camisa (tom escuro da arte atrás do logo; preto só se o fundo for preto), sem mudar o lugar.
+- Contorno do LED: GROSSO e na cor do fundo da camisa (dono, 11/12/2026; antes era sempre preto). Na peça Illustrator em tamanho de tela (595 mm = 830,88 pt), traço de 10,5 pt
+  atrás do logo branco (na Adega MS, 10/12/2026, o fundo era preto); nas costas, mesma espessura aparente.
 - Medidas já conferidas (px da tela da frente, 1154x1456):
 
 | Base | LED centro / largura | Escudo centro / altura |
@@ -273,9 +273,9 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 - Se o Google Drive (G:) estiver fora, salvar em Área de Trabalho\escritório\DESENHO\<CLIENTE> e
   copiar para o Drive quando voltar.
 
-## Contorno preto grosso em escritas, números e logo LED (padrão do dono, 01/12/2026, Pé de Rato)
+## Contorno grosso, na cor do fundo da camisa, em escritas, números e logo LED (padrão do dono, 01/12/2026, Pé de Rato; cor corrigida em 11/12/2026)
 
-O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas") e não quer repetir o pedido: **sempre** pôr contorno preto grosso, atrás do preenchimento (Outline.BehindFill, junta redonda), em nomes, número, slogan e logo da LED, nas camisas e no calção. Valores aprovados no Pé de Rato (traço centrado, metade aparece para fora): nome grande 16 mm, logo LED 50 mm 8 mm (16 ficou grande demais), número 12 mm, slogan 8 mm, texto pequeno (altura 15 mm) 4,8 mm. Vale para o padrão de contorno da LED em outras cores: escurecer na cor da camisa quando o fundo não for preto.
+O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas") e não quer repetir o pedido: **sempre** pôr contorno grosso na COR DO FUNDO da camisa (preto só se o fundo for preto), atrás do preenchimento (Outline.BehindFill, junta redonda), em nomes, número, slogan e logo da LED, nas camisas e no calção. Valores aprovados no Pé de Rato (traço centrado, metade aparece para fora): nome grande 16 mm, logo LED 50 mm 8 mm (16 ficou grande demais), número 12 mm, slogan 8 mm, texto pequeno (altura 15 mm) 4,8 mm. A cor do contorno acompanha o fundo da camisa, nunca preto fixo.
 
 ## Outras regras aprendidas no Pé de Rato (clientes com arte de IA como referência)
 

@@ -11,7 +11,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Antes de qualquer desenho: skill `mockup-led` + ler `REGRAS-DE-DESENHO.md`.
 - Molde de costura é padrão: arte entra por cima do molde base, em PowerClip, em cópia na pasta do cliente.
 - Número, escudo e logo da LED no lugar fixo da base (copiar da base, nunca no olho). Escudo do peito 85 mm, mangas 80 mm.
-- Contorno do logo da LED: preto, grosso (padrão aprovado). Contorno padrão: cópia de baixo grossa, cópia de cima sem contorno.
+- Contorno do logo da LED: grosso e na COR DO FUNDO da camisa (preto só se o fundo for preto). Contorno padrão: cópia de baixo grossa, cópia de cima sem contorno.
 - Mockups novos (Madrid, Isin, Liverpool, Apollo Nova): molde no Corel primeiro e as DUAS versões de calção. Mockups antigos (Polo, Dupla): direto no Photoshop.
 - Gola V: os 4 acabamentos pretos; rodar `conferir-vies.ps1` em cada mockup antes de mostrar.
 - Tudo desmembrado; texto vivo, fonte nunca em curva. Só cores da paleta Corel (`Desktop\CORES COREL.xml`).
@@ -35,3 +35,4 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## Correções recentes
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.
+- 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
