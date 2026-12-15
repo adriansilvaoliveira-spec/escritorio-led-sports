@@ -24,6 +24,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Logo/imagem em baixa: ampliar no Gemini (Chrome) antes; Firefly só se não der.
 - Logo LED do mockup vazio (SO 0x0): dar conteúdo branco; conferir que o logo apareceu.
 - Antes de mandar a prévia: gola, título e rodapé (telefone/Instagram da loja) trocados; PSD externo salvo depois de religar as travas.
+- Mockup: frente, costas e manga = só colar a arte DENTRO do objeto (camada do topo). Antes de mostrar, comparar posição e tamanho das camadas da camisa com a base e dizer ao dono "perspectiva igual à base". Nunca abrir camada de controle oculta (GOLA, REVEL): ela fica visível.
 
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
@@ -42,5 +43,6 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
 - 2026-12-15: dono: "vamos continuar tudo por aqui" — o programa de desenho é feito nesta conversa, sem sessão nova (substituiu "programa novo só em conversa própria").
+- 2026-12-15: dono reforçou "não se mexe na perspectiva de frente, costas e manga": só colar a arte; conferir com a base antes de mostrar.
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
