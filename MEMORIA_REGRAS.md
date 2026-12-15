@@ -33,6 +33,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Sempre (padrão, 15/12): título = nome do time do cliente na tarja de cima (camada de texto NOME DO TIME).
 - Só com pedido do dono: gola (Sobreposição de Cor dentro de GOLA/REVEL), "só camisa" (olho em ARTE CAMISETA, desligado em ARTE UNIFORME). "Uniforme completo" = deixa como a base.
 - Antes de mostrar: comparar todas as camadas com a base (cadeado, olho, posição). Na pasta do mockup fica só o arquivo final (PSD + JPG).
+- Pronto/aprovado (dono, 15/12): quando ele pedir, copiar SÓ PSD + JPG de cada cliente para `Nextcloud2\LedSports\ARTES\LED MIRASSOL\<CLIENTE>` (uma pasta por cliente). Nunca substituir arquivo que já está lá. Trabalho em andamento continua no Drive.
 - Primeiro feito: Gonçales Motos, Malta (15/12). Segundo: Gola Dupla, uniforme completo.
 - Logo de patrocínio (dono, 15/12, Juventus): preto e branco é só um passo para vetorizar mais fácil. Logo simples (ex.: Vitinho Cortes) pode ficar em uma cor; logo com muita cor (ex.: Lava Truck) NÃO vira preto e branco: só aumentar a qualidade (Gemini) mantendo as cores originais.
 - Gola Dupla Mirassol (dono, 15/12, Juventus): os dois círculos da gola são LOGO (não botão) = escudo do cliente no lugar do LED (camadas LOGO dentro do objeto GOLA DUPLA). LED das costas: não deixar alto demais (cy 78 mm ficou alto; ~93 mm).
@@ -65,5 +66,6 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - 2026-12-15: dono (Professor Monstrinho): "não gostei desse contorno preto" — textos da camisa SEM contorno preto nesse cliente; a regra "contorno preto em tudo" cede quando ele pedir sem. Lugar do nome nas costas = texto "NOME" (cada jogador o seu), em degradê dourado.
 - 2026-12-15: dono: "o degradê sempre faz um objeto só, não vai fazendo por letra" — virou padrão para todo degradê (substituiu a regra que falava só do LED).
 - 2026-12-15: dono (Professor Monstrinho): "onde tá o nome do time, você vai colocar o nome do time ali em cima, na tarja azul. Isso aí é padrão" — título do mockup sempre com o nome do time (substituiu "título só quando ele pedir").
+- 2026-12-15: dono: "todos esses serviços, coloca cada um na sua pasta dentro do Nextcloud, na loja LED Mirassol; só PSD e JPEG" — Mirassol pronto vai para `ARTES\LED MIRASSOL\<CLIENTE>` (substituiu "Mirassol nunca no Nextcloud").
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
