@@ -142,6 +142,9 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
   têm de ter a MESMA espessura em cima, embaixo e dos lados; nunca recortar torto a ponto de o anel de cima sair mais
   fino ou sumir. Se a imagem do cliente vier cortada, refazer o anel inteiro, proporcional. Conferir medindo as bordas.
   Mesmo pelo Vectorizer.AI, escudo colorido com degradê ainda sai quebrado: usar o método do preto e branco abaixo.
+- Preto e branco do Gemini NÃO passa pelo Vectorizer (dono, 15/12/2026): vetorizar o P&B direto no Illustrator
+  (traçado preto e branco, sem cor, sai limpo), pintar cada área no Illustrator e usar o DOURADO padrão (o mesmo das
+  letras) num objeto só. Escudo Professor Monstrinho assim: 4.299 pontos, anéis iguais nos 4 lados.
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
