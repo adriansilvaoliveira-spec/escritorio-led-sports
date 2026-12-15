@@ -58,5 +58,6 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - 2026-12-15: dono: "não quero que você altere nada, só a frente na frente, as costas nas costas e as mangas nas mangas" — tirou a regra de trocar gola/título e religar travas antes da prévia (substituída pela regra de só colar).
 - 2026-12-15: dono (Juventus): dourado das faixas do fundo = UM degradê horizontal sobre todas as faixas juntas, nunca um por faixa (gravado em REGRAS-DE-DESENHO.md, seção Dourado).
 - 2026-12-15: dono (Juventus): logo colorido não vira preto e branco, só ganha qualidade; mesmo efeito de fundo na frente e nas costas (frente usa o efeito das costas).
+- 2026-12-15: dono (Juventus modelo 2): "não tem nada a ver" — referência de modelo é para COPIAR o desenho (mesmas faixas, lâminas, filetes, nos mesmos lugares e proporções), nunca criar uma versão "inspirada". Ampliar a referência, medir cada elemento e comparar lado a lado antes de mostrar.
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
