@@ -129,6 +129,10 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Dentro do `.ai` cada elemento fica solto, em camada própria (FOTO, ESCRITA, FRASE, patrocínio, LOGO LED),
   com os vetores em vetor. Nunca a peça achatada numa imagem só.
 - Logo ou patrocínio vetorizado automático com borda tremida: redesenhar em curvas limpas antes de entregar.
+- VETORIZAR LOGO/ESCUDO (método do dono, 15/12/2026): usar o **Vectorizer.AI** (pt.vectorizer.ai, conta da loja já logada
+  no Chrome), não o trace do Illustrator. Subir a imagem (de preferência ampliada no Gemini), conferir a prévia e baixar em
+  EPS, opção "Edição fácil" (formas empilhadas por cor). Escudo do Professor Monstrinho: o trace tinha 41.714 pontos
+  ("craquelado"); o Vectorizer deu 4.553, com bordas lisas. Guardar o EPS em `GERADO` com "(vectorizer)" no nome.
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
