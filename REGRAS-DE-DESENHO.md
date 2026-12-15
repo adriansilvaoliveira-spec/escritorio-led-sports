@@ -194,6 +194,9 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
   Camisa de torcida não leva número, nome nem calção, a não ser que ele peça.
 - Sem fonte escolhida pelo cliente: Liverpool, Flamengo ou Adidas (Liverpool primeiro). Avisar qual
   usou. Conferir se a fonte desenha os acentos e o Ç.
+- Título do mockup (dono, 15/12/2026, Professor Monstrinho): PADRÃO em todo mockup, sem ele pedir,
+  trocar o texto "NOME DO TIME" da tarja de cima (camada de texto `NOME DO TIME`) pelo nome do time do
+  cliente. Texto vivo, mesma fonte e cor; se o nome for comprido, diminuir para caber na tarja.
 - Nome do time, quando for nas costas, vai em cima do número.
 - Padrão do nome do time nas costas (dono, 08/12/2026, Ferroviário; modelo: Brasinha): logo abaixo do
   logo LED (topo uns 13 cm abaixo da borda de cima), GRANDE (uns 28 cm), centralizado. "Futebol Clube"
