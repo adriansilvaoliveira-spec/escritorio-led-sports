@@ -23,8 +23,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Arte de referência em foto: refazer em vetor tracejando a própria imagem (Image Trace), nunca formas inventadas.
 - Logo/imagem em baixa: ampliar no Gemini (Chrome) antes; Firefly só se não der.
 - Logo LED do mockup vazio (SO 0x0): dar conteúdo branco; conferir que o logo apareceu.
-- Antes de mandar a prévia: gola, título e rodapé (telefone/Instagram da loja) trocados; PSD externo salvo depois de religar as travas.
-- Mockup: frente, costas e manga = só colar a arte DENTRO do objeto (camada do topo). Antes de mostrar, comparar posição e tamanho das camadas da camisa com a base e dizer ao dono "perspectiva igual à base". Nunca abrir camada de controle oculta (GOLA, REVEL): ela fica visível.
+- Mockup (dono, 15/12): SÓ colar a arte como camada NOVA por cima, dentro dos objetos FRENTE, COSTAS e MANGAS. Não travar, não destravar, não esconder/mostrar, não pintar gola, não trocar título nem nada da base. Antes de mostrar, comparar todas as camadas (cadeado, visível, posição) com a base: tem de dar igual. Script: abrir o objeto, esperar ~8 s em chamada separada, colar, salvar, fechar.
 
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
@@ -43,6 +42,6 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
 - 2026-12-15: dono: "vamos continuar tudo por aqui" — o programa de desenho é feito nesta conversa, sem sessão nova (substituiu "programa novo só em conversa própria").
-- 2026-12-15: dono reforçou "não se mexe na perspectiva de frente, costas e manga": só colar a arte; conferir com a base antes de mostrar.
+- 2026-12-15: dono: "não quero que você altere nada, só a frente na frente, as costas nas costas e as mangas nas mangas" — tirou a regra de trocar gola/título e religar travas antes da prévia (substituída pela regra de só colar).
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
