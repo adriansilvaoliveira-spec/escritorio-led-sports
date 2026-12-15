@@ -58,6 +58,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Abrir sessão nova sem o dono pedir quando ele já disse para continuar aqui.
 
 ## Correções recentes
+- 2026-12-15 (dono, escudo Professor Monstrinho): o do Vectorizer melhorou mas ainda está quebrado no degradê → preto e branco + degradês nossos. E o recorte saiu torto: anel dourado de cima mais fino que o de baixo e o vinho de cima sumiu. Escudo redondo = tamanho real, quadrado, círculo centralizado e anéis com a mesma espessura em volta toda.
 - 2026-12-15 (dono, dica dele): logo com degradê/cores = Gemini em alta qualidade só PRETO E BRANCO → vetorizar → cores e degradês postos no Illustrator. Não vetorizar a imagem colorida (o desenho quebra nas cores).
 - 2026-12-15 (dono): logo vetorizado pelo trace ficou "craquelado, muitos pontos" (escudo do Professor Monstrinho). Método novo: vetorizar logo/escudo no Vectorizer.AI (conta logada no Chrome), EPS "Edição fácil". Ver REGRAS-DE-DESENHO.
 - 2026-12-15 (dono, Real Aliança): sou responsável SÓ pelo número da loja Mirassol (0842), como desenhista, NUNCA como atendente: não respondo nada a eles; vejo o que é para fazer e monto tudo certinho como pediram. Dúvida = pergunto ao dono. O que o dono mandou para eles (as artes prontas) é descartado da fila.

@@ -137,6 +137,11 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
   porém só em PRETO E BRANCO (mesmo desenho, preto chapado no fundo branco, sem degradê); 2) vetorizar esse preto e branco
   (Vectorizer.AI); 3) no Illustrator, pôr as cores e os degradês de verdade em cada parte. Assim o desenho não sai quebrado
   nas cores. Vetorizar direto a imagem colorida só quando ela for chapada e já limpa.
+- ESCUDO REDONDO, TAMANHO E ENQUADRAMENTO (dono, 15/12/2026, Professor Monstrinho): o escudo tem de ficar no tamanho real
+  e quadrado (ex.: 1500x1500 px), com o círculo enquadrado certinho, centralizado. Os anéis de contorno (dourado, vinho)
+  têm de ter a MESMA espessura em cima, embaixo e dos lados; nunca recortar torto a ponto de o anel de cima sair mais
+  fino ou sumir. Se a imagem do cliente vier cortada, refazer o anel inteiro, proporcional. Conferir medindo as bordas.
+  Mesmo pelo Vectorizer.AI, escudo colorido com degradê ainda sai quebrado: usar o método do preto e branco abaixo.
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
