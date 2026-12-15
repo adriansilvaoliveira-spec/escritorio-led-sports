@@ -25,6 +25,15 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Logo LED do mockup vazio (SO 0x0): dar conteúdo branco; conferir que o logo apareceu.
 - Mockup (dono, 15/12): SÓ colar a arte como camada NOVA por cima, dentro dos objetos FRENTE, COSTAS e MANGAS. Única exceção: pedido "só camisa" = olho ligado em ARTE CAMISETA e desligado em ARTE UNIFORME (sem mexer em cadeado). Não travar, não destravar, não esconder/mostrar mais nada nem mudar nada da base sem ele pedir. Gola e título só quando ele pedir: na Malta a cor da gola é a Sobreposição de Cor DENTRO das camadas de controle do topo GOLA (gola) e REVEL (o Y), não o preenchimento; título = camada de texto NOME DO TIME. Antes de mostrar, comparar todas as camadas (cadeado, visível, posição) com a base: tem de dar igual. Script: abrir o objeto, esperar ~8 s em chamada separada, colar, salvar, fechar.
 
+## MÉTODO MIRASSOL (mockup da loja de Mirassol) — dono, 15/12
+Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Atibaia (molde no Corel, `BASE MOCKUPS\2027`).
+- Base: `Nextcloud2\LedSports\MOCKUPS 2026\<MODELO>.psd` (só leitura). Copiar para `G:\Meu Drive\LED SPORTS MIRASSOL\<CLIENTE>\MOCKUP <MODELO>\`.
+- Arte em QUADRADOS (peças planas, como no Aimari), não em molde de costura: um `.ai` por peça no Illustrator (`<CLIENTE>\QUADRADOS`), elementos soltos, no tamanho/proporção do objeto do mockup. Manga raglan: faixa no punho, parte da gola lisa (casar a costura).
+- No mockup: SÓ colar cada `.ai` como camada nova por cima, dentro do objeto de controle do topo (FRENTE, COSTAS, MANGAS, CALÇÃO, MEIÃO...). Perspectiva, cadeados, olhos e camadas da base ficam iguais.
+- Só com pedido do dono: gola (Sobreposição de Cor dentro de GOLA/REVEL), título (NOME DO TIME), "só camisa" (olho em ARTE CAMISETA, desligado em ARTE UNIFORME). "Uniforme completo" = deixa como a base.
+- Antes de mostrar: comparar todas as camadas com a base (cadeado, olho, posição). Na pasta do mockup fica só o arquivo final (PSD + JPG).
+- Primeiro feito: Gonçales Motos, Malta (15/12). Segundo: Gola Dupla, uniforme completo.
+
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
 - Dizer que leu ou salvou sem ter lido/escrito o arquivo de fato.
