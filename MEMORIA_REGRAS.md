@@ -58,6 +58,8 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Abrir sessão nova sem o dono pedir quando ele já disse para continuar aqui.
 
 ## Correções recentes
+- 2026-12-15 (dono, Real Aliança): sou responsável SÓ pelo número da loja Mirassol (0842), como desenhista, NUNCA como atendente: não respondo nada a eles; vejo o que é para fazer e monto tudo certinho como pediram. Dúvida = pergunto ao dono. O que o dono mandou para eles (as artes prontas) é descartado da fila.
+- 2026-12-15 (dono, Real Aliança): logo com degradê (ex.: MI Baterias, amarelo→vermelho) NÃO pode sair do trace em faixas: refazer o degradê de verdade no vetor (um degradê só). Logo vetorizado com muito ponto/poluído (GM Construções) e escudo tremido (Real Aliança) foram reprovados: redesenhar limpo, poucos pontos, fiel ao original.
 - 2026-12-15: dono: "pode começar a dar importância a partir do Aliança, do Aliança pra baixo" — fila de Mirassol começa no Real Aliança (depois Amizade e Vilas); MB Infinity fica fora.
 - 2026-12-15: dono: "no GitHub coloca como programa de desenho Mirassol; vamos usar essa conversa para atender os clientes de Mirassol" — ferramentas foram para `Desktop\programa-desenho-mirassol` (repo próprio) e a conversa virou "Conversa Mirassol".
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.

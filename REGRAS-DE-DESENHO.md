@@ -129,6 +129,9 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Dentro do `.ai` cada elemento fica solto, em camada própria (FOTO, ESCRITA, FRASE, patrocínio, LOGO LED),
   com os vetores em vetor. Nunca a peça achatada numa imagem só.
 - Logo ou patrocínio vetorizado automático com borda tremida: redesenhar em curvas limpas antes de entregar.
+- Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
+  degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
+  (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
 
 ## Forma de trabalhar com referência: extrair tudo, peça por peça (dono, 07/12/2026)
 Padrão do desenho DIRETO NO PHOTOSHOP (mockups antigos) com foto ou arte de referência, sem o dono pedir e
