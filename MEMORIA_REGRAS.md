@@ -1,7 +1,7 @@
 # MEMORIA_REGRAS — escritório (método ANTIGO, LED SPORTS ATIBAIA)
 
 Ler ANTES de agir. Curto e imperativo. Regra nova que contradiz antiga: SUBSTITUIR a antiga, nunca deixar duas.
-Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair arte) é outra pasta/conversa: `Desktop\extrair-arte-programa`. Não misturar.
+Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair arte) é outra pasta: `Desktop\extrair-arte-programa`; regras de lá não valem aqui. O dono pode mandar fazer o programa nesta conversa (15/12): aí mexe lá sem abrir sessão nova.
 Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## SEMPRE fazer
@@ -36,10 +36,11 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Curl com texto acentuado inline; `\n` literal em string PowerShell que vira arquivo Python.
 - Desligar o Remote Control.
 - Citar o assunto sigiloso das segundas (só se o próprio dono abrir).
-- Mexer em `extrair-arte/` (é do programa novo, conversa própria).
+- Abrir sessão nova sem o dono pedir quando ele já disse para continuar aqui.
 
 ## Correções recentes
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
+- 2026-12-15: dono: "vamos continuar tudo por aqui" — o programa de desenho é feito nesta conversa, sem sessão nova (substituiu "programa novo só em conversa própria").
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
