@@ -36,7 +36,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Logo de patrocínio (dono, 15/12, Juventus): preto e branco é só um passo para vetorizar mais fácil. Logo simples (ex.: Vitinho Cortes) pode ficar em uma cor; logo com muita cor (ex.: Lava Truck) NÃO vira preto e branco: só aumentar a qualidade (Gemini) mantendo as cores originais.
 - Gola Dupla Mirassol (dono, 15/12, Juventus): os dois círculos da gola são LOGO (não botão) = escudo do cliente no lugar do LED (camadas LOGO dentro do objeto GOLA DUPLA). LED das costas: não deixar alto demais (cy 78 mm ficou alto; ~93 mm).
 - Dourado é SEMPRE o degradê dourado (DOURADO.pdf), em tudo: logo, faixas, GOLA e PUNHO. Nunca dourado liso (dono, 15/12, Professor Monstrinho). Liverpool: gola/punho têm acabamento (viés) próprio; pintar na cor que o dono pedir (Professor Monstrinho: vinho 108,0,31 da paleta).
-- LED dourado (dono, 15/12): UM degradê só no logo inteiro, nunca por letra/objeto. Calção: SEMPRE o logo da LED em cima do número. Escudo do calção não pode ficar pequeno (Gola Dupla: ~100 mm de altura).
+- DEGRADÊ É SEMPRE UM OBJETO SÓ (padrão do dono, 15/12, vale toda vez que pedirem degradê): logo da LED, nome, frase, número, faixas — UM degradê sobre a peça inteira, nunca letra por letra. Texto: retângulo do degradê recortado pelo texto vivo (máscara, `ouroTexto`); logo: unir num caminho composto e pintar uma vez. Calção: SEMPRE o logo da LED em cima do número. Escudo do calção não pode ficar pequeno (Gola Dupla: ~100 mm de altura).
 - Efeito de fundo (dono, 15/12): o MESMO efeito em todas as peças (frente, costas, calção). Nunca um efeito na frente e outro nas costas. Procurar no Aimari; se não tiver, usar o mesmo efeito gerado em todas.
 
 ## NUNCA fazer
@@ -62,5 +62,6 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - 2026-12-15: dono (Juventus modelo 2): "não tem nada a ver" — referência de modelo é para COPIAR o desenho (mesmas faixas, lâminas, filetes, nos mesmos lugares e proporções), nunca criar uma versão "inspirada". Ampliar a referência, medir cada elemento e comparar lado a lado antes de mostrar.
 - 2026-12-15: dono (Professor Monstrinho, Liverpool): "eu quero esse dourado em degradê" — gola e punho saíram em dourado liso (218,160,65) e ele recusou. Dourado = sempre degradê; acabamentos da gola/punho em vinho.
 - 2026-12-15: dono (Professor Monstrinho): "não gostei desse contorno preto" — textos da camisa SEM contorno preto nesse cliente; a regra "contorno preto em tudo" cede quando ele pedir sem. Lugar do nome nas costas = texto "NOME" (cada jogador o seu), em degradê dourado.
+- 2026-12-15: dono: "o degradê sempre faz um objeto só, não vai fazendo por letra" — virou padrão para todo degradê (substituiu a regra que falava só do LED).
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
