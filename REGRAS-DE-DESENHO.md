@@ -145,6 +145,9 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Preto e branco do Gemini NÃO passa pelo Vectorizer (dono, 15/12/2026): vetorizar o P&B direto no Illustrator
   (traçado preto e branco, sem cor, sai limpo), pintar cada área no Illustrator e usar o DOURADO padrão (o mesmo das
   letras) num objeto só. Escudo Professor Monstrinho assim: 4.299 pontos, anéis iguais nos 4 lados.
+- Coroa ou detalhe todo em dourado (dono, 15/12/2026, Real Aliança): o DOURADO não muda. Quando a peça some (tom claro
+  demais, detalhes perdidos), pôr um tom MAIS ESCURO POR CIMA dela (sombra escura transparente + linhas internas em
+  dourado escuro), sem mexer nem inverter o degradê. Ferramenta: `pintar-pb.ps1 -Escurecer x0,y0,x1,y1`.
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
