@@ -19,6 +19,11 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Uma conversa por cliente; ler `PEDIDO*.txt` e `STATUS.md` antes; atualizar o `STATUS.md` ao fechar.
 - Confirmar entrega no `C:\LED-atendente\servidor.log` antes de dizer que foi enviado; mensagem manual por `fetch` em node (UTF-8).
 - "Salva isso na memória" ou erro repetido: gravar aqui na hora e mostrar o que ficou escrito.
+- Mockup no Photoshop por script: ler antes `APRENDIZADOS-PARA-PROGRAMA-NOVO.md` (COM, travas, tamanhos, armadilhas).
+- Arte de referência em foto: refazer em vetor tracejando a própria imagem (Image Trace), nunca formas inventadas.
+- Logo/imagem em baixa: ampliar no Gemini (Chrome) antes; Firefly só se não der.
+- Logo LED do mockup vazio (SO 0x0): dar conteúdo branco; conferir que o logo apareceu.
+- Antes de mandar a prévia: gola, título e rodapé (telefone/Instagram da loja) trocados; PSD externo salvo depois de religar as travas.
 
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
@@ -36,4 +41,5 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 ## Correções recentes
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
+- 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
