@@ -32,6 +32,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - No mockup: SÓ colar cada `.ai` como camada nova por cima, dentro do objeto de controle do topo (FRENTE, COSTAS, MANGAS, CALÇÃO, MEIÃO...). Perspectiva, cadeados, olhos e camadas da base ficam iguais.
 - Sempre (padrão, 15/12): título = nome do time do cliente na tarja de cima (camada de texto NOME DO TIME).
 - Programa de desenho Mirassol (dono, 15/12): `Desktop\programa-desenho-mirassol` (GitHub privado `programa-desenho-mirassol`). Ler o `PASSO-A-PASSO.md` e usar os scripts de lá (quadros, mockup em um comando, mapa dos modelos, vetor, fundo Aimari, envio ao dono), sem refazer do zero nem perguntar.
+- Pedidos chegam pelo WhatsApp da loja Mirassol (final 0842, "Led Sports Mirassol"), que está na lista de não atender: o atendente NÃO guarda essas mensagens. Ler pelo WhatsApp Web da loja (Chrome), só leitura. Uma linha de ❌ separa um pedido do outro. Tudo que ela manda é desenho; pergunta de preço do cliente final não é comigo. Fila em `G:\Meu Drive\LED SPORTS MIRASSOL\FILA.md` (dono, 15/12: valer do Real Aliança para baixo; MB Infinity e anteriores ficam fora).
 - Conversa Mirassol (dono, 15/12): TODOS os clientes de Mirassol são atendidos na conversa "Conversa Mirassol" (exceção à "uma conversa por cliente"). Não abrir sessão nova para cliente de Mirassol; cada cliente continua com PEDIDO.txt + STATUS.md na pasta dele.
 - Só com pedido do dono: gola (Sobreposição de Cor dentro de GOLA/REVEL), "só camisa" (olho em ARTE CAMISETA, desligado em ARTE UNIFORME). "Uniforme completo" = deixa como a base.
 - Antes de mostrar: comparar todas as camadas com a base (cadeado, olho, posição). Na pasta do mockup fica só o arquivo final (PSD + JPG).
@@ -57,6 +58,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Abrir sessão nova sem o dono pedir quando ele já disse para continuar aqui.
 
 ## Correções recentes
+- 2026-12-15: dono: "pode começar a dar importância a partir do Aliança, do Aliança pra baixo" — fila de Mirassol começa no Real Aliança (depois Amizade e Vilas); MB Infinity fica fora.
 - 2026-12-15: dono: "no GitHub coloca como programa de desenho Mirassol; vamos usar essa conversa para atender os clientes de Mirassol" — ferramentas foram para `Desktop\programa-desenho-mirassol` (repo próprio) e a conversa virou "Conversa Mirassol".
 - 2026-12-11: método novo e antigo foram separados. Regras do programa Extrair arte saíram daqui e vivem em `Desktop\extrair-arte-programa` (repo `extrair-arte-programa`); aqui vale só o método antigo.
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
