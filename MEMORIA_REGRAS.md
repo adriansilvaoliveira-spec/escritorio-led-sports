@@ -35,6 +35,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Primeiro feito: Gonçales Motos, Malta (15/12). Segundo: Gola Dupla, uniforme completo.
 - Logo de patrocínio (dono, 15/12, Juventus): preto e branco é só um passo para vetorizar mais fácil. Logo simples (ex.: Vitinho Cortes) pode ficar em uma cor; logo com muita cor (ex.: Lava Truck) NÃO vira preto e branco: só aumentar a qualidade (Gemini) mantendo as cores originais.
 - Gola Dupla Mirassol (dono, 15/12, Juventus): os dois círculos da gola são LOGO (não botão) = escudo do cliente no lugar do LED (camadas LOGO dentro do objeto GOLA DUPLA). LED das costas: não deixar alto demais (cy 78 mm ficou alto; ~93 mm).
+- LED dourado (dono, 15/12): UM degradê só no logo inteiro, nunca por letra/objeto. Calção: SEMPRE o logo da LED em cima do número. Escudo do calção não pode ficar pequeno (Gola Dupla: ~100 mm de altura).
 - Efeito de fundo (dono, 15/12): o MESMO efeito em todas as peças (frente, costas, calção). Nunca um efeito na frente e outro nas costas. Procurar no Aimari; se não tiver, usar o mesmo efeito gerado em todas.
 
 ## NUNCA fazer
