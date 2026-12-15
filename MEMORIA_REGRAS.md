@@ -61,5 +61,6 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - 2026-12-15: dono (Juventus): logo colorido não vira preto e branco, só ganha qualidade; mesmo efeito de fundo na frente e nas costas (frente usa o efeito das costas).
 - 2026-12-15: dono (Juventus modelo 2): "não tem nada a ver" — referência de modelo é para COPIAR o desenho (mesmas faixas, lâminas, filetes, nos mesmos lugares e proporções), nunca criar uma versão "inspirada". Ampliar a referência, medir cada elemento e comparar lado a lado antes de mostrar.
 - 2026-12-15: dono (Professor Monstrinho, Liverpool): "eu quero esse dourado em degradê" — gola e punho saíram em dourado liso (218,160,65) e ele recusou. Dourado = sempre degradê; acabamentos da gola/punho em vinho.
+- 2026-12-15: dono (Professor Monstrinho): "não gostei desse contorno preto" — textos da camisa SEM contorno preto nesse cliente; a regra "contorno preto em tudo" cede quando ele pedir sem. Lugar do nome nas costas = texto "NOME" (cada jogador o seu), em degradê dourado.
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
