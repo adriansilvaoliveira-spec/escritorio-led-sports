@@ -31,6 +31,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Arte em QUADRADOS (peças planas, como no Aimari), não em molde de costura: um `.ai` por peça no Illustrator (`<CLIENTE>\QUADRADOS`), elementos soltos, no tamanho/proporção do objeto do mockup. Manga raglan: faixa no punho, parte da gola lisa (casar a costura).
 - No mockup: SÓ colar cada `.ai` como camada nova por cima, dentro do objeto de controle do topo (FRENTE, COSTAS, MANGAS, CALÇÃO, MEIÃO...). Perspectiva, cadeados, olhos e camadas da base ficam iguais.
 - Sempre (padrão, 15/12): título = nome do time do cliente na tarja de cima (camada de texto NOME DO TIME).
+- Ferramentas prontas (15/12): `Desktop\extrair-arte-programa\mirassol\` — ler o `PASSO-A-PASSO.md` e usar os scripts de lá (quadros, mockup, vetor, fundo Aimari, envio ao dono), sem refazer do zero nem perguntar.
 - Só com pedido do dono: gola (Sobreposição de Cor dentro de GOLA/REVEL), "só camisa" (olho em ARTE CAMISETA, desligado em ARTE UNIFORME). "Uniforme completo" = deixa como a base.
 - Antes de mostrar: comparar todas as camadas com a base (cadeado, olho, posição). Na pasta do mockup fica só o arquivo final (PSD + JPG).
 - Pronto/aprovado (dono, 15/12): quando ele pedir, copiar SÓ PSD + JPG de cada cliente para `Nextcloud2\LedSports\ARTES\LED MIRASSOL\<CLIENTE>` (uma pasta por cliente). Nunca substituir arquivo que já está lá. Trabalho em andamento continua no Drive.
