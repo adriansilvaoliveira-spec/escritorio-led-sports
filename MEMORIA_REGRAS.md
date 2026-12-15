@@ -33,6 +33,8 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Só com pedido do dono: gola (Sobreposição de Cor dentro de GOLA/REVEL), título (NOME DO TIME), "só camisa" (olho em ARTE CAMISETA, desligado em ARTE UNIFORME). "Uniforme completo" = deixa como a base.
 - Antes de mostrar: comparar todas as camadas com a base (cadeado, olho, posição). Na pasta do mockup fica só o arquivo final (PSD + JPG).
 - Primeiro feito: Gonçales Motos, Malta (15/12). Segundo: Gola Dupla, uniforme completo.
+- Logo de patrocínio (dono, 15/12, Juventus): preto e branco é só um passo para vetorizar mais fácil. Logo simples (ex.: Vitinho Cortes) pode ficar em uma cor; logo com muita cor (ex.: Lava Truck) NÃO vira preto e branco: só aumentar a qualidade (Gemini) mantendo as cores originais.
+- Efeito de fundo (dono, 15/12): o MESMO efeito em todas as peças (frente, costas, calção). Nunca um efeito na frente e outro nas costas. Procurar no Aimari; se não tiver, usar o mesmo efeito gerado em todas.
 
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
@@ -52,5 +54,6 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
 - 2026-12-15: dono: "vamos continuar tudo por aqui" — o programa de desenho é feito nesta conversa, sem sessão nova (substituiu "programa novo só em conversa própria").
 - 2026-12-15: dono: "não quero que você altere nada, só a frente na frente, as costas nas costas e as mangas nas mangas" — tirou a regra de trocar gola/título e religar travas antes da prévia (substituída pela regra de só colar).
+- 2026-12-15: dono (Juventus): logo colorido não vira preto e branco, só ganha qualidade; mesmo efeito de fundo na frente e nas costas (frente usa o efeito das costas).
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
