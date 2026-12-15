@@ -23,7 +23,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Arte de referência em foto: refazer em vetor tracejando a própria imagem (Image Trace), nunca formas inventadas.
 - Logo/imagem em baixa: ampliar no Gemini (Chrome) antes; Firefly só se não der.
 - Logo LED do mockup vazio (SO 0x0): dar conteúdo branco; conferir que o logo apareceu.
-- Mockup (dono, 15/12): SÓ colar a arte como camada NOVA por cima, dentro dos objetos FRENTE, COSTAS e MANGAS. Única exceção: pedido "só camisa" = olho ligado em ARTE CAMISETA e desligado em ARTE UNIFORME (sem mexer em cadeado). Não travar, não destravar, não esconder/mostrar mais nada, não pintar gola, não trocar título nem nada da base. Antes de mostrar, comparar todas as camadas (cadeado, visível, posição) com a base: tem de dar igual. Script: abrir o objeto, esperar ~8 s em chamada separada, colar, salvar, fechar.
+- Mockup (dono, 15/12): SÓ colar a arte como camada NOVA por cima, dentro dos objetos FRENTE, COSTAS e MANGAS. Única exceção: pedido "só camisa" = olho ligado em ARTE CAMISETA e desligado em ARTE UNIFORME (sem mexer em cadeado). Não travar, não destravar, não esconder/mostrar mais nada nem mudar nada da base sem ele pedir. Gola e título só quando ele pedir: na Malta a cor da gola é a Sobreposição de Cor DENTRO das camadas de controle do topo GOLA (gola) e REVEL (o Y), não o preenchimento; título = camada de texto NOME DO TIME. Antes de mostrar, comparar todas as camadas (cadeado, visível, posição) com a base: tem de dar igual. Script: abrir o objeto, esperar ~8 s em chamada separada, colar, salvar, fechar.
 
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
