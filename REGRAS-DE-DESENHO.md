@@ -334,6 +334,7 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 - "O dourado que a gente usa" é o degradê de `DESENHO\BANCO DE DADOS\DOURADO.pdf`
   (B57E10 / F9DF7B / FFF3A6), nunca amarelo chapado.
 
+- Faixas douradas do fundo (dono, 15/12/2026, Juventus): UM degradê só, na HORIZONTAL, passando por todas as faixas juntas (juntar as faixas num caminho composto e aplicar o degradê uma vez), nunca um degradê em cada faixa.
 - Degradê dourado em texto ou número: UM degradê só sobre o conjunto (nome na horizontal, número na vertical), nunca um degradê por letra (dono, 09/12/2026, Portuguesa de Quinta).
 
 - Script do Illustrator: espessura de traço é strokeWidth (strokeWeight é ignorado sem erro). Degradê vertical em objeto: girar 90, aplicar o degradê horizontal e girar -90 com changeFillGradients=true (GradientColor.angle não pega).

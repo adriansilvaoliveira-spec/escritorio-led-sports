@@ -54,6 +54,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - 2026-12-11: contorno do logo da LED NÃO é sempre preto: acompanha a cor do fundo da camisa (substituiu a regra do contorno preto).
 - 2026-12-15: dono: "vamos continuar tudo por aqui" — o programa de desenho é feito nesta conversa, sem sessão nova (substituiu "programa novo só em conversa própria").
 - 2026-12-15: dono: "não quero que você altere nada, só a frente na frente, as costas nas costas e as mangas nas mangas" — tirou a regra de trocar gola/título e religar travas antes da prévia (substituída pela regra de só colar).
+- 2026-12-15: dono (Juventus): dourado das faixas do fundo = UM degradê horizontal sobre todas as faixas juntas, nunca um por faixa (gravado em REGRAS-DE-DESENHO.md, seção Dourado).
 - 2026-12-15: dono (Juventus): logo colorido não vira preto e branco, só ganha qualidade; mesmo efeito de fundo na frente e nas costas (frente usa o efeito das costas).
 - 2026-12-15: aprendizados do mockup Malta por script gravados em `APRENDIZADOS-PARA-PROGRAMA-NOVO.md`; regras principais acima.
 - 2026-12-11: o contorno do logo do patrocinador sobre arte também segue a cor do fundo da camisa, igual ao da LED.
