@@ -30,6 +30,8 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 ## MÉTODO MIRASSOL (mockup da loja de Mirassol) — dono, 15/12
 Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Atibaia (molde no Corel, `BASE MOCKUPS\2027`).
 - Base: `Nextcloud2\LedSports\MOCKUPS 2026\<MODELO>.psd` (só leitura). Copiar para `G:\Meu Drive\LED SPORTS MIRASSOL\<CLIENTE>\MOCKUP <MODELO>\`.
+- PROVA NOS QUADRADOS PRIMEIRO (dono, 15/12, MB Infinity: "quero tudo no quadrado pra provar, aí sim você põe no mockup"): mostrar ao dono os QUADRADOS (todas as peças planas lado a lado) e PARAR. Só depois do ok dele montar o mockup. Nunca pular direto para o mockup.
+- Escudo do cliente com fundo quadrado/dividido (dono, 15/12, MB Infinity): tirar o quadrado e fazer o escudo numa cor só (ali, branco), resumido; não usar o fundo do logo como parte do escudo.
 - Arte em QUADRADOS (peças planas, como no Aimari), não em molde de costura: um `.ai` por peça no Illustrator (`<CLIENTE>\QUADRADOS`), elementos soltos, no tamanho/proporção do objeto do mockup. Manga raglan: faixa no punho, parte da gola lisa (casar a costura).
 - No mockup: SÓ colar cada `.ai` como camada nova por cima, dentro do objeto de controle do topo (FRENTE, COSTAS, MANGAS, CALÇÃO, MEIÃO...). Perspectiva, cadeados, olhos e camadas da base ficam iguais.
 - Sempre (padrão, 15/12): título = nome do time do cliente na tarja de cima (camada de texto NOME DO TIME).

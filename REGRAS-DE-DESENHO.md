@@ -145,6 +145,10 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Preto e branco do Gemini NÃO passa pelo Vectorizer (dono, 15/12/2026): vetorizar o P&B direto no Illustrator
   (traçado preto e branco, sem cor, sai limpo), pintar cada área no Illustrator e usar o DOURADO padrão (o mesmo das
   letras) num objeto só. Escudo Professor Monstrinho assim: 4.299 pontos, anéis iguais nos 4 lados.
+- Mirassol, prova nos QUADRADOS primeiro (dono, 15/12/2026, MB Infinity): mostrar as peças planas ao dono e parar;
+  mockup só depois do ok dele.
+- Escudo com fundo quadrado ou dividido em duas cores (dono, 15/12/2026, MB Infinity): sem o quadrado, numa cor só
+  (ex.: todo branco), resumido.
 - Logo que NÃO dá para vetorizar (dono, 15/12/2026, Lima Construção e Reformas: 3D, metal, foto): não vetorizar.
   Só aumentar a qualidade (Gemini ou Firefly) e tirar o fundo (PNG transparente). O resto continua sempre em vetor.
 - Coroa ou detalhe todo em dourado (dono, 15/12/2026, Real Aliança): o DOURADO não muda. Quando a peça some (tom claro
