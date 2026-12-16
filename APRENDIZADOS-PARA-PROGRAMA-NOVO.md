@@ -66,7 +66,7 @@ Sem dados de cliente e sem segredos. Não versionar no git público sem revisar.
 - Cliente pede a mesma arte em outras cores (ex.: branco/azul → preto/amarelo): copiar o PSD antigo e trocar só as cores, sem mover nada.
 - As cores ficam na Sobreposição de Cor (solidFill) das camadas: em gola, punho, calção, meião e mangas, basta trocar a cor do efeito.
 - Pinceladas em vetor com "furos" brancos sobre fundo branco: a sobreposição de cor tapa os furos. Usar Mapa de Degradê (por luminosidade) acima das pinceladas e da base: azul vira amarelo e branco vira preto, num passo só.
-- Texto em duas cores no mesmo vetor (GUINCHO preto, MALUCO azul): Mapa de Degradê preso (Grup=true) à camada. Preto vira branco e azul vira amarelo, e o texto continua vivo.
+- Texto em duas cores no mesmo vetor (uma palavra preta, outra azul): Mapa de Degradê preso (Grup=true) à camada. Preto vira branco e azul vira amarelo, e o texto continua vivo.
 - Os clones de gola, viés e LOGO LED dentro dos grupos ARTE UNIFORME têm sobreposição de cor PRÓPRIA, por fora do objeto: trocar ali também, senão a gola continua na cor antiga.
 - Abrir um objeto por script e selecionar a camada (`activeLayer`) torna visíveis as camadas escondidas: guardar `visible` antes e devolver depois.
 - No PowerShell, `$G` e `$g` são a MESMA variável (não diferencia maiúscula): não usar `$g` para Graphics quando `$G` é uma pasta.
