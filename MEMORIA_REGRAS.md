@@ -67,6 +67,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-16 (dono, Amizade): "aumentaria os contornos das escritas em branco" — contorno das escritas e do LED tem de ser GROSSO, bem visível no mockup. No gerador Mirassol o traço é centrado: usar contorno ≈ 35% da altura da letra (AMIZADE 22 mm → 8; Futebol Clube 13 → 5,5; LED 30 mm → 6). Fino (≈12%) quase não aparece.
 - 2026-12-16 (dono, Real Aliança): camuflado da camisa quase sumia no mockup (5%/3%) → 14%/9%; calção todo preto, sem o efeito da camisa (substituiu 'mesmo efeito também no calção').
 - 2026-12-15 (dono, Real Aliança): meião NUNCA vai com escudo nem desenho, é regra: a LED não faz meião personalizado. Meião liso na cor do kit.
 - 2026-12-15 (dono): P&B do Gemini não precisa do Vectorizer: vetorizar o P&B no Illustrator e pintar lá, com o DOURADO padrão das letras.
