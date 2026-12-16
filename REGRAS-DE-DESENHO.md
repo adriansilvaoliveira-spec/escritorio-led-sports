@@ -148,6 +148,9 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Coroa ou detalhe todo em dourado (dono, 15/12/2026, Real Aliança): o DOURADO não muda. Quando a peça some (tom claro
   demais, detalhes perdidos), pôr um tom MAIS ESCURO POR CIMA dela (sombra escura transparente + linhas internas em
   dourado escuro), sem mexer nem inverter o degradê. Ferramenta: `pintar-pb.ps1 -Escurecer x0,y0,x1,y1`.
+- Escudo do CLIENTE com dourado (dono, 15/12/2026, Real Aliança): pode ganhar um degradê NOVO, parecido com o do próprio
+  logo dele (medir as cores do dourado dele; ex.: claro em cima escurecendo para baixo), um objeto só. O DOURADO padrão
+  continua para letras, número, faixas e logo LED. Ferramenta: `pintar-pb.ps1 -Degrade "pos,R,G,B;..."`.
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
