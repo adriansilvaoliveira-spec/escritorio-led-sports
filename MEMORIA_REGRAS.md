@@ -70,7 +70,12 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 
 ## Correções recentes
 - 2026-12-16 (dono: "olha o logo que o cliente mandou e olha como você tá colocando na camiseta, tá errado"): a perspectiva do mockup (KITE JOGADOR/City) aperta o logo uns 11% na largura, então na camisa ele sai diferente do original. SEMPRE medir o logo NA PRÉVIA (proporção largura/altura do branco) e comparar com o original; se diferir, compensar dentro do objeto (largura igual, altura menor) até bater. Nunca mexer na perspectiva.
-- 2026-12-16 (dono, logo de patrocínio de Atibaia: "faltou os recortes das letras… parece que tá tudo errado, as escritas"): eu tinha vetorizado direto do JPG do cliente, sem passar pelo Gemini. PATROCÍNIO SEMPRE assim: Gemini recria em 4K, preto chapado no branco, sem ® → trace no Illustrator → comparar lado a lado com o original ANTES de pôr no mockup. Mostrar ao dono a comparação (original x camisa).
+- 2026-12-16 (dono, logo de patrocínio de Atibaia: "faltou os recortes das letras… tá tudo errado, as escritas"; no fim: "faz só o vetor, coloca um do lado do outro"):
+  - Causa real: o trace por script tapava os buracos das letras (O, A, P, D, Q). Usar o modo de traçado ABUTTING (`tracingMethod=TRACINGMETHODABUTTING`) e pintar todos os subpaths dos compostos.
+  - Gemini só quando o logo original for pequeno ou ruim. Ele desvia as letras.
+  - Logo original bom: traçar dele mesmo, ampliado 2,5x.
+  - Conferir sempre sobrepondo o vetor ao original; a diferença tem de ficar abaixo de 1%.
+  - Mostrar ao dono o original e o vetor lado a lado.
 - 2026-12-16 (dono, quando eu mandei a prévia pelo WhatsApp: "Não é pra mandar pra ninguém não"): a prévia NÃO vai pelo WhatsApp, nem ao dono, nem a ninguém, a não ser que ele peça na hora. Mostrar só aqui na conversa (SendUserFile). Isso vale mesmo que o brief da sessão mande usar o `manda-dono.js`.
 - 2026-12-16 (dono, cliente de Atibaia com patrocínio: "o patrocínio vai aonde tá [o nome do time]"; depois: "coloca também na frente, no lugar do [nome] na frente"): o patrocínio SUBSTITUI o nome do time no mesmo lugar e na mesma largura, nas costas E na frente, e o nome sai. Eu tinha posto o patrocínio embaixo do número, mantendo o nome. Isso é exceção à regra "costas com nome do time + número" e só vale quando ele disser. Na dúvida sobre onde vai o patrocínio, perguntar.
 - 2026-12-16 (dono, Amizade/Gonçales): "como é alteração, você pode salvar em cima… sempre que for alteração, salva em cima" — alteração substitui o arquivo no Nextcloud (substituiu "nunca substituir arquivo que já está lá"). Aprovou e mandou enviar à loja.
