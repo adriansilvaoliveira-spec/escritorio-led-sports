@@ -68,6 +68,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-16 (dono, MB Infinity patrocínio da manga): "o recorte tá muito feio… já te ensinei como melhora… tem que tirar esse fundo branco" — eu só tirei o branco da foto que a loja mandou. TODO logo que chega (mesmo grande) passa pelo Gemini: recriar igual em alta sobre fundo LISO de uma cor que não existe no logo (ex.: ciano #00FFFF num logo verde/preto/branco) e tirar esse fundo. Nunca recortar direto da foto com fundo branco/brilho.
 - 2026-12-16 (dono, Vilas FC): pôs contorno amarelo-ouro nas escritas/números/LED e eu acrescentei um contorno preto por fora para o amarelo aparecer sobre a camisa amarela → "não gostei, tira esse último contorno preto". Não inventar contorno duplo: só o contorno que ele pediu.
 - 2026-12-16 (dono, Vilas FC): número das costas e do calção e LED do calção muito pequenos → tamanho padrão grande (costas número ~270 mm, nome ~55 mm; calção número ~125, LED ~70). "VILAS F.C." com pontos; fonte do número Flamengo (Flamengo2024).
 - 2026-12-16 (dono, Vilas FC): "o nome do time, o número, faltou… isso é padrão, já marque como regra" — costas sempre com nome do time + número (substituiu 'nome e número só se a arte trouxer').
