@@ -1,4 +1,4 @@
-﻿# Regras de desenho da LED SPORTS (valem sempre, sem o dono repetir)
+# Regras de desenho da LED SPORTS (valem sempre, sem o dono repetir)
 
 Quando o dono corrigir algo que vale para outros pedidos, acrescente a regra AQUI.
 
@@ -155,7 +155,8 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
   amarelo-ouro vivo, claras em cima), em vez de pegar um pedaço do degradê geral: `-Partes` (polígono/caixas).
 - ESCUDO DO CLIENTE: o mais próximo possível do original (dono, 15/12/2026), MAS TUDO EM VETOR. O dourado do original
   ampliado por baixo do vetor (`-Textura`) foi REPROVADO: fica pixelado. Usar degradês em vetor com as cores dele
-  (geral + coroa e cada estrela com o seu, `-Partes`).
+  (geral + coroa e cada estrela com o seu, `-Partes`). Escrita, bola e borda também com as cores MEDIDAS dele.
+  Coroa (e o que fica em cima do escudo) vai PARA TRÁS do escudo: a borda do escudo passa por cima (`"atras":true`).
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
