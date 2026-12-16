@@ -157,6 +157,7 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
   ampliado por baixo do vetor (`-Textura`) foi REPROVADO: fica pixelado. Usar degradês em vetor com as cores dele
   (geral + coroa e cada estrela com o seu, `-Partes`). Escrita, bola e borda também com as cores MEDIDAS dele.
   Coroa (e o que fica em cima do escudo) vai PARA TRÁS do escudo: a borda do escudo passa por cima (`"atras":true`).
+  Contorno do escudo dourado: todas as linhas no dourado escuro da coroa (150,98,12), não da mesma cor do dourado (`-CorContorno`).
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
