@@ -16,6 +16,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Gola V: os 4 acabamentos pretos; rodar `conferir-vies.ps1` em cada mockup antes de mostrar.
 - Tudo desmembrado; texto vivo, fonte nunca em curva. Só cores da paleta Corel (`Desktop\CORES COREL.xml`).
 - Fonte de número/nome sem escolha do cliente: Liverpool, Flamengo ou Adidas; avisar qual usou.
+- COSTAS SEMPRE com NOME DO TIME + NÚMERO (dono, 16/12, Vilas: "isso é padrão"), mesmo que a referência não mostre: nome do time no lugar NOME DO TIME da base, número (ex.: 10) no lugar NUMERO. Nome de jogador só se a arte/ficha trouxer.
 - Uma conversa por cliente; ler `PEDIDO*.txt` e `STATUS.md` antes; atualizar o `STATUS.md` ao fechar.
 - Confirmar entrega no `C:\LED-atendente\servidor.log` antes de dizer que foi enviado; mensagem manual por `fetch` em node (UTF-8).
 - "Salva isso na memória" ou erro repetido: gravar aqui na hora e mostrar o que ficou escrito.
@@ -58,7 +59,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Pôr segredo, `.env` ou dado de cliente no git; mostrar o `.env`.
 - Mexer nos quadros do mockup (LOGO, DETALHE GOLA, MANGAS) nem na perspectiva.
 - Mudar lugar ou tamanho de número, escudo e logo da LED para caber a arte; a arte se ajusta.
-- Inventar nome, número ou escudo que o cliente não mandou.
+- Inventar escudo ou nome de jogador que o cliente não mandou (nome do time + número nas costas são padrão).
 - Dizer que calção é tactel (calção e camisa são dry fit; tactel só bermuda).
 - Curl com texto acentuado inline; `\n` literal em string PowerShell que vira arquivo Python.
 - Desligar o Remote Control.
@@ -67,6 +68,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-16 (dono, Vilas FC): "o nome do time, o número, faltou… isso é padrão, já marque como regra" — costas sempre com nome do time + número (substituiu 'nome e número só se a arte trouxer').
 - 2026-12-16 (dono, Amizade): "aumentaria os contornos das escritas em branco" — contorno das escritas e do LED tem de ser GROSSO, bem visível no mockup. No gerador Mirassol o traço é centrado: usar contorno ≈ 35% da altura da letra (AMIZADE 22 mm → 8; Futebol Clube 13 → 5,5; LED 30 mm → 6). Fino (≈12%) quase não aparece.
 - 2026-12-16 (dono, Real Aliança): camuflado da camisa quase sumia no mockup (5%/3%) → 14%/9%; calção todo preto, sem o efeito da camisa (substituiu 'mesmo efeito também no calção').
 - 2026-12-15 (dono, Real Aliança): meião NUNCA vai com escudo nem desenho, é regra: a LED não faz meião personalizado. Meião liso na cor do kit.

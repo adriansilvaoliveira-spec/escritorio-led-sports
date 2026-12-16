@@ -226,8 +226,10 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 - Escudo do cliente tem de ficar 100% igual ao original, em vetor e com qualidade. Conferir lado a
   lado antes de usar. Se a foto cortar uma ponta, completar o desenho.
 - Escudo escuro em camisa escura: contorno branco (peito e calções).
-- Nome e número só entram se a arte do cliente ou a ficha trouxerem. No calção o dono quer o número e
-  a logo da LED.
+- COSTAS SEMPRE COM NOME DO TIME E NÚMERO (dono, 16/12/2026, Vilas FC: "isso é padrão"): em todo
+  mockup/arte, as costas levam o nome do time (em cima, no lugar NOME DO TIME da base) e um número
+  (exemplo 10, no lugar NUMERO da base), mesmo que a referência do cliente não mostre. Nome de jogador
+  só se a arte ou a ficha trouxer. No calção o dono quer o número e a logo da LED.
 - FILTRAR O PEDIDO antes de desenhar (dono, 08/12/2026, Ferroviário: não quer repetir o que vai e o
   que não vai): conferir a conversa do cliente (`C:\LED-atendente\atendente\dados\conversas.json`) e
   pôr só o que ele pediu. A ficha de desenho pode estar errada; vale o que o cliente disse e mandou.

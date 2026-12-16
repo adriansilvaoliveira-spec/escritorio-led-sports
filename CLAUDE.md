@@ -38,8 +38,8 @@ reinicie os dois.
 - **Tudo desmembrado:** cada elemento da arte solto (fundo, escritas, retrato, mascote), nunca
   agrupado nem achatado.
 - **Fonte de número/nome sem escolha do cliente:** Liverpool, Flamengo ou alguma da Adidas
-  (Liverpool primeiro); avisar o dono qual usou. Nome e número só entram se a arte do cliente ou a
-  ficha trouxer; no calção o dono quer o número (e o logo da LED) mesmo assim.
+  (Liverpool primeiro); avisar o dono qual usou. **Costas sempre com nome do time + número** (padrão,
+  dono 16/12/2026); nome de jogador só se a arte ou a ficha trouxer; no calção, número + logo da LED.
 - O círculo "LED" dos modelos do catálogo é reserva do escudo do cliente: troque pelo escudo.
 - Nada vai ao cliente sem o dono mandar.
 - **Horário de arte (dono, 08/12/2026):** arte só vai ao cliente de segunda a sexta, das 8h às 17h. Aprovada
