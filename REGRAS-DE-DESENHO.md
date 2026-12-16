@@ -145,6 +145,8 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Preto e branco do Gemini NÃO passa pelo Vectorizer (dono, 15/12/2026): vetorizar o P&B direto no Illustrator
   (traçado preto e branco, sem cor, sai limpo), pintar cada área no Illustrator e usar o DOURADO padrão (o mesmo das
   letras) num objeto só. Escudo Professor Monstrinho assim: 4.299 pontos, anéis iguais nos 4 lados.
+- Logo que NÃO dá para vetorizar (dono, 15/12/2026, Lima Construção e Reformas: 3D, metal, foto): não vetorizar.
+  Só aumentar a qualidade (Gemini ou Firefly) e tirar o fundo (PNG transparente). O resto continua sempre em vetor.
 - Coroa ou detalhe todo em dourado (dono, 15/12/2026, Real Aliança): o DOURADO não muda. Quando a peça some (tom claro
   demais, detalhes perdidos), pôr um tom MAIS ESCURO POR CIMA dela (sombra escura transparente + linhas internas em
   dourado escuro), sem mexer nem inverter o degradê. Ferramenta: `pintar-pb.ps1 -Escurecer x0,y0,x1,y1`.
