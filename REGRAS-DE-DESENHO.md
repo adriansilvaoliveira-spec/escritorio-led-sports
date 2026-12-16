@@ -95,7 +95,8 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 
 ## Lugar e tamanho do escudo e do logo da LED (dono, 10/12/2026): copiar da base, NUNCA no olho
 - Antes de montar, abrir o objeto inteligente da FRENTE da própria base do modelo e copiar centro e tamanho
-  do logo da LED e do escudo que já estão lá. Nas costas, não mover a camada do LED da base.
+  do logo da LED e do escudo que já estão lá. Nas costas, o logo da LED tem o MESMO TAMANHO do da frente (dono,
+  16/12/2026): se a base trouxer maior (Malta Atibaia: 167 px contra 120 px), reduzir pelo centro, sem mudar de lugar.
 - LED ou escudo sumindo no fundo: contorno grosso na COR DO FUNDO da camisa (tom escuro da arte atrás do logo; preto só se o fundo for preto), sem mudar o lugar.
 - Contorno do LED: GROSSO e na cor do fundo da camisa (dono, 11/12/2026; antes era sempre preto). Na peça Illustrator em tamanho de tela (595 mm = 830,88 pt), traço de 10,5 pt
   atrás do logo branco (na Adega MS, 10/12/2026, o fundo era preto); nas costas, mesma espessura aparente.

@@ -11,6 +11,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Antes de qualquer desenho: skill `mockup-led` + ler `REGRAS-DE-DESENHO.md`.
 - Molde de costura é padrão: arte entra por cima do molde base, em PowerClip, em cópia na pasta do cliente.
 - Número, escudo e logo da LED no lugar fixo da base (copiar da base, nunca no olho). Escudo do peito 85 mm, mangas 80 mm.
+- LOGO LED DAS COSTAS = MESMO TAMANHO DO DA FRENTE (padrão, ~50 mm na camisa). A camada das costas de algumas bases vem maior (Malta Atibaia: 167 px contra 120 px da frente): reduzir pelo centro e conferir antes de mostrar (dono, 16/12/2026).
 - Contorno do logo da LED: grosso e na COR DO FUNDO da camisa (preto só se o fundo for preto). Contorno padrão: cópia de baixo grossa, cópia de cima sem contorno.
 - Mockups novos (Madrid, Isin, Liverpool, Apollo Nova): molde no Corel primeiro e as DUAS versões de calção. Mockups antigos (Polo, Dupla): direto no Photoshop.
 - Gola V: os 4 acabamentos pretos; rodar `conferir-vies.ps1` em cada mockup antes de mostrar.
