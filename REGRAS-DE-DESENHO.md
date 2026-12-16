@@ -151,6 +151,8 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Escudo do CLIENTE com dourado (dono, 15/12/2026, Real Aliança): pode ganhar um degradê NOVO, parecido com o do próprio
   logo dele (medir as cores do dourado dele; ex.: claro em cima escurecendo para baixo), um objeto só. O DOURADO padrão
   continua para letras, número, faixas e logo LED. Ferramenta: `pintar-pb.ps1 -Degrade "pos,R,G,B;..."`.
+  Peça com brilho próprio no logo dele (coroa, cada estrela) ganha o SEU degradê, medido no original (coroa e estrelas
+  amarelo-ouro vivo, claras em cima), em vez de pegar um pedaço do degradê geral: `-Partes` (polígono/caixas).
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
