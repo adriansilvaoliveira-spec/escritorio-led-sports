@@ -146,6 +146,7 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
   (traçado preto e branco, sem cor, sai limpo), pintar cada área no Illustrator e usar o DOURADO padrão (o mesmo das
   letras) num objeto só. Escudo Professor Monstrinho assim: 4.299 pontos, anéis iguais nos 4 lados.
 - Mirassol, prova nos QUADRADOS primeiro (dono, 15/12/2026, MB Infinity): mostrar as peças planas ao dono e parar;
+- Efeito/estampa da referência do cliente (dono, 15/12/2026, MB Infinity: "faz igual a imagem... só faz o vetor em cima dela"): não redesenhar a olho. Ampliar a referência no Gemini, pedir a estampa PLANA (sem camisa, dobra ou sombra), vetorizar por cima no Illustrator (traço preto e branco, método ABUTTING para manter os vãos) numa peça só, e pôr degradê de verdade, como nos patrocínios (começa transparente e desce até a cor forte). Nada de faixas chapadas nem bolinhas que a referência não pede.
   mockup só depois do ok dele.
 - Escudo com fundo quadrado ou dividido em duas cores (dono, 15/12/2026, MB Infinity): sem o quadrado, numa cor só
   (ex.: todo branco), resumido.
