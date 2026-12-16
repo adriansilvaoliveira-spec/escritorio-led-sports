@@ -232,6 +232,10 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
   só se a arte ou a ficha trouxer. No calção o dono quer o número e a logo da LED.
   Tamanho padrão (dono, 16/12/2026, Vilas: "tá muito pequeno"): costas com LED em cima, nome do time
   ~55 mm na fonte do número e número ~270 mm; calção com número ~125 mm e LED ~70 mm em cima.
+- ESPESSURA PADRÃO DO CONTORNO (dono, 16/12/2026, Vilas FC aprovado: "quando eu pedir contorno, já
+  saber que é essa espessura"): traço centrado de 18 mm no número grande das costas (270 mm), 12 mm no
+  nome do time (48 mm), 10 mm no número do calção (105 mm), 5 mm no logo da LED. Um contorno só, na cor
+  que ele pedir (Vilas: branco sobre camisa amarela); nunca acrescentar um segundo contorno por fora.
 - FILTRAR O PEDIDO antes de desenhar (dono, 08/12/2026, Ferroviário: não quer repetir o que vai e o
   que não vai): conferir a conversa do cliente (`C:\LED-atendente\atendente\dados\conversas.json`) e
   pôr só o que ele pediu. A ficha de desenho pode estar errada; vale o que o cliente disse e mandou.
