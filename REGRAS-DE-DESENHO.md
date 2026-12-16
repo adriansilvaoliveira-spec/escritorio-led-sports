@@ -153,6 +153,10 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
   continua para letras, número, faixas e logo LED. Ferramenta: `pintar-pb.ps1 -Degrade "pos,R,G,B;..."`.
   Peça com brilho próprio no logo dele (coroa, cada estrela) ganha o SEU degradê, medido no original (coroa e estrelas
   amarelo-ouro vivo, claras em cima), em vez de pegar um pedaço do degradê geral: `-Partes` (polígono/caixas).
+- ESCUDO DO CLIENTE: O MAIS PRÓXIMO POSSÍVEL DO ORIGINAL (dono, 15/12/2026: "escudo a gente não pode mexer muito",
+  "deixa o degradê igual dele"). Degradê reto não copia o brilho dele: usar o PRÓPRIO dourado do original ampliado
+  (`imagem\textura-dourada.ps1`) por baixo das formas douradas em vetor, em máscara de recorte (`pintar-pb.ps1 -Textura`).
+  Coroa, estrelas, escrita e bola ficam com o brilho e a sombra dele; o contorno continua em vetor limpo.
 - Logo com degradê (dono, 15/12/2026, MI Baterias amarelo→vermelho): o trace quebra o degradê em faixas. Refazer com um
   degradê de verdade no vetor (um objeto só). Trace com muito ponto, "poluído" (GM Construções), e escudo tremido
   (Real Aliança) foram reprovados: redesenhar limpo e fiel ao original.
