@@ -49,7 +49,8 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Dourado é SEMPRE o degradê dourado (DOURADO.pdf), em tudo: logo, faixas, GOLA e PUNHO. Nunca dourado liso (dono, 15/12, Professor Monstrinho). Liverpool: gola/punho têm acabamento (viés) próprio; pintar na cor que o dono pedir (Professor Monstrinho: vinho 108,0,31 da paleta).
 - DEGRADÊ É SEMPRE UM OBJETO SÓ (padrão do dono, 15/12, vale toda vez que pedirem degradê): logo da LED, nome, frase, número, faixas — UM degradê sobre a peça inteira, nunca letra por letra. Texto: retângulo do degradê recortado pelo texto vivo (máscara, `ouroTexto`); logo: unir num caminho composto e pintar uma vez. Calção: SEMPRE o logo da LED em cima do número. Escudo do calção não pode ficar pequeno (Gola Dupla: ~100 mm de altura).
 - Dourado claro demais / detalhe sumindo (dono, 15/12, coroa do Real Aliança): não mexer nem inverter o DOURADO; pôr um tom mais escuro POR CIMA da peça (sombra + linhas em dourado escuro). Escudo do cliente = o mais próximo possível do original, sempre em VETOR: degradês com as cores dele (coroa e estrelas com o seu). NUNCA a imagem dele ampliada por baixo do vetor: fica pixelado (reprovado 15/12).
-- Efeito de fundo (dono, 15/12): o MESMO efeito em todas as peças (frente, costas, calção). Nunca um efeito na frente e outro nas costas. Procurar no Aimari; se não tiver, usar o mesmo efeito gerado em todas.
+- Efeito de fundo (dono, 15/12): o MESMO efeito em todas as peças da camisa (frente, costas, mangas). Nunca um efeito na frente e outro nas costas. Procurar no Aimari; se não tiver, usar o mesmo efeito gerado em todas. Calção só leva o efeito se o dono quiser (Real Aliança, 16/12: calção todo preto, sem o efeito da camisa).
+- Efeito transparente (camuflado etc.) tem de APARECER no mockup (dono, 16/12, Real Aliança: 5%/3% sumiram; 14%/9% ficou visível). Conferir na prévia do mockup, não só no quadro.
 
 ## NUNCA fazer
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
@@ -66,6 +67,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-16 (dono, Real Aliança): camuflado da camisa quase sumia no mockup (5%/3%) → 14%/9%; calção todo preto, sem o efeito da camisa (substituiu 'mesmo efeito também no calção').
 - 2026-12-15 (dono, Real Aliança): meião NUNCA vai com escudo nem desenho, é regra: a LED não faz meião personalizado. Meião liso na cor do kit.
 - 2026-12-15 (dono): P&B do Gemini não precisa do Vectorizer: vetorizar o P&B no Illustrator e pintar lá, com o DOURADO padrão das letras.
 - 2026-12-15 (dono, escudo Professor Monstrinho): o do Vectorizer melhorou mas ainda está quebrado no degradê → preto e branco + degradês nossos. E o recorte saiu torto: anel dourado de cima mais fino que o de baixo e o vinho de cima sumiu. Escudo redondo = tamanho real, quadrado, círculo centralizado e anéis com a mesma espessura em volta toda.
