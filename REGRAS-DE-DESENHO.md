@@ -406,3 +406,5 @@ O dono gosta de contorno em tudo que é destaque ("deixa as coisas mais nítidas
 - Costas da Gola Dupla = Gola V = Careca (dono, 11/12/2026, aprovado só nestas guias): número 177x220 mm, topo 240 mm abaixo da borda
   de cima, centralizado; nome 260x35 mm, topo 160 mm, em cima do número. Guias rosa no arquivo dos quadros.
 
+
+- **PATROCÍNIO NA MANGA VAI NA LATERAL (dono, 16/12/2026):** metade na frente e metade nas costas, em cima da costura lateral da manga (Raglan: x 250 do quadro da manga). Nas duas mangas.
