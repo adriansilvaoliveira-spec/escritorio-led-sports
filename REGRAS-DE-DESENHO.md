@@ -230,6 +230,8 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
   mockup/arte, as costas levam o nome do time (em cima, no lugar NOME DO TIME da base) e um número
   (exemplo 10, no lugar NUMERO da base), mesmo que a referência do cliente não mostre. Nome de jogador
   só se a arte ou a ficha trouxer. No calção o dono quer o número e a logo da LED.
+  Tamanho padrão (dono, 16/12/2026, Vilas: "tá muito pequeno"): costas com LED em cima, nome do time
+  ~55 mm na fonte do número e número ~270 mm; calção com número ~125 mm e LED ~70 mm em cima.
 - FILTRAR O PEDIDO antes de desenhar (dono, 08/12/2026, Ferroviário: não quer repetir o que vai e o
   que não vai): conferir a conversa do cliente (`C:\LED-atendente\atendente\dados\conversas.json`) e
   pôr só o que ele pediu. A ficha de desenho pode estar errada; vale o que o cliente disse e mandou.
