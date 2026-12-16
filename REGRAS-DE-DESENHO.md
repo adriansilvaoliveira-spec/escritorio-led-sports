@@ -260,6 +260,8 @@ ferramentas (Photoshop, Firefly, Illustrator, Corel).
 - Única outra exceção: quando o dono pedir uma cor fora da paleta.
 
 ## Mockup
+- MEIÃO NÃO É PERSONALIZADO (dono, 15/12/2026, Real Aliança: "é regra"): nunca escudo, desenho, logo, número
+  nem camuflado no meião. Fica liso, na cor do kit.
 - Base em DESENHO\BASE MOCKUPS\2027. Nunca alterar a base: copiar para a pasta do cliente.
 - NUNCA mexer nos quadros LOGO, DETALHE GOLA, M. DIREITA e M. ESQUERDA: são padrão e mostram ao
   cliente o que vai na manga e na gola. Não esconder camadas nem colar recortes neles.

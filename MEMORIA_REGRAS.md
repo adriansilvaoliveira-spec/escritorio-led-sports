@@ -63,8 +63,10 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Desligar o Remote Control.
 - Citar o assunto sigiloso das segundas (só se o próprio dono abrir).
 - Abrir sessão nova sem o dono pedir quando ele já disse para continuar aqui.
+- Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-15 (dono, Real Aliança): meião NUNCA vai com escudo nem desenho, é regra: a LED não faz meião personalizado. Meião liso na cor do kit.
 - 2026-12-15 (dono): P&B do Gemini não precisa do Vectorizer: vetorizar o P&B no Illustrator e pintar lá, com o DOURADO padrão das letras.
 - 2026-12-15 (dono, escudo Professor Monstrinho): o do Vectorizer melhorou mas ainda está quebrado no degradê → preto e branco + degradês nossos. E o recorte saiu torto: anel dourado de cima mais fino que o de baixo e o vinho de cima sumiu. Escudo redondo = tamanho real, quadrado, círculo centralizado e anéis com a mesma espessura em volta toda.
 - 2026-12-15 (dono, dica dele): logo com degradê/cores = Gemini em alta qualidade só PRETO E BRANCO → vetorizar → cores e degradês postos no Illustrator. Não vetorizar a imagem colorida (o desenho quebra nas cores).
