@@ -130,22 +130,22 @@ frente e das costas** antes de mostrar (na prévia pequena não dá para ver).
 - Dentro do `.ai` cada elemento fica solto, em camada própria (FOTO, ESCRITA, FRASE, patrocínio, LOGO LED),
   com os vetores em vetor. Nunca a peça achatada numa imagem só.
 - Logo ou patrocínio vetorizado automático com borda tremida: redesenhar em curvas limpas antes de entregar.
-- VETORIZAR LOGO/ESCUDO (método do dono, 15/12/2026): usar o **Vectorizer.AI** (pt.vectorizer.ai, conta da loja já logada
-  no Chrome), não o trace do Illustrator. Subir a imagem (de preferência ampliada no Gemini), conferir a prévia e baixar em
-  EPS, opção "Edição fácil" (formas empilhadas por cor). Escudo do Professor Monstrinho: o trace tinha 41.714 pontos
-  ("craquelado"); o Vectorizer deu 4.553, com bordas lisas. Guardar o EPS em `GERADO` com "(vectorizer)" no nome.
-- MÉTODO DO DONO PARA LOGO COLORIDO/COM DEGRADÊ (15/12/2026): 1) pedir ao Gemini o logo do cliente em ALTA QUALIDADE,
-  porém só em PRETO E BRANCO (mesmo desenho, preto chapado no fundo branco, sem degradê); 2) vetorizar esse preto e branco
-  (Vectorizer.AI); 3) no Illustrator, pôr as cores e os degradês de verdade em cada parte. Assim o desenho não sai quebrado
-  nas cores. Vetorizar direto a imagem colorida só quando ela for chapada e já limpa.
+- VETORIZAR LOGO/ESCUDO/PATROCÍNIO = MÉTODO DO DONO (17/12/2026: "essa forma que a gente bolou ficou bem melhor; descarta
+  o Vectorizer, a gente não vai usar"). NUNCA usar o Vectorizer.AI. Passo a passo, sempre:
+  1) Gemini (Chrome): AUMENTAR A QUALIDADE do logo e pedir em PRETO E BRANCO (mesmo desenho e enquadramento, preto chapado
+     no fundo branco, sem cinza nem degradê).
+  2) Conferir o P&B com o original, letra por letra (buracos das letras abertos: O, A, P, D, Q; nada inventado). Se o
+     Gemini mudar o desenho, usar o original nessa parte.
+  3) Vetorizar esse P&B no ILLUSTRATOR (traçado preto e branco, sem ignorar o branco; por script, modo ABUTTING, senão
+     os buracos das letras somem): sai limpo, com poucos pontos.
+  4) Só então pôr as cores no Illustrator, área por área (paleta Corel), e os degradês de verdade (DOURADO = um objeto só).
+  5) Comparar o vetor colorido com o original lado a lado antes de pôr na camisa.
 - ESCUDO REDONDO, TAMANHO E ENQUADRAMENTO (dono, 15/12/2026, Professor Monstrinho): o escudo tem de ficar no tamanho real
   e quadrado (ex.: 1500x1500 px), com o círculo enquadrado certinho, centralizado. Os anéis de contorno (dourado, vinho)
   têm de ter a MESMA espessura em cima, embaixo e dos lados; nunca recortar torto a ponto de o anel de cima sair mais
   fino ou sumir. Se a imagem do cliente vier cortada, refazer o anel inteiro, proporcional. Conferir medindo as bordas.
-  Mesmo pelo Vectorizer.AI, escudo colorido com degradê ainda sai quebrado: usar o método do preto e branco abaixo.
-- Preto e branco do Gemini NÃO passa pelo Vectorizer (dono, 15/12/2026): vetorizar o P&B direto no Illustrator
-  (traçado preto e branco, sem cor, sai limpo), pintar cada área no Illustrator e usar o DOURADO padrão (o mesmo das
-  letras) num objeto só. Escudo Professor Monstrinho assim: 4.299 pontos, anéis iguais nos 4 lados.
+  Escudo do Professor Monstrinho feito pelo método do dono (Gemini P&B → Illustrator → cores): 4.299 pontos, anéis
+  iguais nos 4 lados.
 - Mirassol, prova nos QUADRADOS primeiro (dono, 15/12/2026, MB Infinity): mostrar as peças planas ao dono e parar;
 - Efeito/estampa da referência do cliente (dono, 15/12/2026, MB Infinity: "faz igual a imagem... só faz o vetor em cima dela"): não redesenhar a olho. Ampliar a referência no Gemini, pedir a estampa PLANA (sem camisa, dobra ou sombra), vetorizar por cima no Illustrator (traço preto e branco, método ABUTTING para manter os vãos) numa peça só, e pôr degradê de verdade, como nos patrocínios (começa transparente e desce até a cor forte). Nada de faixas chapadas nem bolinhas que a referência não pede.
 - Patrocínio com preto sobre fundo marinho (dono, 15/12/2026, MB Infinity, WB Pinturas): NÃO trocar as cores do logo (preto virando branco e tarja virando marinho ficou feio, o dono mandou voltar). Manter o original e pôr um CONTORNO BRANCO em volta (imagem\esfumado.ps1 -Cor 255,255,255 -Forca 0 -Raio 1 -Cheio 22).
