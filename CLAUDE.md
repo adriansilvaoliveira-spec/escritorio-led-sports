@@ -10,10 +10,10 @@ para a LED SPORTS ATIBAIA. Repositório no GitHub: `escritorio-led-sports` (púb
 
 ## Regras de desenho (molde de costura e mockup) — valem sempre, sem o dono repetir
 
-**Obrigatório: antes de abrir qualquer programa, use a skill `mockup-led` e releia as regras do modelo.** **Antes de qualquer desenho, leia [REGRAS-DE-DESENHO.md](REGRAS-DE-DESENHO.md)**, a lista completa.
-Correção do dono que valha para outros pedidos vai para lá. Os funcionários Desenho (4404) e Mockup
-(4405) recebem esse arquivo junto com o papel (`agente-fichas/server.js`); mudou o arquivo,
-reinicie os dois.
+**Obrigatório: antes de abrir qualquer programa, use a skill `mockup-led` e releia as regras do modelo.** **Antes de qualquer desenho, leia [REGRAS-DE-DESENHO.md](REGRAS-DE-DESENHO.md)** (índice), `regras/0-GERAL.md`,
+o arquivo da etapa e `regras/CONFERENCIA.md`. Correção do dono que valha para outros pedidos vai para o
+arquivo da etapa. Os funcionários Desenho (4404) e Mockup (4405) recebem o índice e a pasta `regras`
+junto com o papel (`agente-fichas/server.js`); mudou algum, reinicie os dois.
 
 - **Molde de costura é padrão e não muda.** A arte do catálogo (ex.: MOD 46) ou do cliente entra
   por cima do molde base da loja (`DESENHO\MOLDE DE COSTURA\KITS\KIT MADRID.cdr` etc.), em PowerClip

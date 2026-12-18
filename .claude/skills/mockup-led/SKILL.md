@@ -5,7 +5,9 @@ description: Passo a passo obrigatório da LED SPORTS para montar mockup ou arte
 
 # Antes de abrir qualquer programa
 
-Leia `REGRAS-DE-DESENHO.md` e decida, sem perguntar ao dono:
+Leia `REGRAS-DE-DESENHO.md` (índice), o `regras\0-GERAL.md`, o arquivo da etapa em `regras\` e a
+`regras\CONFERENCIA.md`, e decida, sem perguntar ao dono. Ordem (dono, 18/12): desmembrar, quadrados
+aprovados, molde (modelos novos), mockup:
 
 1. **Programa pelo modelo.** Madrid, Isin, Liverpool, Apollo Nova (gola Red Bull): molde no Corel primeiro.
    Todos os outros (Gola V, Polo, Gola Dupla, Malta...): direto no Photoshop, sem molde.
@@ -15,7 +17,7 @@ Leia `REGRAS-DE-DESENHO.md` e decida, sem perguntar ao dono:
 4. **O que nunca mexer:** quadros de detalhe e perspectiva. Nunca inventar linha ou detalhe.
 5. **Fixos:** logo da LED na frente e nas costas, no lugar padrão. Escudo pequeno no peito. O lugar e o
    tamanho vêm da própria base: veja a tabela "Lugar e tamanho do escudo e do logo da LED" em
-   `REGRAS-DE-DESENHO.md` (modelo fora dela: medir na base e acrescentar). Compare a prévia com a base
+   `regras\2-QUADRADOS.md` (modelo fora dela: medir na base e acrescentar). Compare a prévia com a base
    lado a lado.
    Foto de catálogo de outro modelo (ex.: regata NBA) serve só pela arte: faixa lateral, filete e punho
    são do modelo e não vão para outra camisa.

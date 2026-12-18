@@ -79,7 +79,13 @@ const PAPEL_MOCKUP = [
 ].join('\n');
 // regras que o dono já ditou: Desenho e Mockup recebem o arquivo inteiro junto com o papel
 let REGRAS_DESENHO = '';
-try { REGRAS_DESENHO = fs.readFileSync(path.join(__dirname, '..', 'REGRAS-DE-DESENHO.md'), 'utf8'); } catch (e) { console.warn('REGRAS-DE-DESENHO.md não encontrado'); }
+try {
+  // índice + um arquivo por etapa (pasta regras)
+  const pasta = path.join(__dirname, '..', 'regras');
+  REGRAS_DESENHO = [path.join(__dirname, '..', 'REGRAS-DE-DESENHO.md'),
+    ...fs.readdirSync(pasta).filter((a) => a.endsWith('.md')).sort().map((a) => path.join(pasta, a))]
+    .map((a) => fs.readFileSync(a, 'utf8')).join('\n\n');
+} catch (e) { console.warn('regras de desenho não encontradas: ' + e.message); }
 const PAPEL = (EH_MOCKUP ? PAPEL_MOCKUP : EH_DESENHO ? PAPEL_DESENHO : PAPEL_FICHAS) +
   (DE_ARTE && REGRAS_DESENHO ? '\n\n' + REGRAS_DESENHO : '');
 
