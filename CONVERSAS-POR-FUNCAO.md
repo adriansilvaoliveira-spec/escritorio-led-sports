@@ -1,14 +1,16 @@
-# Conversas por função (dono, 18/12/2026)
+# Conversas (dono, 18/12/2026)
 
-Cada conversa faz UMA coisa e lê só as regras dela. Ao abrir, dizer a função e o cliente.
+Cada conversa faz UMA coisa. Antes de agir, lê `MEMORIA_REGRAS.md` e o `STATUS.md` do cliente.
 
-| Conversa | Faz | Lê antes | Não faz |
-|---|---|---|---|
-| ATENDIMENTO | WhatsApp, fichas, fila, avisos, Nextcloud, enviar ao cliente (com ordem do dono) | `MEMORIA_REGRAS.md`, `CLAUDE.md` | desenho, molde, mockup |
-| MOLDE | Molde de costura no Corel (Madrid, Isin, Liverpool, Apollo Nova): arte em PowerClip, o dono vê no Corel | `REGRAS-DE-DESENHO.md`, `STATUS.md` do cliente | mockup, WhatsApp |
-| MOCKUP | Mockup no Photoshop a partir do molde aprovado (base `BASE MOCKUPS\2027`) | `REGRAS-DE-DESENHO.md`, skill `mockup-led`, `STATUS.md` | molde novo, WhatsApp |
+| Conversa | Faz | Não faz |
+|---|---|---|
+| ESCRITÓRIO (atendimento) | WhatsApp, fichas, fila, avisos, Nextcloud, envio ao cliente (só com ordem do dono) | desenho de cliente |
+| Desenho Atibaia | desmembrar, quadrados, molde no Corel (Madrid, Isin, Liverpool, Apollo Nova), mockup | WhatsApp, clientes de outra loja |
+| Desenho Mirassol | desmembrar, quadrados, mockup dos clientes de Mirassol | clientes de outra loja |
+| Jaraguá | a definir quando o dono escolher o número | nada até lá |
 
-- Modelos antigos (Polo, Dupla, V, Malta...): MOLDE não participa; MOCKUP monta direto no Photoshop.
-- Mirassol tem conversa própria (programa de Mirassol). Nunca misturar com Atibaia.
-- Entre conversas, o que vale é o `STATUS.md` do cliente em `ARTES\CLIENTES\<CLIENTE>\`: quem termina atualiza.
-- Correção do dono vai para `MEMORIA_REGRAS.md` na hora, na conversa onde ela aconteceu.
+- Ordem do desenho: desmembrar, quadrados acertados e aprovados, molde (quando o modelo pede), mockup.
+- Nunca misturar arquivo, molde ou base de uma loja com outra.
+- Uma conversa não vê o que foi falado na outra: passa pelo `STATUS.md` do cliente e pelas regras gravadas.
+- Correção do dono vai para `MEMORIA_REGRAS.md` na hora, na conversa onde aconteceu.
+- Nenhuma conversa antiga é excluída nem arquivada sem o dono mandar.
