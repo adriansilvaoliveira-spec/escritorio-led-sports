@@ -5,6 +5,7 @@ Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair 
 Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## SEMPRE fazer
+- ESCUDO/SÍMBOLO, TODAS AS LOJAS (Atibaia, Mirassol e Jaraguá; dono, 18/12): estrela e contornos redesenhados em CURVAS LIMPAS, poucos pontos, mesma espessura em toda a volta, simétricos, sem serrilhado nem falha; nunca traçado automático neles. Ampliar e conferir antes de mostrar.
 - SÍMBOLO/ESCUDO DO CLIENTE = 100% IGUAL ao original (dono, 18/12, FAMA): mesma letra, mesmas cores, mesmas formas. Ao vetorizar, NUNCA trocar a letra por fonte parecida: usar a fonte idêntica ou traçar a letra do próprio original. Só muda o que ele pedir.
 - DEPOIS DE DESMEMBRAR E DEIXAR NO RETÂNGULO, PERGUNTAR AO DONO "ESTÁ CERTO?" E ESPERAR O OK, ANTES DE FAZER NO MOLDE DE COSTURA (dono, 18/12).
 - Responder curto, em português simples (dono usa o celular, fala por voz).

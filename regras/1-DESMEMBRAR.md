@@ -5,6 +5,11 @@ Mesma letra, mesmas cores, mesmas formas do original. Nada de fonte "parecida": 
 traçada do próprio original (no símbolo, isso vale mais que "texto vivo"). Só muda o que o dono pedir.
 Antes de mostrar, sobrepor o vetor ao original e conferir letra por letra e cor por cor.
 
+## REGRA: estrela e contornos limpos, em TODAS as lojas (dono, 18/12/2026: "até pra loja do Jaraguá")
+Estrela e contornos do escudo são redesenhados em curvas limpas, com poucos pontos, mesma espessura em toda
+a volta e simétricos (desenhar um lado e espelhar), sem serrilhado nem falha. Nunca traçado automático neles.
+Ampliar a estrela e as bordas e conferir antes de mostrar.
+
 ## Antes de montar qualquer arte (conferir item por item, sem o dono cobrar)
 - Imagem ou elemento em BAIXA QUALIDADE (foto, taça, mascote, selo recortado de referência): passar
   OBRIGATORIAMENTE pelo Firefly na web (modelo Gemini 3.1 / Nano Banana 2, resolução 4K, com a
