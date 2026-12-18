@@ -1,8 +1,9 @@
 # Etapa 2: quadrados (arte, posições, número, contorno, cores)
 
 ## REGRA: listras do calção (dono, 18/12/2026, FAMA: "eu sempre faço a diferença de 1 centímetro")
-Listras laterais no estilo Adidas: TRÊS, uma do lado da outra, com 1 cm de separação entre elas
-(listra, 1 cm, listra, 1 cm, listra).
+Listras laterais no estilo Adidas: TRÊS, uma do lado da outra, com o ESPAÇO ENTRE ELAS IGUAL À LARGURA
+da listra ("a distância tem que ser a mesma"). Padrão: listra 1 cm, espaço 1 cm, listra 1 cm, espaço 1 cm,
+listra 1 cm.
 
 ## REGRA: pedir o ok antes do molde (dono, 18/12/2026)
 Depois de desmembrar e deixar a arte no retângulo, PERGUNTAR ao dono "está certo?" e esperar o ok.
