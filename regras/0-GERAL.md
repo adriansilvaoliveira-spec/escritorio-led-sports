@@ -1,5 +1,17 @@
 # Geral (vale em todas as etapas)
 
+## TAMANHOS PADRÃO, três lojas: Atibaia, Mirassol e Jaraguá (dono, 18/12/2026, FAMA)
+| Item | Tamanho |
+|---|---|
+| Escudo do peito | 85 mm de altura |
+| Logo da LED, frente e costas (mesmo tamanho) | cerca de 55 x 26 mm, o do molde base |
+| Número das costas | 270 mm de altura (molde fechado Madrid: 240 mm) |
+| Nome do time nas costas | 55 a 80 mm (FAMA aprovado: 80 mm) |
+| Patrocínio/desenho na manga | até 80 mm de altura e uns 100 mm de largura |
+| Calção no molde Liverpool | escudo 85 mm, número 80 mm, logo LED do molde base |
+Posição: lugar fixo do molde. Manga: centro da caixa 15 mm abaixo. Exceção: Raglan, patrocínio na lateral (~135 mm).
+Fonte de número e nome sem escolha do cliente: Liverpool, Flamengo ou Adidas (Liverpool primeiro).
+
 ## Ordem do trabalho
 - Fila por ordem de chegada (dono, 07/12/2026): quem pediu primeiro é atendido primeiro, até atender todos.
   Pedido de hoje não passa na frente de quem espera há dias.
