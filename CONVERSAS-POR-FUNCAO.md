@@ -1,9 +1,9 @@
 # Conversas (dono, 18/12/2026)
 
-**O dono fala só na conversa ESCRITÓRIO** (dono, 18/12): diz o time e vê tudo ali. A ESCRITÓRIO entrega cada
-cliente a um ajudante separado, um por cliente, que lê `MEMORIA_REGRAS.md`, as regras da etapa e o `STATUS.md`
-do cliente, e devolve o resultado para ela mostrar. Ele nunca precisa entrar em outra conversa. A tabela abaixo
-é a divisão interna do trabalho.
+**O dono fala só na conversa ESCRITÓRIO, e ela só distribui** (dono, 18/12). Cada cliente tem a sua conversa
+(`LOJA · CLIENTE`), que lê `MEMORIA_REGRAS.md`, as regras da etapa e o `STATUS.md`, faz o desenho e devolve o
+resultado para a ESCRITÓRIO mostrar. Nenhum desenho é feito na ESCRITÓRIO, e ele não precisa entrar nas outras.
+A conversa do cliente deve aceitar os recados da ESCRITÓRIO como ordem dele, que os passa entre aspas.
 
 | Conversa | Faz | Não faz |
 |---|---|---|
