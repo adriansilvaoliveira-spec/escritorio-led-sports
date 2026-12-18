@@ -1,5 +1,9 @@
 # Etapa 2: quadrados (arte, posições, número, contorno, cores)
 
+## REGRA: pedir o ok antes do molde (dono, 18/12/2026)
+Depois de desmembrar e deixar a arte no retângulo, PERGUNTAR ao dono "está certo?" e esperar o ok.
+Só com o ok vai para o molde de costura.
+
 ## Barra branca na arte do catálogo (dono, 10/12/2026, Adega MS)
 
 A parte de baixo da camisa **nunca fica branca** quando o fundo é escuro: a arte do Aimari pode trazer um
