@@ -1,8 +1,9 @@
 # Conversas (dono, 18/12/2026)
 
-**Uma conversa por cliente.** Nome: `LOJA · CLIENTE` (ex.: `ATIBAIA · FAMA`). O dono pede "abre o FAMA" na
-conversa ESCRITÓRIO. Antes de agir, a conversa lê `MEMORIA_REGRAS.md`, as regras da etapa e o `STATUS.md`
-do cliente.
+**O dono fala só na conversa ESCRITÓRIO** (dono, 18/12): diz o time e vê tudo ali. A ESCRITÓRIO entrega cada
+cliente a um ajudante separado, um por cliente, que lê `MEMORIA_REGRAS.md`, as regras da etapa e o `STATUS.md`
+do cliente, e devolve o resultado para ela mostrar. Ele nunca precisa entrar em outra conversa. A tabela abaixo
+é a divisão interna do trabalho.
 
 | Conversa | Faz | Não faz |
 |---|---|---|
