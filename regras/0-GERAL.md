@@ -9,6 +9,9 @@
 | Nome do time nas costas | 55 a 80 mm (FAMA aprovado: 80 mm) |
 | Patrocínio/desenho na manga | até 80 mm de altura e uns 100 mm de largura |
 | Calção no molde Liverpool | escudo 85 mm, número 80 mm, logo LED do molde base |
+REGRA (dono, 18/12: "salva como regra para os próximos, independente se for Atibaia, Jaraguá ou Mirassol"):
+o tamanho do escudo (camisa e calção) e do número é o que já está no MOLDE DE COSTURA do modelo. Abrir o
+molde base e seguir; não perguntar ao dono nem inventar outro. Número das costas: 240 mm.
 Posição: lugar fixo do molde. Manga: centro da caixa 15 mm abaixo. Exceção: Raglan, patrocínio na lateral (~135 mm).
 Fonte de número e nome sem escolha do cliente: Liverpool, Flamengo ou Adidas (Liverpool primeiro).
 

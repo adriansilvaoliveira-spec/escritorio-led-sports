@@ -5,6 +5,7 @@ Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair 
 Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## SEMPRE fazer
+- ESCUDO (camisa e calção) E NÚMERO: tamanho que está no molde de costura do modelo, nas três lojas; seguir sem perguntar de novo (dono, 18/12: "coloca como regra para os próximos"). Número das costas 240 mm.
 - LISTRAS DO CALÇÃO ESPELHADAS entre a perna direita e a esquerda, no calção novo e no normal, em todas as lojas (dono, 18/12).
 - CALÇÃO NOVO: as 3 listras vão no centro da peça, que é a curvinha da barra (dono, 18/12: "isso é regra").
 - PADRÃO IGUAL NAS TRÊS LOJAS (dono, 18/12: "não é Mirassol de um jeito, Jaraguá de outro"): tamanhos e posições são os mesmos; os do calção seguem o molde Liverpool.
