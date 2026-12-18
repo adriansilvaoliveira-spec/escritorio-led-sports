@@ -5,6 +5,8 @@ Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair 
 Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## SEMPRE fazer
+- CALÇÃO NOVO: as 3 listras vão no centro da peça, que é a curvinha da barra (dono, 18/12: "isso é regra").
+- PADRÃO IGUAL NAS TRÊS LOJAS (dono, 18/12: "não é Mirassol de um jeito, Jaraguá de outro"): tamanhos e posições são os mesmos; os do calção seguem o molde Liverpool.
 - TAMANHOS PADRÃO nas três lojas (escudo, LED, número, nome, manga, calção, fontes): tabela no topo de `regras\0-GERAL.md` (dono, 18/12: "põe na memória de todos").
 - LISTRAS DO CALÇÃO estilo Adidas: 3 listras com o espaço entre elas IGUAL à largura da listra; padrão 1 cm de listra e 1 cm de espaço (dono, 18/12: "a distância tem que ser a mesma").
 - O DONO FALA SÓ NA CONVERSA ESCRITÓRIO E ELA SÓ DISTRIBUI (dono, 18/12: "não quero que você faça nada por aqui, quero que você distribua as conversas através do que eu te falo aqui"): desenho NUNCA é feito na ESCRITÓRIO (nem por ajudante interno); vai para a CONVERSA DO CLIENTE (`LOJA · CLIENTE`), que EU ABRO, mesmo com ele no celular (dono, 18/12: "você vai ter que abrir essa nova conversa para mim, independente se eu estou te falando pelo celular ou pelo computador"), com as palavras dele entre aspas. Antes, gravar PEDIDO e STATUS.md na pasta do cliente. O resultado volta e eu mostro aqui; nunca pedir para ele entrar na outra conversa. NUNCA criar agendamento preso a esta conversa (CronCreate/loop): bloqueia abrir conversa pelo celular; usar "tarefa agendada" do app.
