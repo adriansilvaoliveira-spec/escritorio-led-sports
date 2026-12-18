@@ -1,5 +1,11 @@
 # Etapa 1: desmembrar (logos, escudo, vetor)
 
+## REGRA: vetorizar no padrão de Mirassol, em todas as conversas e lojas (dono, 18/12/2026)
+Antes de vetorizar, ler e seguir `Desktop\programa-desenho-mirassol\PASSO-A-PASSO.md`, seção 2:
+linhas "Escudo/logo/patrocínio em vetor" e "Logo com degradê", com os scripts `imagem\pintar-por-regiao.ps1`,
+`illustrator\pintar-pb.ps1` / `pintar-pb-cores.ps1` / `pintar-pb-exemplo.jsx`. Só o jeito e os scripts: os
+arquivos do cliente ficam na pasta da loja dele. Se um passo não puder ser feito, dizer ao dono antes.
+
 ## REGRA: símbolo do time 100% igual (dono, 18/12/2026, FAMA)
 Mesma letra, mesmas cores, mesmas formas do original. Nada de fonte "parecida": fonte idêntica ou letra
 traçada do próprio original (no símbolo, isso vale mais que "texto vivo"). Só muda o que o dono pedir.
