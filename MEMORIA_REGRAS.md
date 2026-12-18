@@ -5,6 +5,7 @@ Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair 
 Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## SEMPRE fazer
+- FECHAR O QUE NÃO ESTIVER USANDO, em todas as conversas (dono, 18/12, repetido): terminou com um arquivo ou programa (Illustrator, Photoshop, Corel, navegador), salva e fecha; só fica aberto o que está em uso ou o que ele pediu para ver. Nunca fechar arquivo dele com mudança não salva sem o ok.
 - VETORIZAR = PADRÃO DE MIRASSOL, EM TODAS AS CONVERSAS E LOJAS (dono, 18/12): ler e seguir `Desktop\programa-desenho-mirassol\PASSO-A-PASSO.md`, seção 2 (Gemini em preto e branco, conferir, vetorizar no Illustrator e pintar com os scripts de lá, comparar com o original). Só o jeito e os scripts; arquivos de cada loja ficam na loja. Nunca traçar direto de outro modo.
 - ESCUDO/SÍMBOLO, TODAS AS LOJAS (Atibaia, Mirassol e Jaraguá; dono, 18/12): estrela e contornos redesenhados em CURVAS LIMPAS, poucos pontos, mesma espessura em toda a volta, simétricos, sem serrilhado nem falha; nunca traçado automático neles. Ampliar e conferir antes de mostrar.
 - SÍMBOLO/ESCUDO DO CLIENTE = 100% IGUAL ao original (dono, 18/12, FAMA): mesma letra, mesmas cores, mesmas formas. Ao vetorizar, NUNCA trocar a letra por fonte parecida: usar a fonte idêntica ou traçar a letra do próprio original. Só muda o que ele pedir.
