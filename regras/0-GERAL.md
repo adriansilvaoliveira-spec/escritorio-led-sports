@@ -8,7 +8,7 @@
 | Número das costas | 240 mm de altura, em TODOS os modelos e lojas (dono, 18/12) |
 | Nome do time nas costas | 55 a 80 mm (FAMA aprovado: 80 mm) |
 | Patrocínio/desenho na manga | até 80 mm de altura e uns 100 mm de largura |
-| Calção no molde Liverpool | escudo 85 mm, número 80 mm, logo LED do molde base |
+| Calção no molde Liverpool (normal e novo) | escudo 85 mm, número 80 mm, logo LED do molde base (medido 18/12 no KIT LIVERPOOL e nos moldes do PORTÃO; não há 9,5 em nenhum) |
 REGRA (dono, 18/12: "salva como regra para os próximos, independente se for Atibaia, Jaraguá ou Mirassol"):
 o tamanho do escudo (camisa e calção) e do número é o que já está no MOLDE DE COSTURA do modelo. Abrir o
 molde base e seguir; não perguntar ao dono nem inventar outro. Número das costas: 240 mm.
