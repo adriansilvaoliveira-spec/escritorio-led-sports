@@ -5,7 +5,7 @@
 |---|---|
 | Escudo do peito | 85 mm de altura |
 | Logo da LED, frente e costas (mesmo tamanho) | cerca de 55 x 26 mm, o do molde base |
-| Número das costas | 270 mm de altura (molde fechado Madrid: 240 mm) |
+| Número das costas | 240 mm de altura, em TODOS os modelos e lojas (dono, 18/12) |
 | Nome do time nas costas | 55 a 80 mm (FAMA aprovado: 80 mm) |
 | Patrocínio/desenho na manga | até 80 mm de altura e uns 100 mm de largura |
 | Calção no molde Liverpool | escudo 85 mm, número 80 mm, logo LED do molde base |
