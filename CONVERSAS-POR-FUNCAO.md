@@ -1,8 +1,9 @@
 # Conversas (dono, 18/12/2026)
 
-**ESCRITÓRIO é o "patrão": o dono pede só nela, e ela manda na conversa de cada loja.** Os recados chegam
-com as palavras dele entre aspas e valem como ordem dele. Nenhum desenho é feito na ESCRITÓRIO, e ele não
-precisa entrar nas outras.
+**ESCRITÓRIO é o "patrão": o dono pede só nela.** Ela abre uma conversa por cliente (`LOJA · CLIENTE`),
+mesmo com ele no celular, e passa as palavras dele entre aspas, que valem como ordem dele. Nenhum desenho é
+feito na ESCRITÓRIO, e ele não precisa entrar nas outras. As linhas "Desenho <loja>" abaixo dizem as regras
+de cada loja; o FAMA termina na Desenho Atibaia.
 
 | Conversa | Faz | Não faz |
 |---|---|---|
