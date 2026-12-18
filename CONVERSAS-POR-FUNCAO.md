@@ -7,7 +7,7 @@ Cada conversa faz UMA coisa. Antes de agir, lê `MEMORIA_REGRAS.md` e o `STATUS.
 | ESCRITÓRIO (atendimento) | WhatsApp, fichas, fila, avisos, Nextcloud, envio ao cliente (só com ordem do dono) | desenho de cliente |
 | Desenho Atibaia | desmembrar, quadrados, molde no Corel (Madrid, Isin, Liverpool, Apollo Nova), mockup | WhatsApp, clientes de outra loja |
 | Desenho Mirassol | desmembrar, quadrados, mockup dos clientes de Mirassol | clientes de outra loja |
-| Jaraguá | a definir quando o dono escolher o número | nada até lá |
+| Desenho Jaraguá | desenho dos clientes de Jaraguá (número a definir pelo dono) | ler ou responder Jaraguá até ele dizer o número |
 
 - Ordem do desenho: desmembrar, quadrados acertados e aprovados, molde (quando o modelo pede), mockup.
 - Nunca misturar arquivo, molde ou base de uma loja com outra.
