@@ -17,6 +17,8 @@
 - Madrid, Apollo Nova (Red Bull), Isin e Liverpool: sempre as DUAS versões de calção (novo e normal).
 - CALÇÃO NOVO, 3 listras no CENTRO DA PEÇA = a curvinha da barra (dono, 18/12): o conjunto fica centrado no
   ponto do meio da curva (listra do meio em cima dele), nas duas pernas.
+- LISTRAS DO CALÇÃO ESPELHADAS: o calção esquerdo é o espelho do direito (a ordem das cores inverte), no
+  calção novo e no normal (dono, 18/12, para todos).
 - O círculo "LED" do modelo de catálogo é o lugar do escudo do cliente: trocar pelo escudo.
 - O logo da LED NUNCA sai nem muda de lugar (frente, costas e calção): fica onde está no molde base.
   Se a arte de referência tiver outra marca ou símbolo nesse lugar (ex.: no alto das costas), tirar
