@@ -3,7 +3,7 @@
 ## TAMANHOS PADRÃO, três lojas: Atibaia, Mirassol e Jaraguá (dono, 18/12/2026, FAMA)
 | Item | Tamanho |
 |---|---|
-| Escudo do peito | 85 mm de altura |
+| Escudo do peito | 85 mm de altura (lido no molde Liverpool do PORTÃO, 18/12) |
 | Logo da LED, frente e costas (mesmo tamanho) | cerca de 55 x 26 mm, o do molde base |
 | Número das costas | 240 mm de altura, em TODOS os modelos e lojas (dono, 18/12) |
 | Nome do time nas costas | 55 a 80 mm (FAMA aprovado: 80 mm) |
