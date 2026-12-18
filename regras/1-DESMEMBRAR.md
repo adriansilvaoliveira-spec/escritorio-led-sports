@@ -1,5 +1,10 @@
 # Etapa 1: desmembrar (logos, escudo, vetor)
 
+## REGRA: símbolo do time 100% igual (dono, 18/12/2026, FAMA)
+Mesma letra, mesmas cores, mesmas formas do original. Nada de fonte "parecida": fonte idêntica ou letra
+traçada do próprio original (no símbolo, isso vale mais que "texto vivo"). Só muda o que o dono pedir.
+Antes de mostrar, sobrepor o vetor ao original e conferir letra por letra e cor por cor.
+
 ## Antes de montar qualquer arte (conferir item por item, sem o dono cobrar)
 - Imagem ou elemento em BAIXA QUALIDADE (foto, taça, mascote, selo recortado de referência): passar
   OBRIGATORIAMENTE pelo Firefly na web (modelo Gemini 3.1 / Nano Banana 2, resolução 4K, com a
