@@ -12,6 +12,9 @@
 REGRA (dono, 18/12: "salva como regra para os próximos, independente se for Atibaia, Jaraguá ou Mirassol"):
 o tamanho do escudo (camisa e calção) e do número é o que já está no MOLDE DE COSTURA do modelo. Abrir o
 molde base e seguir; não perguntar ao dono nem inventar outro. Número das costas: 240 mm.
+TODOS OS MODELOS usam estes mesmos tamanhos (dono, 18/12, ao aprovar o FAMA: "independente se é Liverpool,
+Malta ou Slim, padrão de número, logo na manga, escrita na manga, é tudo para todos"). Modelo novo não muda
+tamanho; só a posição segue o molde ou a base do mockup.
 Posição: lugar fixo do molde. Manga: centro da caixa 15 mm abaixo. Exceção: Raglan, patrocínio na lateral (~135 mm).
 Fonte de número e nome sem escolha do cliente: Liverpool, Flamengo ou Adidas (Liverpool primeiro).
 
