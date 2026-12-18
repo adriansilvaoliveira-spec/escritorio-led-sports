@@ -10,7 +10,7 @@ Cada conversa faz UMA coisa. Antes de agir, lê `MEMORIA_REGRAS.md` e o `STATUS.
 | Desenho Jaraguá | desenho dos clientes de Jaraguá (número a definir pelo dono) | ler ou responder Jaraguá até ele dizer o número |
 
 - Ordem do desenho: desmembrar, quadrados acertados e aprovados, molde (quando o modelo pede), mockup.
-- Nunca misturar arquivo, molde ou base de uma loja com outra.
+- Molde de costura e método são os mesmos nas três lojas; mockups e pastas são de cada loja e não se misturam.
 - Uma conversa não vê o que foi falado na outra: passa pelo `STATUS.md` do cliente e pelas regras gravadas.
 - Correção do dono vai para `MEMORIA_REGRAS.md` na hora, na conversa onde aconteceu.
 - Nenhuma conversa antiga é excluída nem arquivada sem o dono mandar.

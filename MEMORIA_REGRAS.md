@@ -56,7 +56,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Efeito transparente (camuflado etc.) tem de APARECER no mockup (dono, 16/12, Real Aliança: 5%/3% sumiram; 14%/9% ficou visível). Conferir na prévia do mockup, não só no quadro.
 
 ## NUNCA fazer
-- Usar o programa/molde/base de MIRASSOL (`programa-desenho-mirassol`, `Nextcloud2\...\MOCKUPS 2026`) em cliente de Atibaia. De Mirassol copia-se só o JEITO (desmembrar e fazer nos quadrados), nunca o molde nem a base (dono, 18/12).
+- Usar o MOCKUP/base de uma loja em cliente de outra (ex.: `Nextcloud2\...\MOCKUPS 2026`, de Mirassol, em cliente de Atibaia). O MOLDE DE COSTURA é o MESMO para todas as lojas e o jeito de desenhar também; o que muda são os MOCKUPS (dono, 18/12).
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
 - Dizer que leu ou salvou sem ter lido/escrito o arquivo de fato.
 - Pôr segredo, `.env` ou dado de cliente no git; mostrar o `.env`.
@@ -71,6 +71,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-18 (dono: "o molde de costura é o mesmo, o que muda são os mockups"): Atibaia, Mirassol e Jaraguá usam o MESMO molde de costura e o mesmo método; cada loja tem os SEUS mockups e pastas. Substitui "nunca misturar molde entre lojas".
 - 2026-12-18 (dono: "vamos incluir mais uma loja, JARAGUÁ"): são TRÊS lojas de desenho: Atibaia, Mirassol e Jaraguá. Em Jaraguá vale o mesmo: desmembrar, quadrados acertados e aprovados, depois molde. Nunca misturar arquivo, molde ou base de uma loja com outra. Jaraguá vai ter um número, como o de Mirassol: o dono ainda vai ver qual e avisa. Até lá não ler nem responder nada de Jaraguá; não ficar perguntando.
 - 2026-12-18 (dono: "quero fazer os quadrados antes de colocar no molde, tanto em Atibaia quanto em Mirassol… quero desmembrar e acertar tudo antes de ir pro molde, pra ir sem dúvidas"): vale para AS DUAS LOJAS: desmembrar, montar os quadrados e acertar TUDO (desenho, cores, escritas, número, escudo, logos) com o ok dele. Só depois vai para o molde. Nenhuma dúvida de arte passa para a etapa do molde.
 - 2026-12-18 (dono: "na verdade o segundo passo é desmembrar e fazer as artes nos quadrados, igual o que o desenho do Mirassol faz hoje"): em Atibaia os quadrados vêm ANTES do molde de costura. Vale a ordem "ORDEM DO DESENHO EM ATIBAIA" acima (completa a correção do FAMA, abaixo).
