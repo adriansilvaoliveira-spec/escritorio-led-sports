@@ -13,7 +13,7 @@ Repositório público: nada de segredo, chave nem dado de cliente aqui.
 - Número, escudo e logo da LED no lugar fixo da base (copiar da base, nunca no olho). Escudo do peito 85 mm, mangas 80 mm.
 - LOGO LED DAS COSTAS = MESMO TAMANHO DO DA FRENTE (padrão, ~50 mm na camisa). A camada das costas de algumas bases vem maior (Malta Atibaia: 167 px contra 120 px da frente): reduzir pelo centro e conferir antes de mostrar (dono, 16/12/2026).
 - Contorno do logo da LED: grosso e na COR DO FUNDO da camisa (preto só se o fundo for preto). Contorno padrão: cópia de baixo grossa, cópia de cima sem contorno.
-- Mockups novos (Madrid, Isin, Liverpool, Apollo Nova): molde no Corel primeiro e as DUAS versões de calção. Mockups antigos (Polo, Dupla): direto no Photoshop.
+- ORDEM DO DESENHO EM ATIBAIA (dono, 18/12): (1) DESMEMBRAR a arte (cada elemento solto); (2) montar as artes nos QUADRADOS (uma peça plana por arquivo), como a conversa de Mirassol faz, mostrar e esperar o ok; (3) nos modelos novos (Madrid, Isin, Liverpool, Apollo Nova), molde de costura no Corel, com as DUAS versões de calção, e esperar o ok; (4) mockup. Modelos antigos (Polo, Dupla): depois dos quadrados, direto no mockup. Uma peça por vez.
 - Gola V: os 4 acabamentos pretos; rodar `conferir-vies.ps1` em cada mockup antes de mostrar.
 - Tudo desmembrado; texto vivo, fonte nunca em curva. Só cores da paleta Corel (`Desktop\CORES COREL.xml`).
 - Fonte de número/nome sem escolha do cliente: Liverpool, Flamengo ou Adidas; avisar qual usou.
@@ -56,7 +56,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Efeito transparente (camuflado etc.) tem de APARECER no mockup (dono, 16/12, Real Aliança: 5%/3% sumiram; 14%/9% ficou visível). Conferir na prévia do mockup, não só no quadro.
 
 ## NUNCA fazer
-- Usar o programa/molde/base de MIRASSOL (`programa-desenho-mirassol`, `Nextcloud2\...\MOCKUPS 2026`) em cliente de Atibaia. Madrid/Isin/Liverpool/Apollo Nova = molde no Corel primeiro, dono vê, depois mockup (dono, 18/12).
+- Usar o programa/molde/base de MIRASSOL (`programa-desenho-mirassol`, `Nextcloud2\...\MOCKUPS 2026`) em cliente de Atibaia. De Mirassol copia-se só o JEITO (desmembrar e fazer nos quadrados), nunca o molde nem a base (dono, 18/12).
 - Mandar algo ao cliente sem o dono mandar. Arte só seg–sex, 8h–17h.
 - Dizer que leu ou salvou sem ter lido/escrito o arquivo de fato.
 - Pôr segredo, `.env` ou dado de cliente no git; mostrar o `.env`.
@@ -71,6 +71,7 @@ Vale quando o mockup é da loja de Mirassol. Não confundir com o método de Ati
 - Personalizar meião: NUNCA escudo, desenho, logo ou número no meião. Meião é liso, na cor do kit (dono, 15/12, Real Aliança: "é regra, a gente não faz meião personalizado").
 
 ## Correções recentes
+- 2026-12-18 (dono: "na verdade o segundo passo é desmembrar e fazer as artes nos quadrados, igual o que o desenho do Mirassol faz hoje"): em Atibaia os quadrados vêm ANTES do molde de costura. Vale a ordem "ORDEM DO DESENHO EM ATIBAIA" acima (completa a correção do FAMA, abaixo).
 - 2026-12-18 (dono, FAMA: "gola V modelo Liverpool… a gente faz direto no molde de costura… você tá pegando um moldezinho de Mirassol, o que tem a ver?… o que eu te ensinei você tá esquecendo toda vez"): LIVERPOOL (e Madrid, Isin, Apollo Nova) em Atibaia = MOLDE DE COSTURA NO COREL PRIMEIRO (`DESENHO\MOLDE DE COSTURA\KITS\KIT LIVERPOOL.cdr`, cópia na pasta do cliente, arte em PowerClip), o dono VÊ no Corel e só depois vem o mockup (base `DESENHO\BASE MOCKUPS\2027\MODELO LIVERPOOL 2027.psd`). O `programa-desenho-mirassol` (quadros .ai + `MOCKUPS 2026`) é SÓ da loja de Mirassol: NUNCA usar em cliente de Atibaia, nem para "adiantar". Antes de escolher o caminho, reler a regra do modelo aqui e no CLAUDE.md; na dúvida, molde no Corel. Fonte do número do FAMA: FLAMENGO (escolha do dono); escrita (nome do time/textos): fonte bonita, a minha escolha, avisando qual.
 - 2026-12-17 (dono, ficha do Kaio/Atlântico V.D.A, errei 4 vezes seguidas: short antigo na imagem, financeiro sem mandar, sem bordado/R$ 600, PATCH: NÃO; "você desaprendeu a fazer ficha, não pode errar"): gravada acima a regra FICHA DE PEDIDO (conferir todos os campos do PDF aberto, arte mais recente, bordado = PATCH SIM + financeiro +R$ 5/peça, financeiro junto com a ficha). Ler a conversa e o STATUS.md do cliente ANTES de montar a ficha; o dono já falou o que mudou e eu tenho de saber.
 - 2026-12-17 (dono, ficha Feitá Agropecuária: "por que você tá colocando dry fit? Isso só é pra modelo Madrid… e ainda pergunta pra mim"): na observação da ficha, "TECIDO DRY FIT" e a pergunta do tecido SÓ para modelo MADRID. Nos outros modelos nunca escrever tecido nem perguntar. Nunca pôr "nota fiscal", brinde ou "conferir tamanhos" na observação sem ele mandar. Corrigido em `fabio.js` do atendente (backup `fabio.bak-20261217-dryfit-so-madrid.js`).
