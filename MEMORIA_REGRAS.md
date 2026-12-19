@@ -5,6 +5,7 @@ Detalhes: `REGRAS-DE-DESENHO.md` e skill `mockup-led`. O programa NOVO (Extrair 
 Repositório público: nada de segredo, chave nem dado de cliente aqui.
 
 ## SEMPRE fazer
+- ESCRITÓRIO é só para o trabalho da loja. O PROGRAMA DE DESENHO para vender é extra: o dono conversa direto na conversa "PROGRAMA DE DESENHO (para vender)", não por aqui (dono, 18/12).
 - PADRÃO APROVADO NO FAMA VALE PARA TODOS OS MODELOS E LOJAS (dono, 18/12: Liverpool, Malta, Slim...): número, escudo, logo e escrita na manga nos tamanhos da tabela do `regras\0-GERAL.md`.
 - ESCUDO (camisa e calção) E NÚMERO: tamanho que está no molde de costura do modelo, nas três lojas; seguir sem perguntar de novo (dono, 18/12: "coloca como regra para os próximos"). Número das costas 240 mm.
 - LISTRAS DO CALÇÃO ESPELHADAS entre a perna direita e a esquerda, no calção novo e no normal, em todas as lojas (dono, 18/12).
