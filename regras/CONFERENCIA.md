@@ -1,6 +1,15 @@
 # Conferência antes de mostrar ao dono
 
 Passar item por item. O que não foi conferido é dito a ele. Detalhe de cada item: no arquivo da etapa.
+OBRIGATÓRIO (dono, 18/12: aprovou "conferir antes de me mostrar"): consertar o que reprovar ANTES de mostrar,
+e terminar o relato com "conferência: ok" ou com a lista do que ficou sem conferir.
+
+## Padrão aprovado em 18/12 (todas as lojas e modelos)
+- [ ] Número das costas com 240 mm; escudo e número do calção no tamanho do molde (tabela no `0-GERAL.md`).
+- [ ] Desenho ou logo da manga com até 80 mm de altura e uns 100 mm de largura.
+- [ ] 3 listras: espaço igual à largura; calção esquerdo espelhado do direito.
+- [ ] Calção novo: listras centradas na curvinha.
+- [ ] Escudo com as cores dele, igual ao aprovado.
 
 ## Depois de desmembrar
 - [ ] Cada elemento solto, num arquivo ou camada própria; nada achatado.
